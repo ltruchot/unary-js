@@ -137,7 +137,7 @@ Vite+ provides Node and pnpm, at the versions pinned in `package.json`.
 | `vp -C packages/lib test` | The tests of the library                                       |
 | `vp -C packages/lib pack` | Builds the library into `packages/lib/dist`                    |
 
-Working on the code with Claude Code: see [`CLAUDE.md`](CLAUDE.md) and `.claude/skills/`.
+Working on the code with Claude Code: see [`AGENTS.md`](AGENTS.md) and `.claude/skills/`.
 
 ## License
 

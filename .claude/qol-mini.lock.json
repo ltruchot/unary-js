@@ -1,4 +1,46 @@
 {
+  "harmonize": {
+    "artifacts": {
+      "opencode.json": {
+        "created": true,
+        "hash": "35b9dc0c5d7f12d5cac2001275749291c44d767b79576b52730ff975ac7f1ecf",
+        "kind": "permission",
+        "mine": [
+          "shell|vp check|allow",
+          "shell|vp check --fix|allow",
+          "shell|vp install|allow",
+          "shell|vp run ready|allow",
+          "shell|vp run *#ready|allow",
+          "shell|vp test|allow",
+          "shell|vp test *|allow",
+          "shell|vp -C packages/lib test|allow",
+          "shell|vp -C packages/lib test *|allow",
+          "shell|vp -C packages/lib pack|allow",
+          "shell|vp -C packages/unary-hackerrank test|allow",
+          "shell|vp -C packages/unary-hackerrank test *|allow",
+          "shell|vp -C packages/maieutics test|allow",
+          "shell|vp -C packages/maieutics test *|allow",
+          "shell|git status *|allow",
+          "shell|git diff *|allow",
+          "shell|git log *|allow",
+          "shell|git show *|allow"
+        ],
+        "sources": {
+          ".claude/settings.json": "dc88218701dd75f3653266b5a898b0c127c982e2321d04f922f47910c79a8a78"
+        }
+      }
+    },
+    "from": "claude",
+    "ops": [
+      {
+        "op": "mv",
+        "path": "CLAUDE.md",
+        "to": "AGENTS.md"
+      }
+    ],
+    "rules": "pure",
+    "version": 1
+  },
   "skills": {
     "npm-vulnerability-check": {
       "answers": {},
