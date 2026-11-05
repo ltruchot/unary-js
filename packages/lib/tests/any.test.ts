@@ -27,6 +27,18 @@ test("ifElse", () => {
   expect(sign(1)).toBe("positive");
 });
 
+test("ifElse calls only the function it picks", () => {
+  const called: string[] = [];
+  const note =
+    (name: string) =>
+    (n: number): number => {
+      called.push(name);
+      return n;
+    };
+  ifElse((n: number) => n < 0)(note("negative"))(note("positive"))(1);
+  expect(called).toEqual(["positive"]);
+});
+
 test("unless", () => {
   const incUnlessZero = unless(equals(0))(inc);
   expect(incUnlessZero(0)).toBe(0);

@@ -32,6 +32,12 @@ All notable changes to the `unary-js` package.
 - Recursion: `safeY1`, and the `Bounce` class behind the combinators.
 - Every function has a test.
 
+### Internal
+
+- `ifElse` no longer applies the conditional operator to two results: it picks one of the two
+  functions, then calls it (`pick(cond(a))(f)(g)(a)`). Same results, and still only one
+  function is called.
+
 ### Bug fixes
 
 - `indexOf` returns the index of the first match, and `-1` when there is none.

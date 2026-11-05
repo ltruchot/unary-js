@@ -28,7 +28,9 @@ Copy the shape of a neighbor in the same module before inventing one.
 - If a `_misc` function needs something the language does with an operator, add the primitive
   to the `<type>.ts` module first, with its test, then use it.
 - **Branching is a function**: `ifElse(cond)(f)(g)(a)`, `unless(cond)(f)(a)`,
-  `where(cond)(f)(a)`. Both branches are functions, so only one runs.
+  `where(cond)(f)(a)`. Both branches are functions, so only one runs. The conditional
+  operator is written once, in `choose` (`any.ts`, private): `ifElse` picks one of the two
+  functions with it, then calls it (`tern`, private).
 - **Effects** live in `effect_misc.ts` and nowhere else.
 - **Names.** Short, in the vocabulary of the existing ones. `xs` is a list, `xsRest` its tail.
   `<name>AndKeep` is the worker that carries an accumulator (`reduceIndexedAndKeep`,
