@@ -1,12 +1,11 @@
 ---
 name: vp-local
-description: This repo's Vite+ setup, on top of the shared `vp` skill - the library build (`vp pack`), the `exports` of the npm package, a release, the pnpm pinned by mise and the lockfile. Use before touching packages/lib/package.json, a vite.config.ts, pnpm-workspace.yaml, pnpm-lock.yaml or mise.toml, and before a release.
+description: This repo's Vite+ setup, on top of the shared `vp` skill - the library build (`vp pack`), the `exports` of the npm package, a release, Node and pnpm pinned for Vite+, and the lockfile. Use before touching packages/lib/package.json, a vite.config.ts, pnpm-workspace.yaml or pnpm-lock.yaml, and before a release.
 paths:
   - "**/package.json"
   - "**/vite.config.ts"
   - "pnpm-workspace.yaml"
   - "pnpm-lock.yaml"
-  - "mise.toml"
 ---
 
 # Vite+ in unary-js
@@ -16,12 +15,12 @@ no app: `packages/lib` is a library. Ignore those rows; what replaces them is he
 
 ## The workspace
 
-| Package                     | `ready`                                                                                    | Notes                                                                |
-| --------------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------- |
-| root                        | `bash scripts/check-versions.sh && vp -C packages/lib pack && vp check && vp run -r ready` | versions, the library build, format, lint, types, then each package  |
-| `packages/lib`              | `vp pack && vp test`                                                                       | builds `dist/`, tests the sources                                    |
-| `packages/unary-hackerrank` | `vp test`                                                                                  | depends on `unary-js` (`workspace:*`): runs after it, on its `dist/` |
-| `packages/maieutics`        | `vp test`                                                                                  | no dependency on the library; `discover` is not in the gate          |
+| Package                     | `ready`                                                  | Notes                                                                |
+| --------------------------- | -------------------------------------------------------- | -------------------------------------------------------------------- |
+| root                        | `vp -C packages/lib pack && vp check && vp run -r ready` | versions, the library build, format, lint, types, then each package  |
+| `packages/lib`              | `vp pack && vp test`                                     | builds `dist/`, tests the sources                                    |
+| `packages/unary-hackerrank` | `vp test`                                                | depends on `unary-js` (`workspace:*`): runs after it, on its `dist/` |
+| `packages/maieutics`        | `vp test`                                                | no dependency on the library; `discover` is not in the gate          |
 
 ## The library build
 
@@ -60,24 +59,14 @@ Only when the owner asks. Nothing here publishes on its own.
 
 ## pnpm and the lockfile
 
-- The pnpm version is written twice and must be the same twice: `devEngines.packageManager` in
-  the root `package.json` (what CI's `setup-vp` installs) and `pnpm` in `mise.toml` (what this
-  machine runs). `bash scripts/check-versions.sh`, first step of `vp run ready`, compares them.
-- Why mise: on this machine `vp` takes the package manager from the `PATH` (`vp env current`
-  says `Source: system PATH`), and the global mise config puts pnpm 10 there. Without the pin,
-  `vp install` writes a pnpm 10 lockfile that CI refuses, and cannot read the pinned one:
-  `ERR_PNPM_BROKEN_LOCKFILE ... expected a single document in the stream, but found more`.
-- In a terminal with `mise activate`, entering the repo is enough: `pnpm --version` prints the
-  pin and `vp install` says `using pnpm v12`.
-- An agent shell does not run `mise activate`: its `PATH` is the one of the session start.
-  If `pnpm --version` there is not the pin, run the install through mise:
-  `mise exec -- vp install` (`--frozen-lockfile` to change nothing). Building, testing and
-  `vp run ready` do not call pnpm and work either way.
-- A clean clone: `mise trust && mise install`, then `vp install`.
-- Bump pnpm: `mise ls-remote pnpm | tail`, take a version 3 days old, write it in `mise.toml`
-  and in `devEngines`, `mise install` (it rewrites `mise.lock`), `mise exec -- vp install`,
-  and commit `mise.toml`, `mise.lock`, `package.json` and `pnpm-lock.yaml` together.
-- Node is not in `mise.toml`: Vite+ downloads the one of `engines.node`.
+- Node and pnpm are pinned once, in `devEngines` of the root `package.json`, by
+  `vp env pin node@<version> pnpm@<version>`. CI's `setup-vp` reads the same pins.
+- `pmOnFail: ignore` and `runtimeOnFail: ignore` in `pnpm-workspace.yaml`: pnpm neither
+  switches its own version nor manages Node, so the lockfile has no `node@runtime` entry.
+- `vp env current` shows both, with `Source devEngines.*`. Any other source (a version manager's
+  shim ahead of `~/.vite-plus/bin`) is what `vp env doctor` flags.
+- Bump: `vp env pin pnpm@<version>` with a version 3 days old, `vp install`, and commit
+  `package.json` and `pnpm-lock.yaml` together.
 
 ## Dependencies
 
