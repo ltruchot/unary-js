@@ -21,6 +21,7 @@ no app: `packages/lib` is a library. Ignore those rows; what replaces them is he
 | root                        | `bash scripts/check-versions.sh && vp -C packages/lib pack && vp check && vp run -r ready` | versions, the library build, format, lint, types, then each package  |
 | `packages/lib`              | `vp pack && vp test`                                                                       | builds `dist/`, tests the sources                                    |
 | `packages/unary-hackerrank` | `vp test`                                                                                  | depends on `unary-js` (`workspace:*`): runs after it, on its `dist/` |
+| `packages/maieutics`        | `vp test`                                                                                  | no dependency on the library; `discover` is not in the gate          |
 
 ## The library build
 

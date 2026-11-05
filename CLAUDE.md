@@ -4,8 +4,9 @@
 # unary-js
 
 An educational library of curried **unary** functions in TypeScript, published to npm as
-`unary-js` (`packages/lib`), and HackerRank problems solved with it
-(`packages/unary-hackerrank`). One Vite+ workspace.
+`unary-js` (`packages/lib`), HackerRank problems solved with it
+(`packages/unary-hackerrank`), and an exhaustive inventory of the unary functions themselves
+(`packages/maieutics`). One Vite+ workspace.
 
 The constraint that outranks the rest: a function takes exactly one argument. The linter
 enforces it (`max-params`, root `vite.config.ts`).
@@ -38,6 +39,7 @@ Load the skill before the work, and record what you learn in it.
 | Writing, typing or testing a function of the library             | `unary-functions`         |
 | Any `vp` command, `package.json`, `vite.config.ts`               | `vp`                      |
 | The build of the package, its `exports`, a release, the lockfile | `vp-local`                |
+| The inventory of birds, a campaign, the article                  | `maieutics`               |
 | Reviewing a pull request                                         | `qa-pr`                   |
 | Auditing or updating a dependency                                | `npm-vulnerability-check` |
 | Open work, follow-ups                                            | `TODO.md`                 |
@@ -77,19 +79,27 @@ packages/lib/                  the npm package `unary-js`
   CHANGELOG.md                 the only changelog
 packages/unary-hackerrank/     private; imports the built `unary-js`, as a user would
   src/algorithms/<n>-<name>/   the solution, its tests, the link to the problem
+packages/maieutics/            private; every `a => b => body`, counted, compared, combined
+  src/                         the engine and the campaign → skill `maieutics`
+  data/known-birds.json        the birds of the published tables, one source per row
+  results/                     what the last campaign found: summary.md, then the JSON files
+  article.md                   "Maieutics of computers 2/3": every number comes from results/
 .github/workflows/ci.yml       `vp run ready` on every push to main and pull request
 ```
 
 ## Commands
 
-| Command                                | Does                                                                                    |
-| -------------------------------------- | --------------------------------------------------------------------------------------- |
-| `vp run ready`                         | The whole gate: versions, the library build, `vp check`, then per package: build, tests |
-| `vp check --fix`                       | Format, lint and type check (TS, JSON, YAML, Markdown)                                  |
-| `vp -C packages/lib test`              | The library's tests, on its sources                                                     |
-| `vp -C packages/lib test <filter>`     | The test files whose path matches                                                       |
-| `vp -C packages/lib pack`              | Builds `packages/lib/dist`                                                              |
-| `vp -C packages/unary-hackerrank test` | The solutions, on `packages/lib/dist` as it was last built                              |
+| Command                                 | Does                                                                                    |
+| --------------------------------------- | --------------------------------------------------------------------------------------- |
+| `vp run ready`                          | The whole gate: versions, the library build, `vp check`, then per package: build, tests |
+| `vp check --fix`                        | Format, lint and type check (TS, JSON, YAML, Markdown)                                  |
+| `vp -C packages/lib test`               | The library's tests, on its sources                                                     |
+| `vp -C packages/lib test <filter>`      | The test files whose path matches                                                       |
+| `vp -C packages/lib pack`               | Builds `packages/lib/dist`                                                              |
+| `vp -C packages/unary-hackerrank test`  | The solutions, on `packages/lib/dist` as it was last built                              |
+| `vp -C packages/maieutics test`         | The engine of the inventory, on small bounds                                            |
+| `vp -C packages/maieutics run discover` | The campaign: minutes on every core, rewrites `packages/maieutics/results/`             |
+| `vp -C packages/maieutics run mine`     | The birds hidden in the code of the library and the solutions: `results/corpus.md`      |
 
 ## Traps with no file trigger
 

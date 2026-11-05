@@ -1,0 +1,12 @@
+{
+ "maxSize": 9,
+ "birds": 381,
+ "products": 145161,
+ "programs": 20000,
+ "normalized": 17097,
+ "sameResults": true,
+ "learned": {
+  "terms": 70221,
+  "products": 201291
+ }
+}

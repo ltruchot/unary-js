@@ -17,6 +17,8 @@
       "Bash(vp -C packages/lib pack)",
       "Bash(vp -C packages/unary-hackerrank test)",
       "Bash(vp -C packages/unary-hackerrank test *)",
+      "Bash(vp -C packages/maieutics test)",
+      "Bash(vp -C packages/maieutics test *)",
       "Bash(git status *)",
       "Bash(git diff *)",
       "Bash(git log *)",

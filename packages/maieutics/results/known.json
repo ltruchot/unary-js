@@ -1,0 +1,920 @@
+[
+ {
+  "symbol": "I",
+  "name": "identity (idiot)",
+  "js": "a => a",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λa.a",
+  "params": 1,
+  "leaves": 1,
+  "sameAs": [
+   "A",
+   "I*",
+   "I**"
+  ]
+ },
+ {
+  "symbol": "A",
+  "name": "applicator",
+  "js": "a => b => a(b)",
+  "sources": [
+   "loophp",
+   "lahteenmaki",
+   "data-aviary"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λa.a",
+  "params": 1,
+  "leaves": 1,
+  "sameAs": [
+   "I",
+   "I*",
+   "I**"
+  ]
+ },
+ {
+  "symbol": "I*",
+  "name": "identity once removed",
+  "js": "a => b => a(b)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λa.a",
+  "params": 1,
+  "leaves": 1,
+  "sameAs": [
+   "I",
+   "A",
+   "I**"
+  ]
+ },
+ {
+  "symbol": "I**",
+  "name": "identity twice removed",
+  "js": "a => b => c => a(b)(c)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λa.a",
+  "params": 1,
+  "leaves": 1,
+  "sameAs": [
+   "I",
+   "A",
+   "I*"
+  ]
+ },
+ {
+  "symbol": "K",
+  "name": "kestrel",
+  "js": "a => b => a",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.a",
+  "params": 2,
+  "leaves": 1,
+  "sameAs": []
+ },
+ {
+  "symbol": "Ki",
+  "name": "kite",
+  "js": "a => b => b",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.b",
+  "params": 2,
+  "leaves": 1,
+  "sameAs": []
+ },
+ {
+  "symbol": "M",
+  "name": "mockingbird",
+  "js": "a => a(a)",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λa.aa",
+  "params": 1,
+  "leaves": 2,
+  "sameAs": []
+ },
+ {
+  "symbol": "KM",
+  "name": "konstant mocker",
+  "js": "a => b => b(b)",
+  "sources": [
+   "xxiivv"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.bb",
+  "params": 2,
+  "leaves": 2,
+  "sameAs": []
+ },
+ {
+  "symbol": "CKM",
+  "name": "crossed konstant mocker",
+  "js": "a => b => a(a)",
+  "sources": [
+   "xxiivv"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.aa",
+  "params": 2,
+  "leaves": 2,
+  "sameAs": []
+ },
+ {
+  "symbol": "T",
+  "name": "thrush",
+  "js": "a => b => b(a)",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.ba",
+  "params": 2,
+  "leaves": 2,
+  "sameAs": []
+ },
+ {
+  "symbol": "W",
+  "name": "warbler",
+  "js": "a => b => a(b)(b)",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.abb",
+  "params": 2,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "W'",
+  "name": "converse warbler",
+  "js": "a => b => b(a)(a)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki",
+   "data-aviary"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.baa",
+  "params": 2,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "L",
+  "name": "lark",
+  "js": "a => b => a(b(b))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.a(bb)",
+  "params": 2,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "O",
+  "name": "owl",
+  "js": "a => b => b(a(b))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.b(ab)",
+  "params": 2,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "U",
+  "name": "turing",
+  "js": "a => b => b(a(a)(b))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.b(aab)",
+  "params": 2,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "M2",
+  "name": "double mockingbird",
+  "js": "a => b => a(b)(a(b))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λab.ab(ab)",
+  "params": 2,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "B",
+  "name": "bluebird",
+  "js": "a => b => c => a(b(c))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.a(bc)",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "C",
+  "name": "cardinal",
+  "js": "a => b => c => a(c)(b)",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.acb",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "S",
+  "name": "starling",
+  "js": "a => b => c => a(c)(b(c))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.ac(bc)",
+  "params": 3,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "S'",
+  "name": "the missing bird",
+  "js": "a => b => c => a(b(c))(c)",
+  "sources": [
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.a(bc)c",
+  "params": 3,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "R",
+  "name": "robin",
+  "js": "a => b => c => b(c)(a)",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.bca",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "F",
+  "name": "finch",
+  "js": "a => b => c => c(b)(a)",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.cba",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "V",
+  "name": "vireo",
+  "js": "a => b => c => c(a)(b)",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.cab",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "H",
+  "name": "hummingbird",
+  "js": "a => b => c => a(b)(c)(b)",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.abcb",
+  "params": 3,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "Q",
+  "name": "queer bird",
+  "js": "a => b => c => b(a(c))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.b(ac)",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "Q1",
+  "name": "quixotic bird",
+  "js": "a => b => c => a(c(b))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.a(cb)",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "Q2",
+  "name": "quizzical bird",
+  "js": "a => b => c => b(c(a))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.b(ca)",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "Q3",
+  "name": "quirky bird",
+  "js": "a => b => c => c(a(b))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.c(ab)",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "Q4",
+  "name": "quacky bird",
+  "js": "a => b => c => c(b(a))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.c(ba)",
+  "params": 3,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "W*",
+  "name": "warbler once removed",
+  "js": "a => b => c => a(b)(c)(c)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.abcc",
+  "params": 3,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "jalt",
+  "name": "alternative J",
+  "js": "a => b => c => a(b)",
+  "sources": [
+   "lahteenmaki",
+   "data-aviary"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabc.ab",
+  "params": 3,
+  "leaves": 2,
+  "sameAs": []
+ },
+ {
+  "symbol": "B1",
+  "name": "blackbird",
+  "js": "a => b => c => d => a(b(c)(d))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.a(bcd)",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "B3",
+  "name": "becard",
+  "js": "a => b => c => d => a(b(c(d)))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.a(b(cd))",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "D",
+  "name": "dove",
+  "js": "a => b => c => d => a(b)(c(d))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.ab(cd)",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "G",
+  "name": "goldfinch",
+  "js": "a => b => c => d => a(d)(b(c))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.ad(bc)",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "J",
+  "name": "jay",
+  "js": "a => b => c => d => a(b)(a(d)(c))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.ab(adc)",
+  "params": 4,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "Φ",
+  "name": "phoenix (starling prime, nightingale)",
+  "js": "a => b => c => d => a(b(d))(c(d))",
+  "sources": [
+   "loophp",
+   "lahteenmaki",
+   "data-aviary"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.a(bd)(cd)",
+  "params": 4,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "Ψ",
+  "name": "psi",
+  "js": "a => b => c => d => a(b(c))(b(d))",
+  "sources": [
+   "loophp",
+   "lahteenmaki",
+   "data-aviary"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.a(bc)(bd)",
+  "params": 4,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "C'",
+  "name": "cardinal prime",
+  "js": "a => b => c => d => a(b(d))(c)",
+  "sources": [
+   "lahteenmaki",
+   "data-aviary"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.a(bd)c",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "C*",
+  "name": "cardinal once removed",
+  "js": "a => b => c => d => a(b)(d)(c)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.abdc",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "R*",
+  "name": "robin once removed",
+  "js": "a => b => c => d => a(c)(d)(b)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.acdb",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "F*",
+  "name": "finch once removed",
+  "js": "a => b => c => d => a(d)(c)(b)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.adcb",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "V*",
+  "name": "vireo once removed",
+  "js": "a => b => c => d => a(d)(b)(c)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.adbc",
+  "params": 4,
+  "leaves": 4,
+  "sameAs": []
+ },
+ {
+  "symbol": "W**",
+  "name": "warbler twice removed",
+  "js": "a => b => c => d => a(b)(c)(d)(d)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.abcdd",
+  "params": 4,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "jalt'",
+  "name": "alternative J prime",
+  "js": "a => b => c => d => a(b)(c)",
+  "sources": [
+   "lahteenmaki",
+   "data-aviary"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcd.abc",
+  "params": 4,
+  "leaves": 3,
+  "sameAs": []
+ },
+ {
+  "symbol": "B2",
+  "name": "bunting",
+  "js": "a => b => c => d => e => a(b(c)(d)(e))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.a(bcde)",
+  "params": 5,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "E",
+  "name": "eagle",
+  "js": "a => b => c => d => e => a(b)(c(d)(e))",
+  "sources": [
+   "smullyan",
+   "loophp",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.ab(cde)",
+  "params": 5,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "D1",
+  "name": "dickcissel",
+  "js": "a => b => c => d => e => a(b)(c)(d(e))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.abc(de)",
+  "params": 5,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "D2",
+  "name": "dovekie",
+  "js": "a => b => c => d => e => a(b(c))(d(e))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.a(bc)(de)",
+  "params": 5,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "Γ",
+  "name": "gamma",
+  "js": "a => b => c => d => e => b(c(d))(a(b)(d)(e))",
+  "sources": [
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.b(cd)(abde)",
+  "params": 5,
+  "leaves": 7,
+  "sameAs": []
+ },
+ {
+  "symbol": "C**",
+  "name": "cardinal twice removed",
+  "js": "a => b => c => d => e => a(b)(c)(e)(d)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.abced",
+  "params": 5,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "R**",
+  "name": "robin twice removed",
+  "js": "a => b => c => d => e => a(b)(d)(e)(c)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.abdec",
+  "params": 5,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "F**",
+  "name": "finch twice removed",
+  "js": "a => b => c => d => e => a(b)(e)(d)(c)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.abedc",
+  "params": 5,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "V**",
+  "name": "vireo twice removed",
+  "js": "a => b => c => d => e => a(b)(e)(c)(d)",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": true,
+  "note": "",
+  "normal": "λabcde.abecd",
+  "params": 5,
+  "leaves": 5,
+  "sameAs": []
+ },
+ {
+  "symbol": "Ê",
+  "name": "bald eagle",
+  "js": "a => b => c => d => e => f => g => a(b(c)(d))(e(f)(g))",
+  "sources": [
+   "smullyan",
+   "lahteenmaki"
+  ],
+  "found": false,
+  "note": "beyond the bounds of the census",
+  "normal": "λabcdefg.a(bcd)(efg)",
+  "params": 7,
+  "leaves": 7,
+  "sameAs": []
+ },
+ {
+  "symbol": "Ω",
+  "name": "omega",
+  "js": "(a => a(a))(a => a(a))",
+  "sources": [
+   "loophp",
+   "wikipedia"
+  ],
+  "found": false,
+  "note": "no normal form: loop"
+ },
+ {
+  "symbol": "Y",
+  "name": "fixed point (Curry)",
+  "js": "f => (x => f(x(x)))(x => f(x(x)))",
+  "sources": [
+   "loophp",
+   "wikipedia"
+  ],
+  "found": false,
+  "note": "no normal form: budget"
+ },
+ {
+  "symbol": "Z",
+  "name": "strict fixed point",
+  "js": "f => (x => f(v => x(x)(v)))(x => f(v => x(x)(v)))",
+  "sources": [
+   "loophp"
+  ],
+  "found": false,
+  "note": "no normal form: budget"
+ },
+ {
+  "symbol": "Θ",
+  "name": "sage (Turing's fixed point)",
+  "js": "(a => b => b(a(a)(b)))(a => b => b(a(a)(b)))",
+  "sources": [
+   "smullyan",
+   "wikipedia"
+  ],
+  "found": false,
+  "note": "no normal form: budget"
+ },
+ {
+  "symbol": "ι",
+  "name": "iota (one-point basis)",
+  "js": "f => f(a => b => c => a(c)(b(c)))(a => b => a)",
+  "sources": [
+   "wikipedia"
+  ],
+  "found": false,
+  "note": "not a proper combinator",
+  "normal": "λa.a(λbcd.bd(cd))(λbc.b)"
+ }
+]

@@ -9,6 +9,8 @@ const FROZEN = [
   ".claude/skills/npm-vulnerability-check/**",
   // The legal text of the license, verbatim.
   "**/LICENSE",
+  // Written by the campaign (packages/maieutics): a second run must give the same bytes.
+  "packages/maieutics/results/**",
 ];
 
 export default defineConfig({
