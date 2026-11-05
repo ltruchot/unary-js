@@ -42,19 +42,19 @@
         "DEV_PORT": "5173"
       },
       "files": {
-        "SKILL.md": "57ce4c56af354548c730da8198c31ed84c55f3d04838b9c1218e8441564e8280",
+        "SKILL.md": "a66359269404410df79e484d1370099517ccc96b1bbb173ebeef2776460e966f",
         "references/editor.md": "f36d2bab6581749b7fdf1699bfa7a0837c479ef9685f92ea593e1ef2482c882a",
-        "references/traps.md": "0879d80d733a2766b3e0ba6604547e9e48ba66da26fb1aab1c520ce96e077e89"
+        "references/traps.md": "4645a61a03e6a65ff6dd70a65841005d923cb18a31b22fe79d61c13d3668036b"
       },
       "path": ".claude/skills/vp",
       "ref": "0.6.0",
-      "renderedHash": "0c66e345560a9d0ff9e9012a7250f82b7aa350cb2cd148c50374e49f46c2f901",
+      "renderedHash": "5c22b993449257ca8403df8b553dfa938f297e014d50ba5bb766fe84a919d180",
       "secrets": [],
-      "sha": "local:35ad5b6baec989da6c0f4b4bad5abf04c47f7d3074d4963d9fdef7c273c77268",
+      "sha": "local:4652aa09ab6a1ae6749a870e8b59d2f331a8b3b919e8f181cf2d1724e65891df",
       "skillPath": "skills/vp",
       "source": "qol-mini",
       "sourceType": "local",
-      "templateHash": "c069d65775bf2c66d1d1a6f33f4faa6bc6fcde2af8fb2fc43312faa2f4fc4b80"
+      "templateHash": "6bf9cf9e91b88c8d5bb15ac2581ca23f9c18766ef5cd9e62fe539f5675394bc9"
     }
   },
   "version": 1
