@@ -1,11 +1,6 @@
 ---
 name: vp-local
 description: This repo's Vite+ setup, on top of the shared `vp` skill - the library build (`vp pack`), the `exports` of the npm package, a release, Node and pnpm pinned for Vite+, and the lockfile. Use before touching packages/lib/package.json, a vite.config.ts, pnpm-workspace.yaml or pnpm-lock.yaml, and before a release.
-paths:
-  - "**/package.json"
-  - "**/vite.config.ts"
-  - "pnpm-workspace.yaml"
-  - "pnpm-lock.yaml"
 ---
 
 # Vite+ in unary-js
