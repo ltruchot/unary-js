@@ -54,8 +54,12 @@ test("safeY4", () => {
 const LONG = 10_000;
 const longList = [...Array.from({ length: LONG }).keys()];
 const longString = "a".repeat(LONG);
+// These two tests check that nothing overflows, not how fast it goes. Each takes about
+// 4.5 s alone (a copy of the list per step), right under the default 5 s: with another
+// package testing at the same time it timed out. The limit leaves room for a loaded machine.
+const STACK_SAFE = { timeout: 30_000 };
 
-test("the list functions are stack-safe", () => {
+test("the list functions are stack-safe", STACK_SAFE, () => {
   expect(sum(longList)).toBe((LONG * (LONG - 1)) / 2);
   expect(length(map(inc)(longList))).toBe(LONG);
   expect(length(filter(gt0)(longList))).toBe(LONG - 1);
@@ -65,7 +69,7 @@ test("the list functions are stack-safe", () => {
   expect(forEach(identity<number>)(longList)).toEqual([]);
 });
 
-test("the string functions are stack-safe", () => {
+test("the string functions are stack-safe", STACK_SAFE, () => {
   expect(strLength(longString)).toBe(LONG);
   expect(length(split(longString))).toBe(LONG);
   expect(strLength(padEnd("b")(LONG + 1000)(longString))).toBe(LONG + 1000);
