@@ -140,9 +140,10 @@ every number in it comes from `packages/maieutics/results/`.
 - A sentence of `tests/article.test.ts` must be on one line of `article.md`, or hold its
   `\n`.
 - Medium: each block of code and each table of `article.md` is a public gist of `ltruchot`
-  (`maieutics-2-*.js`, `*.md`), pasted as a link that Medium embeds. `.local/medium/build.py`
-  cuts the blocks into files and runs them, `.local/medium/to_page.py` writes the page to
-  paste, `.local/medium/urls.json` holds the 12 gist links. A block changed in the article is
+  (`maieutics-2-*.js`, `*.md`), pasted as a link that Medium embeds. From the repository
+  root, `python3 packages/maieutics/medium/build.py` cuts the blocks into `medium/gists/` and
+  runs them, `python3 packages/maieutics/medium/to_page.py` writes the page to paste
+  (`.local/maieutics-2-medium.html`), `medium/urls.json` holds the 12 gist links. A block changed in the article is
   changed in its gist too: `gh gist edit <id> <file>`.
 - A block of code is JavaScript that runs alone: it declares what it uses, and each
   `log(x); // y` prints `y`. `tests/article.test.ts` runs it with `log` only.

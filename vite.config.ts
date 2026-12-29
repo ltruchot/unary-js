@@ -11,6 +11,12 @@ const FROZEN = [
   "**/LICENSE",
   // Written by the campaign (packages/maieutics): a second run must give the same bytes.
   "packages/maieutics/results/**",
+  // One-off probes, kept as they ran while the article was written: a record of the
+  // questions asked, not library code. Rewriting them to the library's rules would change
+  // the record. The engine they import (packages/maieutics/src) stays under every rule.
+  "packages/maieutics/lab/**",
+  // Written by packages/maieutics/medium/build.py from article.md, and published as gists.
+  "packages/maieutics/medium/gists/**",
 ];
 
 export default defineConfig({
