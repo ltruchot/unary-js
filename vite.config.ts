@@ -4,9 +4,9 @@ import { defineConfig } from "vite-plus";
 // does not apply nested lint/fmt blocks). The library: packages/lib/vite.config.ts.
 const FROZEN = [
   // Managed by qol-mini (.claude/qol-mini.lock.json): updated there, never rewritten here.
-  ".claude/skills/vp/**",
-  ".claude/skills/qa-pr/**",
-  ".claude/skills/npm-vulnerability-check/**",
+  ".agents/skills/vp/**",
+  ".agents/skills/qa-pr/**",
+  ".agents/skills/npm-vulnerability-check/**",
   // The legal text of the license, verbatim.
   "**/LICENSE",
   // Written by the campaign (packages/maieutics): a second run must give the same bytes.
