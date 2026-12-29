@@ -1,0 +1,2430 @@
+{
+ "maxSize": 12,
+ "birds": 10308,
+ "products": {
+  "improper": 52669022,
+  "inGrid": 37323402,
+  "outside": 12009168,
+  "undecided": 4253272
+ },
+ "sieve": {
+  "bySize": [
+   {
+    "size": 2,
+    "birds": 1,
+    "primes": 1,
+    "saturated": true
+   },
+   {
+    "size": 3,
+    "birds": 2,
+    "primes": 2,
+    "saturated": true
+   },
+   {
+    "size": 4,
+    "birds": 4,
+    "primes": 2,
+    "saturated": true
+   },
+   {
+    "size": 5,
+    "birds": 7,
+    "primes": 3,
+    "saturated": true
+   },
+   {
+    "size": 6,
+    "birds": 14,
+    "primes": 7,
+    "saturated": true
+   },
+   {
+    "size": 7,
+    "birds": 34,
+    "primes": 13,
+    "saturated": true
+   },
+   {
+    "size": 8,
+    "birds": 83,
+    "primes": 22,
+    "saturated": true
+   }
+  ],
+  "checked": {
+   "found": 10137,
+   "confirmed": 10137,
+   "refuted": 0
+  },
+  "reach": [
+   {
+    "size": 2,
+    "birds": 1,
+    "rebuilt": 1
+   },
+   {
+    "size": 3,
+    "birds": 2,
+    "rebuilt": 2
+   },
+   {
+    "size": 4,
+    "birds": 4,
+    "rebuilt": 4
+   },
+   {
+    "size": 5,
+    "birds": 7,
+    "rebuilt": 7
+   },
+   {
+    "size": 6,
+    "birds": 14,
+    "rebuilt": 14
+   },
+   {
+    "size": 7,
+    "birds": 34,
+    "rebuilt": 34
+   },
+   {
+    "size": 8,
+    "birds": 83,
+    "rebuilt": 83
+   },
+   {
+    "size": 9,
+    "birds": 236,
+    "rebuilt": 236
+   },
+   {
+    "size": 10,
+    "birds": 689,
+    "rebuilt": 689
+   },
+   {
+    "size": 11,
+    "birds": 2143,
+    "rebuilt": 2119
+   },
+   {
+    "size": 12,
+    "birds": 7095,
+    "rebuilt": 6903
+   }
+  ],
+  "through": 12,
+  "ceiling": {
+   "size": 9,
+   "starling": "B C (C (B M Q2))",
+   "kestrel": "K"
+  }
+ },
+ "primes": [
+  {
+   "id": 0,
+   "bird": "I",
+   "js": "a => a",
+   "size": 2,
+   "proof": "no smaller bird"
+  },
+  {
+   "id": 1,
+   "bird": "Ki",
+   "js": "a => b => b",
+   "size": 3,
+   "proof": "no smaller bird drops an argument",
+   "reorders": "K"
+  },
+  {
+   "id": 2,
+   "bird": "K",
+   "js": "a => b => a",
+   "size": 3,
+   "proof": "no smaller bird drops an argument"
+  },
+  {
+   "id": 3,
+   "bird": "M",
+   "js": "a => a(a)",
+   "size": 4,
+   "proof": "no smaller bird repeats an argument"
+  },
+  {
+   "id": 6,
+   "bird": "[λabc.a]",
+   "js": "a => b => c => a",
+   "size": 4
+  },
+  {
+   "id": 8,
+   "bird": "T",
+   "js": "a => b => b(a)",
+   "size": 5,
+   "reorders": "I"
+  },
+  {
+   "id": 9,
+   "bird": "CKM",
+   "js": "a => b => a(a)",
+   "size": 5
+  },
+  {
+   "id": 13,
+   "bird": "[λabcd.a]",
+   "js": "a => b => c => d => a",
+   "size": 5
+  },
+  {
+   "id": 14,
+   "bird": "[λa.aaa]",
+   "js": "a => a(a)(a)",
+   "size": 6
+  },
+  {
+   "id": 15,
+   "bird": "[λa.a(aa)]",
+   "js": "a => a(a(a))",
+   "size": 6
+  },
+  {
+   "id": 18,
+   "bird": "[λabc.ca]",
+   "js": "a => b => c => c(a)",
+   "size": 6,
+   "reorders": "jalt"
+  },
+  {
+   "id": 20,
+   "bird": "[λabc.ba]",
+   "js": "a => b => c => b(a)",
+   "size": 6,
+   "reorders": "jalt"
+  },
+  {
+   "id": 21,
+   "bird": "jalt",
+   "js": "a => b => c => a(b)",
+   "size": 6
+  },
+  {
+   "id": 22,
+   "bird": "[λabc.aa]",
+   "js": "a => b => c => a(a)",
+   "size": 6
+  },
+  {
+   "id": 27,
+   "bird": "[λabcde.a]",
+   "js": "a => b => c => d => e => a",
+   "size": 6
+  },
+  {
+   "id": 29,
+   "bird": "[λab.bba]",
+   "js": "a => b => b(b)(a)",
+   "size": 7,
+   "reorders": "M"
+  },
+  {
+   "id": 30,
+   "bird": "[λab.bab]",
+   "js": "a => b => b(a)(b)",
+   "size": 7,
+   "reorders": "[λab.aba]"
+  },
+  {
+   "id": 31,
+   "bird": "W'",
+   "js": "a => b => b(a)(a)",
+   "size": 7,
+   "reorders": "W"
+  },
+  {
+   "id": 32,
+   "bird": "W",
+   "js": "a => b => a(b)(b)",
+   "size": 7
+  },
+  {
+   "id": 33,
+   "bird": "[λab.aba]",
+   "js": "a => b => a(b)(a)",
+   "size": 7
+  },
+  {
+   "id": 36,
+   "bird": "[λab.b(ba)]",
+   "js": "a => b => b(b(a))",
+   "size": 7,
+   "reorders": "[λab.a(ab)]"
+  },
+  {
+   "id": 37,
+   "bird": "O",
+   "js": "a => b => b(a(b))",
+   "size": 7
+  },
+  {
+   "id": 38,
+   "bird": "[λab.b(aa)]",
+   "js": "a => b => b(a(a))",
+   "size": 7,
+   "reorders": "L"
+  },
+  {
+   "id": 39,
+   "bird": "L",
+   "js": "a => b => a(b(b))",
+   "size": 7
+  },
+  {
+   "id": 40,
+   "bird": "[λab.a(ba)]",
+   "js": "a => b => a(b(a))",
+   "size": 7,
+   "reorders": "O"
+  },
+  {
+   "id": 41,
+   "bird": "[λab.a(ab)]",
+   "js": "a => b => a(a(b))",
+   "size": 7
+  },
+  {
+   "id": 52,
+   "bird": "[λabcd.ba]",
+   "js": "a => b => c => d => b(a)",
+   "size": 7,
+   "reorders": "[λabcd.ab]"
+  },
+  {
+   "id": 54,
+   "bird": "[λabcd.ab]",
+   "js": "a => b => c => d => a(b)",
+   "size": 7
+  },
+  {
+   "id": 72,
+   "bird": "F",
+   "js": "a => b => c => c(b)(a)",
+   "size": 8,
+   "reorders": "I"
+  },
+  {
+   "id": 74,
+   "bird": "V",
+   "js": "a => b => c => c(a)(b)",
+   "size": 8,
+   "reorders": "I"
+  },
+  {
+   "id": 78,
+   "bird": "R",
+   "js": "a => b => c => b(c)(a)",
+   "size": 8,
+   "reorders": "I"
+  },
+  {
+   "id": 80,
+   "bird": "[λabc.bba]",
+   "js": "a => b => c => b(b)(a)",
+   "size": 8,
+   "reorders": "[λabc.aab]"
+  },
+  {
+   "id": 81,
+   "bird": "[λabc.bab]",
+   "js": "a => b => c => b(a)(b)",
+   "size": 8,
+   "reorders": "[λabc.aba]"
+  },
+  {
+   "id": 82,
+   "bird": "[λabc.baa]",
+   "js": "a => b => c => b(a)(a)",
+   "size": 8,
+   "reorders": "[λabc.abb]"
+  },
+  {
+   "id": 84,
+   "bird": "C",
+   "js": "a => b => c => a(c)(b)",
+   "size": 8,
+   "reorders": "I"
+  },
+  {
+   "id": 86,
+   "bird": "[λabc.abb]",
+   "js": "a => b => c => a(b)(b)",
+   "size": 8
+  },
+  {
+   "id": 87,
+   "bird": "[λabc.aba]",
+   "js": "a => b => c => a(b)(a)",
+   "size": 8
+  },
+  {
+   "id": 95,
+   "bird": "Q4",
+   "js": "a => b => c => c(b(a))",
+   "size": 8,
+   "reorders": "B"
+  },
+  {
+   "id": 97,
+   "bird": "Q3",
+   "js": "a => b => c => c(a(b))",
+   "size": 8,
+   "reorders": "B"
+  },
+  {
+   "id": 101,
+   "bird": "Q2",
+   "js": "a => b => c => b(c(a))",
+   "size": 8,
+   "reorders": "B"
+  },
+  {
+   "id": 104,
+   "bird": "[λabc.b(ba)]",
+   "js": "a => b => c => b(b(a))",
+   "size": 8,
+   "reorders": "[λabc.a(ab)]"
+  },
+  {
+   "id": 105,
+   "bird": "Q",
+   "js": "a => b => c => b(a(c))",
+   "size": 8,
+   "reorders": "B"
+  },
+  {
+   "id": 106,
+   "bird": "[λabc.b(ab)]",
+   "js": "a => b => c => b(a(b))",
+   "size": 8,
+   "reorders": "[λabc.a(ba)]"
+  },
+  {
+   "id": 109,
+   "bird": "Q1",
+   "js": "a => b => c => a(c(b))",
+   "size": 8,
+   "reorders": "B"
+  },
+  {
+   "id": 111,
+   "bird": "B",
+   "js": "a => b => c => a(b(c))",
+   "size": 8
+  },
+  {
+   "id": 112,
+   "bird": "[λabc.a(bb)]",
+   "js": "a => b => c => a(b(b))",
+   "size": 8
+  },
+  {
+   "id": 113,
+   "bird": "[λabc.a(ba)]",
+   "js": "a => b => c => a(b(a))",
+   "size": 8
+  },
+  {
+   "id": 115,
+   "bird": "[λabc.a(ab)]",
+   "js": "a => b => c => a(a(b))",
+   "size": 8
+  },
+  {
+   "id": 133,
+   "bird": "[λabcde.ba]",
+   "js": "a => b => c => d => e => b(a)",
+   "size": 8,
+   "reorders": "[λabcde.ab]"
+  },
+  {
+   "id": 136,
+   "bird": "[λabcde.ab]",
+   "js": "a => b => c => d => e => a(b)",
+   "size": 8
+  }
+ ],
+ "atoms": {
+  "cells": [
+   {
+    "params": 1,
+    "leaves": 1,
+    "birds": 1,
+    "atoms": 1,
+    "saturated": true
+   },
+   {
+    "params": 2,
+    "leaves": 1,
+    "birds": 2,
+    "atoms": 2,
+    "saturated": true
+   },
+   {
+    "params": 1,
+    "leaves": 2,
+    "birds": 1,
+    "atoms": 1,
+    "saturated": true
+   },
+   {
+    "params": 3,
+    "leaves": 1,
+    "birds": 3,
+    "atoms": 1,
+    "saturated": true
+   },
+   {
+    "params": 2,
+    "leaves": 2,
+    "birds": 3,
+    "atoms": 2,
+    "saturated": true
+   },
+   {
+    "params": 4,
+    "leaves": 1,
+    "birds": 4,
+    "atoms": 1,
+    "saturated": true
+   },
+   {
+    "params": 1,
+    "leaves": 3,
+    "birds": 2,
+    "atoms": 2,
+    "saturated": true
+   },
+   {
+    "params": 3,
+    "leaves": 2,
+    "birds": 7,
+    "atoms": 4,
+    "saturated": true
+   },
+   {
+    "params": 5,
+    "leaves": 1,
+    "birds": 5,
+    "atoms": 1,
+    "saturated": true
+   },
+   {
+    "params": 2,
+    "leaves": 3,
+    "birds": 15,
+    "atoms": 13,
+    "saturated": true
+   },
+   {
+    "params": 4,
+    "leaves": 2,
+    "birds": 13,
+    "atoms": 2,
+    "saturated": true
+   },
+   {
+    "params": 6,
+    "leaves": 1,
+    "birds": 6,
+    "atoms": 1,
+    "saturated": true
+   },
+   {
+    "params": 1,
+    "leaves": 4,
+    "birds": 5,
+    "atoms": 5,
+    "saturated": true
+   },
+   {
+    "params": 3,
+    "leaves": 3,
+    "birds": 50,
+    "atoms": 20,
+    "saturated": true
+   },
+   {
+    "params": 5,
+    "leaves": 2,
+    "birds": 21,
+    "atoms": 2,
+    "saturated": true
+   },
+   {
+    "params": 7,
+    "leaves": 1,
+    "birds": 7,
+    "atoms": 1,
+    "saturated": true
+   },
+   {
+    "params": 2,
+    "leaves": 4,
+    "birds": 78,
+    "atoms": 64,
+    "saturated": true
+   },
+   {
+    "params": 4,
+    "leaves": 3,
+    "birds": 119,
+    "atoms": 0,
+    "saturated": false
+   },
+   {
+    "params": 6,
+    "leaves": 2,
+    "birds": 31,
+    "atoms": 2,
+    "saturated": true
+   },
+   {
+    "params": 8,
+    "leaves": 1,
+    "birds": 8,
+    "atoms": 1,
+    "saturated": true
+   },
+   {
+    "params": 1,
+    "leaves": 5,
+    "birds": 14,
+    "atoms": 14,
+    "saturated": true
+   },
+   {
+    "params": 3,
+    "leaves": 4,
+    "birds": 389,
+    "atoms": 0,
+    "saturated": false
+   },
+   {
+    "params": 5,
+    "leaves": 3,
+    "birds": 234,
+    "atoms": 0,
+    "saturated": false
+   },
+   {
+    "params": 7,
+    "leaves": 2,
+    "birds": 43,
+    "atoms": 2,
+    "saturated": true
+   },
+   {
+    "params": 9,
+    "leaves": 1,
+    "birds": 9,
+    "atoms": 1,
+    "saturated": true
+   }
+  ],
+  "checked": {
+   "found": 927,
+   "confirmed": 927,
+   "refuted": 0
+  },
+  "through": 12,
+  "upTo": 10,
+  "total": 143,
+  "notPrime": [
+   {
+    "id": 34,
+    "bird": "[λab.aaa]",
+    "js": "a => b => a(a)(a)",
+    "size": 7
+   },
+   {
+    "id": 42,
+    "bird": "[λab.a(aa)]",
+    "js": "a => b => a(a(a))",
+    "size": 7
+   },
+   {
+    "id": 61,
+    "bird": "[λabcdef.a]",
+    "js": "a => b => c => d => e => f => a",
+    "size": 7
+   },
+   {
+    "id": 62,
+    "bird": "[λa.aaaa]",
+    "js": "a => a(a)(a)(a)",
+    "size": 8
+   },
+   {
+    "id": 63,
+    "bird": "[λa.a(aa)a]",
+    "js": "a => a(a(a))(a)",
+    "size": 8
+   },
+   {
+    "id": 64,
+    "bird": "[λa.aa(aa)]",
+    "js": "a => a(a)(a(a))",
+    "size": 8
+   },
+   {
+    "id": 65,
+    "bird": "[λa.a(aaa)]",
+    "js": "a => a(a(a)(a))",
+    "size": 8
+   },
+   {
+    "id": 66,
+    "bird": "[λa.a(a(aa))]",
+    "js": "a => a(a(a(a)))",
+    "size": 8
+   },
+   {
+    "id": 144,
+    "bird": "[λabcdefg.a]",
+    "js": "a => b => c => d => e => f => g => a",
+    "size": 8
+   },
+   {
+    "id": 146,
+    "bird": "[λab.bbba]",
+    "js": "a => b => b(b)(b)(a)",
+    "size": 9,
+    "reorders": "[λa.aaa]"
+   },
+   {
+    "id": 147,
+    "bird": "[λab.bbab]",
+    "js": "a => b => b(b)(a)(b)",
+    "size": 9,
+    "reorders": "[λab.aaba]"
+   },
+   {
+    "id": 148,
+    "bird": "[λab.bbaa]",
+    "js": "a => b => b(b)(a)(a)",
+    "size": 9,
+    "reorders": "[λab.aabb]"
+   },
+   {
+    "id": 149,
+    "bird": "[λab.babb]",
+    "js": "a => b => b(a)(b)(b)",
+    "size": 9,
+    "reorders": "[λab.abaa]"
+   },
+   {
+    "id": 150,
+    "bird": "[λab.baba]",
+    "js": "a => b => b(a)(b)(a)",
+    "size": 9,
+    "reorders": "[λab.abab]"
+   },
+   {
+    "id": 151,
+    "bird": "[λab.baab]",
+    "js": "a => b => b(a)(a)(b)",
+    "size": 9,
+    "reorders": "[λab.abba]"
+   },
+   {
+    "id": 152,
+    "bird": "[λab.baaa]",
+    "js": "a => b => b(a)(a)(a)",
+    "size": 9,
+    "reorders": "[λab.abbb]"
+   },
+   {
+    "id": 154,
+    "bird": "[λab.abba]",
+    "js": "a => b => a(b)(b)(a)",
+    "size": 9
+   },
+   {
+    "id": 155,
+    "bird": "[λab.abab]",
+    "js": "a => b => a(b)(a)(b)",
+    "size": 9
+   },
+   {
+    "id": 156,
+    "bird": "[λab.abaa]",
+    "js": "a => b => a(b)(a)(a)",
+    "size": 9
+   },
+   {
+    "id": 158,
+    "bird": "[λab.aaba]",
+    "js": "a => b => a(a)(b)(a)",
+    "size": 9
+   },
+   {
+    "id": 159,
+    "bird": "[λab.aaaa]",
+    "js": "a => b => a(a)(a)(a)",
+    "size": 9
+   },
+   {
+    "id": 161,
+    "bird": "[λab.b(bb)a]",
+    "js": "a => b => b(b(b))(a)",
+    "size": 9,
+    "reorders": "[λa.a(aa)]"
+   },
+   {
+    "id": 162,
+    "bird": "[λab.b(ba)b]",
+    "js": "a => b => b(b(a))(b)",
+    "size": 9,
+    "reorders": "[λab.a(ab)a]"
+   },
+   {
+    "id": 163,
+    "bird": "[λab.b(ba)a]",
+    "js": "a => b => b(b(a))(a)",
+    "size": 9,
+    "reorders": "[λab.a(ab)b]"
+   },
+   {
+    "id": 164,
+    "bird": "[λab.b(ab)b]",
+    "js": "a => b => b(a(b))(b)",
+    "size": 9,
+    "reorders": "[λab.a(ba)a]"
+   },
+   {
+    "id": 165,
+    "bird": "[λab.b(ab)a]",
+    "js": "a => b => b(a(b))(a)",
+    "size": 9,
+    "reorders": "[λab.a(ba)b]"
+   },
+   {
+    "id": 167,
+    "bird": "[λab.b(aa)a]",
+    "js": "a => b => b(a(a))(a)",
+    "size": 9,
+    "reorders": "[λab.a(bb)b]"
+   },
+   {
+    "id": 169,
+    "bird": "[λab.bb(ba)]",
+    "js": "a => b => b(b)(b(a))",
+    "size": 9,
+    "reorders": "[λab.aa(ab)]"
+   },
+   {
+    "id": 170,
+    "bird": "[λab.bb(ab)]",
+    "js": "a => b => b(b)(a(b))",
+    "size": 9,
+    "reorders": "[λab.aa(ba)]"
+   },
+   {
+    "id": 172,
+    "bird": "[λab.ba(bb)]",
+    "js": "a => b => b(a)(b(b))",
+    "size": 9,
+    "reorders": "[λab.ab(aa)]"
+   },
+   {
+    "id": 173,
+    "bird": "[λab.ba(ba)]",
+    "js": "a => b => b(a)(b(a))",
+    "size": 9,
+    "reorders": "M2"
+   },
+   {
+    "id": 174,
+    "bird": "[λab.ba(ab)]",
+    "js": "a => b => b(a)(a(b))",
+    "size": 9,
+    "reorders": "[λab.ab(ba)]"
+   },
+   {
+    "id": 175,
+    "bird": "[λab.ba(aa)]",
+    "js": "a => b => b(a)(a(a))",
+    "size": 9,
+    "reorders": "[λab.ab(bb)]"
+   },
+   {
+    "id": 176,
+    "bird": "[λab.a(bb)b]",
+    "js": "a => b => a(b(b))(b)",
+    "size": 9
+   },
+   {
+    "id": 177,
+    "bird": "[λab.a(bb)a]",
+    "js": "a => b => a(b(b))(a)",
+    "size": 9
+   },
+   {
+    "id": 178,
+    "bird": "[λab.a(ba)b]",
+    "js": "a => b => a(b(a))(b)",
+    "size": 9
+   },
+   {
+    "id": 179,
+    "bird": "[λab.a(ba)a]",
+    "js": "a => b => a(b(a))(a)",
+    "size": 9
+   },
+   {
+    "id": 180,
+    "bird": "[λab.a(ab)b]",
+    "js": "a => b => a(a(b))(b)",
+    "size": 9
+   },
+   {
+    "id": 181,
+    "bird": "[λab.a(ab)a]",
+    "js": "a => b => a(a(b))(a)",
+    "size": 9
+   },
+   {
+    "id": 182,
+    "bird": "[λab.a(aa)a]",
+    "js": "a => b => a(a(a))(a)",
+    "size": 9
+   },
+   {
+    "id": 183,
+    "bird": "[λab.ab(bb)]",
+    "js": "a => b => a(b)(b(b))",
+    "size": 9
+   },
+   {
+    "id": 184,
+    "bird": "[λab.ab(ba)]",
+    "js": "a => b => a(b)(b(a))",
+    "size": 9
+   },
+   {
+    "id": 185,
+    "bird": "M2",
+    "js": "a => b => a(b)(a(b))",
+    "size": 9
+   },
+   {
+    "id": 186,
+    "bird": "[λab.ab(aa)]",
+    "js": "a => b => a(b)(a(a))",
+    "size": 9
+   },
+   {
+    "id": 188,
+    "bird": "[λab.aa(ba)]",
+    "js": "a => b => a(a)(b(a))",
+    "size": 9
+   },
+   {
+    "id": 189,
+    "bird": "[λab.aa(ab)]",
+    "js": "a => b => a(a)(a(b))",
+    "size": 9
+   },
+   {
+    "id": 192,
+    "bird": "[λab.b(bba)]",
+    "js": "a => b => b(b(b)(a))",
+    "size": 9,
+    "reorders": "[λab.a(aab)]"
+   },
+   {
+    "id": 193,
+    "bird": "[λab.b(bab)]",
+    "js": "a => b => b(b(a)(b))",
+    "size": 9,
+    "reorders": "[λab.a(aba)]"
+   },
+   {
+    "id": 194,
+    "bird": "[λab.b(baa)]",
+    "js": "a => b => b(b(a)(a))",
+    "size": 9,
+    "reorders": "[λab.a(abb)]"
+   },
+   {
+    "id": 195,
+    "bird": "[λab.b(abb)]",
+    "js": "a => b => b(a(b)(b))",
+    "size": 9,
+    "reorders": "[λab.a(baa)]"
+   },
+   {
+    "id": 196,
+    "bird": "[λab.b(aba)]",
+    "js": "a => b => b(a(b)(a))",
+    "size": 9,
+    "reorders": "[λab.a(bab)]"
+   },
+   {
+    "id": 198,
+    "bird": "[λab.b(aaa)]",
+    "js": "a => b => b(a(a)(a))",
+    "size": 9,
+    "reorders": "[λab.a(bbb)]"
+   },
+   {
+    "id": 200,
+    "bird": "[λab.b(b(ba))]",
+    "js": "a => b => b(b(b(a)))",
+    "size": 9,
+    "reorders": "[λab.a(a(ab))]"
+   },
+   {
+    "id": 203,
+    "bird": "[λab.b(a(bb))]",
+    "js": "a => b => b(a(b(b)))",
+    "size": 9,
+    "reorders": "[λab.a(b(aa))]"
+   },
+   {
+    "id": 204,
+    "bird": "[λab.b(a(ba))]",
+    "js": "a => b => b(a(b(a)))",
+    "size": 9,
+    "reorders": "[λab.a(b(ab))]"
+   },
+   {
+    "id": 205,
+    "bird": "[λab.b(a(ab))]",
+    "js": "a => b => b(a(a(b)))",
+    "size": 9,
+    "reorders": "[λab.a(b(ba))]"
+   },
+   {
+    "id": 206,
+    "bird": "[λab.b(a(aa))]",
+    "js": "a => b => b(a(a(a)))",
+    "size": 9,
+    "reorders": "[λab.a(b(bb))]"
+   },
+   {
+    "id": 207,
+    "bird": "[λab.a(bbb)]",
+    "js": "a => b => a(b(b)(b))",
+    "size": 9
+   },
+   {
+    "id": 208,
+    "bird": "[λab.a(bba)]",
+    "js": "a => b => a(b(b)(a))",
+    "size": 9,
+    "reorders": "U"
+   },
+   {
+    "id": 209,
+    "bird": "[λab.a(bab)]",
+    "js": "a => b => a(b(a)(b))",
+    "size": 9
+   },
+   {
+    "id": 210,
+    "bird": "[λab.a(baa)]",
+    "js": "a => b => a(b(a)(a))",
+    "size": 9
+   },
+   {
+    "id": 211,
+    "bird": "[λab.a(abb)]",
+    "js": "a => b => a(a(b)(b))",
+    "size": 9
+   },
+   {
+    "id": 212,
+    "bird": "[λab.a(aba)]",
+    "js": "a => b => a(a(b)(a))",
+    "size": 9
+   },
+   {
+    "id": 213,
+    "bird": "[λab.a(aab)]",
+    "js": "a => b => a(a(a)(b))",
+    "size": 9
+   },
+   {
+    "id": 214,
+    "bird": "[λab.a(aaa)]",
+    "js": "a => b => a(a(a)(a))",
+    "size": 9
+   },
+   {
+    "id": 215,
+    "bird": "[λab.a(b(bb))]",
+    "js": "a => b => a(b(b(b)))",
+    "size": 9
+   },
+   {
+    "id": 216,
+    "bird": "[λab.a(b(ba))]",
+    "js": "a => b => a(b(b(a)))",
+    "size": 9
+   },
+   {
+    "id": 217,
+    "bird": "[λab.a(b(ab))]",
+    "js": "a => b => a(b(a(b)))",
+    "size": 9
+   },
+   {
+    "id": 218,
+    "bird": "[λab.a(b(aa))]",
+    "js": "a => b => a(b(a(a)))",
+    "size": 9
+   },
+   {
+    "id": 219,
+    "bird": "[λab.a(a(bb))]",
+    "js": "a => b => a(a(b(b)))",
+    "size": 9
+   },
+   {
+    "id": 220,
+    "bird": "[λab.a(a(ba))]",
+    "js": "a => b => a(a(b(a)))",
+    "size": 9
+   },
+   {
+    "id": 221,
+    "bird": "[λab.a(a(ab))]",
+    "js": "a => b => a(a(a(b)))",
+    "size": 9
+   },
+   {
+    "id": 222,
+    "bird": "[λab.a(a(aa))]",
+    "js": "a => b => a(a(a(a)))",
+    "size": 9
+   },
+   {
+    "id": 367,
+    "bird": "[λabcdef.ba]",
+    "js": "a => b => c => d => e => f => b(a)",
+    "size": 9,
+    "reorders": "[λabcdef.ab]"
+   },
+   {
+    "id": 371,
+    "bird": "[λabcdef.ab]",
+    "js": "a => b => c => d => e => f => a(b)",
+    "size": 9
+   },
+   {
+    "id": 380,
+    "bird": "[λabcdefgh.a]",
+    "js": "a => b => c => d => e => f => g => h => a",
+    "size": 9
+   },
+   {
+    "id": 381,
+    "bird": "[λa.aaaaa]",
+    "js": "a => a(a)(a)(a)(a)",
+    "size": 10
+   },
+   {
+    "id": 382,
+    "bird": "[λa.a(aa)aa]",
+    "js": "a => a(a(a))(a)(a)",
+    "size": 10
+   },
+   {
+    "id": 383,
+    "bird": "[λa.aa(aa)a]",
+    "js": "a => a(a)(a(a))(a)",
+    "size": 10
+   },
+   {
+    "id": 384,
+    "bird": "[λa.aaa(aa)]",
+    "js": "a => a(a)(a)(a(a))",
+    "size": 10
+   },
+   {
+    "id": 385,
+    "bird": "[λa.a(aaa)a]",
+    "js": "a => a(a(a)(a))(a)",
+    "size": 10
+   },
+   {
+    "id": 386,
+    "bird": "[λa.a(a(aa))a]",
+    "js": "a => a(a(a(a)))(a)",
+    "size": 10
+   },
+   {
+    "id": 387,
+    "bird": "[λa.a(aa)(aa)]",
+    "js": "a => a(a(a))(a(a))",
+    "size": 10
+   },
+   {
+    "id": 388,
+    "bird": "[λa.aa(aaa)]",
+    "js": "a => a(a)(a(a)(a))",
+    "size": 10
+   },
+   {
+    "id": 389,
+    "bird": "[λa.aa(a(aa))]",
+    "js": "a => a(a)(a(a(a)))",
+    "size": 10
+   },
+   {
+    "id": 390,
+    "bird": "[λa.a(aaaa)]",
+    "js": "a => a(a(a)(a)(a))",
+    "size": 10
+   },
+   {
+    "id": 391,
+    "bird": "[λa.a(a(aa)a)]",
+    "js": "a => a(a(a(a))(a))",
+    "size": 10
+   },
+   {
+    "id": 392,
+    "bird": "[λa.a(aa(aa))]",
+    "js": "a => a(a(a)(a(a)))",
+    "size": 10
+   },
+   {
+    "id": 393,
+    "bird": "[λa.a(a(aaa))]",
+    "js": "a => a(a(a(a)(a)))",
+    "size": 10
+   },
+   {
+    "id": 394,
+    "bird": "[λa.a(a(a(aa)))]",
+    "js": "a => a(a(a(a(a))))",
+    "size": 10
+   },
+   {
+    "id": 1054,
+    "bird": "[λabcdefg.ba]",
+    "js": "a => b => c => d => e => f => g => b(a)",
+    "size": 10,
+    "reorders": "[λabcdefg.ab]"
+   },
+   {
+    "id": 1059,
+    "bird": "[λabcdefg.ab]",
+    "js": "a => b => c => d => e => f => g => a(b)",
+    "size": 10
+   },
+   {
+    "id": 1069,
+    "bird": "[λabcdefghi.a]",
+    "js": "a => b => c => d => e => f => g => h => i => a",
+    "size": 10
+   }
+  ]
+ },
+ "primeEffects": {
+  "I": 1,
+  "K": 8,
+  "W": 4,
+  "C": 5,
+  "KW": 4,
+  "BW": 4,
+  "CK": 4,
+  "CW": 3,
+  "BCW": 3,
+  "CKW": 3,
+  "BC": 5,
+  "BCKW": 2,
+  "B": 1,
+  "BKW": 3
+ },
+ "makers": [
+  {
+   "id": 2,
+   "bird": "K",
+   "js": "a => b => a",
+   "size": 3,
+   "score": 503
+  },
+  {
+   "id": 21,
+   "bird": "jalt",
+   "js": "a => b => c => a(b)",
+   "size": 6,
+   "score": 489
+  },
+  {
+   "id": 6,
+   "bird": "[λabc.a]",
+   "js": "a => b => c => a",
+   "size": 4,
+   "score": 429
+  },
+  {
+   "id": 53,
+   "bird": "[λabcd.ac]",
+   "js": "a => b => c => d => a(c)",
+   "size": 7,
+   "score": 405
+  },
+  {
+   "id": 54,
+   "bird": "[λabcd.ab]",
+   "js": "a => b => c => d => a(b)",
+   "size": 7,
+   "score": 392
+  },
+  {
+   "id": 270,
+   "bird": "[λabcd.acb]",
+   "js": "a => b => c => d => a(c)(b)",
+   "size": 9,
+   "score": 371
+  },
+  {
+   "id": 266,
+   "bird": "[λabcd.adc]",
+   "js": "a => b => c => d => a(d)(c)",
+   "size": 9,
+   "score": 352
+  },
+  {
+   "id": 267,
+   "bird": "[λabcd.adb]",
+   "js": "a => b => c => d => a(d)(b)",
+   "size": 9,
+   "score": 348
+  },
+  {
+   "id": 272,
+   "bird": "jalt'",
+   "js": "a => b => c => d => a(b)(c)",
+   "size": 9,
+   "score": 310
+  },
+  {
+   "id": 13,
+   "bird": "[λabcd.a]",
+   "js": "a => b => c => d => a",
+   "size": 5,
+   "score": 230
+  },
+  {
+   "id": 878,
+   "bird": "[λabcde.adc]",
+   "js": "a => b => c => d => e => a(d)(c)",
+   "size": 10,
+   "score": 228
+  },
+  {
+   "id": 879,
+   "bird": "[λabcde.adb]",
+   "js": "a => b => c => d => e => a(d)(b)",
+   "size": 10,
+   "score": 224
+  },
+  {
+   "id": 39,
+   "bird": "L",
+   "js": "a => b => a(b(b))",
+   "size": 7,
+   "score": 221
+  },
+  {
+   "id": 134,
+   "bird": "[λabcde.ad]",
+   "js": "a => b => c => d => e => a(d)",
+   "size": 8,
+   "score": 193
+  },
+  {
+   "id": 883,
+   "bird": "[λabcde.acb]",
+   "js": "a => b => c => d => e => a(c)(b)",
+   "size": 10,
+   "score": 181
+  },
+  {
+   "id": 135,
+   "bird": "[λabcde.ac]",
+   "js": "a => b => c => d => e => a(c)",
+   "size": 8,
+   "score": 179
+  },
+  {
+   "id": 136,
+   "bird": "[λabcde.ab]",
+   "js": "a => b => c => d => e => a(b)",
+   "size": 8,
+   "score": 175
+  },
+  {
+   "id": 575,
+   "bird": "[λabc.a(cb)c]",
+   "js": "a => b => c => a(c(b))(c)",
+   "size": 10,
+   "score": 154
+  },
+  {
+   "id": 582,
+   "bird": "[λabc.a(bc)b]",
+   "js": "a => b => c => a(b(c))(b)",
+   "size": 10,
+   "score": 151
+  },
+  {
+   "id": 573,
+   "bird": "[λabc.a(cc)b]",
+   "js": "a => b => c => a(c(c))(b)",
+   "size": 10,
+   "score": 147
+  },
+  {
+   "id": 576,
+   "bird": "[λabc.a(cb)b]",
+   "js": "a => b => c => a(c(b))(b)",
+   "size": 10,
+   "score": 147
+  },
+  {
+   "id": 581,
+   "bird": "S'",
+   "js": "a => b => c => a(b(c))(c)",
+   "size": 10,
+   "score": 145
+  },
+  {
+   "id": 109,
+   "bird": "Q1",
+   "js": "a => b => c => a(c(b))",
+   "size": 8,
+   "score": 124
+  },
+  {
+   "id": 111,
+   "bird": "B",
+   "js": "a => b => c => a(b(c))",
+   "size": 8,
+   "score": 122
+  },
+  {
+   "id": 108,
+   "bird": "[λabc.a(cc)]",
+   "js": "a => b => c => a(c(c))",
+   "size": 8,
+   "score": 107
+  },
+  {
+   "id": 112,
+   "bird": "[λabc.a(bb)]",
+   "js": "a => b => c => a(b(b))",
+   "size": 8,
+   "score": 96
+  },
+  {
+   "id": 27,
+   "bird": "[λabcde.a]",
+   "js": "a => b => c => d => e => a",
+   "size": 6,
+   "score": 91
+  },
+  {
+   "id": 176,
+   "bird": "[λab.a(bb)b]",
+   "js": "a => b => a(b(b))(b)",
+   "size": 9,
+   "score": 71
+  },
+  {
+   "id": 572,
+   "bird": "[λabc.a(cc)c]",
+   "js": "a => b => c => a(c(c))(c)",
+   "size": 10,
+   "score": 69
+  },
+  {
+   "id": 1693,
+   "bird": "F*",
+   "js": "a => b => c => d => a(d)(c)(b)",
+   "size": 11,
+   "score": 62
+  }
+ ],
+ "named": [
+  {
+   "id": 0,
+   "bird": "I",
+   "js": "a => a",
+   "size": 2,
+   "madeBy": "prime"
+  },
+  {
+   "id": 1,
+   "bird": "Ki",
+   "js": "a => b => b",
+   "size": 3,
+   "madeBy": "prime"
+  },
+  {
+   "id": 2,
+   "bird": "K",
+   "js": "a => b => a",
+   "size": 3,
+   "madeBy": "prime"
+  },
+  {
+   "id": 3,
+   "bird": "M",
+   "js": "a => a(a)",
+   "size": 4,
+   "madeBy": "prime"
+  },
+  {
+   "id": 7,
+   "bird": "KM",
+   "js": "a => b => b(b)",
+   "size": 5,
+   "madeBy": "K M"
+  },
+  {
+   "id": 8,
+   "bird": "T",
+   "js": "a => b => b(a)",
+   "size": 5,
+   "madeBy": "prime"
+  },
+  {
+   "id": 9,
+   "bird": "CKM",
+   "js": "a => b => a(a)",
+   "size": 5,
+   "madeBy": "prime"
+  },
+  {
+   "id": 21,
+   "bird": "jalt",
+   "js": "a => b => c => a(b)",
+   "size": 6,
+   "madeBy": "prime"
+  },
+  {
+   "id": 31,
+   "bird": "W'",
+   "js": "a => b => b(a)(a)",
+   "size": 7,
+   "madeBy": "prime"
+  },
+  {
+   "id": 32,
+   "bird": "W",
+   "js": "a => b => a(b)(b)",
+   "size": 7,
+   "madeBy": "prime"
+  },
+  {
+   "id": 37,
+   "bird": "O",
+   "js": "a => b => b(a(b))",
+   "size": 7,
+   "madeBy": "prime"
+  },
+  {
+   "id": 39,
+   "bird": "L",
+   "js": "a => b => a(b(b))",
+   "size": 7,
+   "madeBy": "prime"
+  },
+  {
+   "id": 72,
+   "bird": "F",
+   "js": "a => b => c => c(b)(a)",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 74,
+   "bird": "V",
+   "js": "a => b => c => c(a)(b)",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 78,
+   "bird": "R",
+   "js": "a => b => c => b(c)(a)",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 84,
+   "bird": "C",
+   "js": "a => b => c => a(c)(b)",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 95,
+   "bird": "Q4",
+   "js": "a => b => c => c(b(a))",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 97,
+   "bird": "Q3",
+   "js": "a => b => c => c(a(b))",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 101,
+   "bird": "Q2",
+   "js": "a => b => c => b(c(a))",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 105,
+   "bird": "Q",
+   "js": "a => b => c => b(a(c))",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 109,
+   "bird": "Q1",
+   "js": "a => b => c => a(c(b))",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 111,
+   "bird": "B",
+   "js": "a => b => c => a(b(c))",
+   "size": 8,
+   "madeBy": "prime"
+  },
+  {
+   "id": 185,
+   "bird": "M2",
+   "js": "a => b => a(b)(a(b))",
+   "size": 9,
+   "madeBy": "B M"
+  },
+  {
+   "id": 197,
+   "bird": "U",
+   "js": "a => b => b(a(a)(b))",
+   "size": 9,
+   "madeBy": "L O"
+  },
+  {
+   "id": 272,
+   "bird": "jalt'",
+   "js": "a => b => c => d => a(b)(c)",
+   "size": 9,
+   "madeBy": "B jalt"
+  },
+  {
+   "id": 454,
+   "bird": "W*",
+   "js": "a => b => c => a(b)(c)(c)",
+   "size": 10,
+   "madeBy": "B W"
+  },
+  {
+   "id": 455,
+   "bird": "H",
+   "js": "a => b => c => a(b)(c)(b)",
+   "size": 10,
+   "madeBy": "B W (B C)"
+  },
+  {
+   "id": 581,
+   "bird": "S'",
+   "js": "a => b => c => a(b(c))(c)",
+   "size": 10,
+   "madeBy": "C (B C (B W (B V)))"
+  },
+  {
+   "id": 598,
+   "bird": "S",
+   "js": "a => b => c => a(c)(b(c))",
+   "size": 10,
+   "madeBy": "B C (C (B M Q2))"
+  },
+  {
+   "id": 1693,
+   "bird": "F*",
+   "js": "a => b => c => d => a(d)(c)(b)",
+   "size": 11,
+   "madeBy": "W (L Q) (B C)"
+  },
+  {
+   "id": 1696,
+   "bird": "V*",
+   "js": "a => b => c => d => a(d)(b)(c)",
+   "size": 11,
+   "madeBy": "[λab.a(ab)] (M (B C))"
+  },
+  {
+   "id": 1705,
+   "bird": "R*",
+   "js": "a => b => c => d => a(c)(d)(b)",
+   "size": 11,
+   "madeBy": "M (B C)"
+  },
+  {
+   "id": 1717,
+   "bird": "C*",
+   "js": "a => b => c => d => a(b)(d)(c)",
+   "size": 11,
+   "madeBy": "B C"
+  },
+  {
+   "id": 2138,
+   "bird": "C'",
+   "js": "a => b => c => d => a(b(d))(c)",
+   "size": 11,
+   "madeBy": "B reordered"
+  },
+  {
+   "id": 2172,
+   "bird": "G",
+   "js": "a => b => c => d => a(d)(b(c))",
+   "size": 11,
+   "madeBy": "M B C"
+  },
+  {
+   "id": 2199,
+   "bird": "D",
+   "js": "a => b => c => d => a(b)(c(d))",
+   "size": 11,
+   "madeBy": "M B"
+  },
+  {
+   "id": 2647,
+   "bird": "B1",
+   "js": "a => b => c => d => a(b(c)(d))",
+   "size": 11,
+   "madeBy": "[λa.aaa] B"
+  },
+  {
+   "id": 2711,
+   "bird": "B3",
+   "js": "a => b => c => d => a(b(c(d)))",
+   "size": 11,
+   "madeBy": "W [λa.a(aa)] B"
+  }
+ ],
+ "idempotent": [
+  {
+   "id": 0,
+   "bird": "I",
+   "js": "a => a",
+   "size": 2
+  }
+ ],
+ "orders": [
+  {
+   "order": 2,
+   "birds": [
+    {
+     "id": 84,
+     "bird": "C",
+     "js": "a => b => c => a(c)(b)",
+     "size": 8
+    },
+    {
+     "id": 1693,
+     "bird": "F*",
+     "js": "a => b => c => d => a(d)(c)(b)",
+     "size": 11
+    },
+    {
+     "id": 1717,
+     "bird": "C*",
+     "js": "a => b => c => d => a(b)(d)(c)",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "birds": [
+    {
+     "id": 1696,
+     "bird": "V*",
+     "js": "a => b => c => d => a(d)(b)(c)",
+     "size": 11
+    },
+    {
+     "id": 1705,
+     "bird": "R*",
+     "js": "a => b => c => d => a(c)(d)(b)",
+     "size": 11
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "birds": []
+  },
+  {
+   "order": 5,
+   "birds": []
+  },
+  {
+   "order": 6,
+   "birds": []
+  }
+ ],
+ "widestImage": [
+  {
+   "id": 0,
+   "bird": "I",
+   "js": "a => a",
+   "size": 2,
+   "score": 10308
+  },
+  {
+   "id": 84,
+   "bird": "C",
+   "js": "a => b => c => a(c)(b)",
+   "size": 8,
+   "score": 10252
+  },
+  {
+   "id": 1693,
+   "bird": "F*",
+   "js": "a => b => c => d => a(d)(c)(b)",
+   "size": 11,
+   "score": 9804
+  },
+  {
+   "id": 1696,
+   "bird": "V*",
+   "js": "a => b => c => d => a(d)(b)(c)",
+   "size": 11,
+   "score": 9804
+  },
+  {
+   "id": 1705,
+   "bird": "R*",
+   "js": "a => b => c => d => a(c)(d)(b)",
+   "size": 11,
+   "score": 9804
+  },
+  {
+   "id": 1717,
+   "bird": "C*",
+   "js": "a => b => c => d => a(b)(d)(c)",
+   "size": 11,
+   "score": 9804
+  },
+  {
+   "id": 176,
+   "bird": "[λab.a(bb)b]",
+   "js": "a => b => a(b(b))(b)",
+   "size": 9,
+   "score": 3909
+  },
+  {
+   "id": 183,
+   "bird": "[λab.ab(bb)]",
+   "js": "a => b => a(b)(b(b))",
+   "size": 9,
+   "score": 3909
+  },
+  {
+   "id": 3989,
+   "bird": "[λabc.a(bb)cb]",
+   "js": "a => b => c => a(b(b))(c)(b)",
+   "size": 12,
+   "score": 3893
+  },
+  {
+   "id": 4038,
+   "bird": "[λabc.ac(bb)b]",
+   "js": "a => b => c => a(c)(b(b))(b)",
+   "size": 12,
+   "score": 3893
+  },
+  {
+   "id": 4065,
+   "bird": "[λabc.acb(bb)]",
+   "js": "a => b => c => a(c)(b)(b(b))",
+   "size": 12,
+   "score": 3893
+  },
+  {
+   "id": 4106,
+   "bird": "[λabc.abc(bb)]",
+   "js": "a => b => c => a(b)(c)(b(b))",
+   "size": 12,
+   "score": 3893
+  },
+  {
+   "id": 3955,
+   "bird": "[λabc.a(cc)bc]",
+   "js": "a => b => c => a(c(c))(b)(c)",
+   "size": 12,
+   "score": 3867
+  },
+  {
+   "id": 3964,
+   "bird": "[λabc.a(cb)bc]",
+   "js": "a => b => c => a(c(b))(b)(c)",
+   "size": 12,
+   "score": 3867
+  },
+  {
+   "id": 3982,
+   "bird": "[λabc.a(bc)bc]",
+   "js": "a => b => c => a(b(c))(b)(c)",
+   "size": 12,
+   "score": 3867
+  },
+  {
+   "id": 4079,
+   "bird": "[λabc.ab(cc)c]",
+   "js": "a => b => c => a(b)(c(c))(c)",
+   "size": 12,
+   "score": 3867
+  },
+  {
+   "id": 4082,
+   "bird": "[λabc.ab(cb)c]",
+   "js": "a => b => c => a(b)(c(b))(c)",
+   "size": 12,
+   "score": 3867
+  },
+  {
+   "id": 4088,
+   "bird": "[λabc.ab(bc)c]",
+   "js": "a => b => c => a(b)(b(c))(c)",
+   "size": 12,
+   "score": 3867
+  },
+  {
+   "id": 3953,
+   "bird": "[λabc.a(cc)cb]",
+   "js": "a => b => c => a(c(c))(c)(b)",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 3962,
+   "bird": "[λabc.a(cb)cb]",
+   "js": "a => b => c => a(c(b))(c)(b)",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 3980,
+   "bird": "[λabc.a(bc)cb]",
+   "js": "a => b => c => a(b(c))(c)(b)",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4026,
+   "bird": "[λabc.ac(cc)b]",
+   "js": "a => b => c => a(c)(c(c))(b)",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4029,
+   "bird": "[λabc.ac(cb)b]",
+   "js": "a => b => c => a(c)(c(b))(b)",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4035,
+   "bird": "[λabc.ac(bc)b]",
+   "js": "a => b => c => a(c)(b(c))(b)",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4061,
+   "bird": "[λabc.acb(cc)]",
+   "js": "a => b => c => a(c)(b)(c(c))",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4062,
+   "bird": "[λabc.acb(cb)]",
+   "js": "a => b => c => a(c)(b)(c(b))",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4064,
+   "bird": "[λabc.acb(bc)]",
+   "js": "a => b => c => a(c)(b)(b(c))",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4102,
+   "bird": "[λabc.abc(cc)]",
+   "js": "a => b => c => a(b)(c)(c(c))",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4103,
+   "bird": "[λabc.abc(cb)]",
+   "js": "a => b => c => a(b)(c)(c(b))",
+   "size": 12,
+   "score": 3853
+  },
+  {
+   "id": 4105,
+   "bird": "[λabc.abc(bc)]",
+   "js": "a => b => c => a(b)(c)(b(c))",
+   "size": 12,
+   "score": 3853
+  }
+ ],
+ "mostUsedAsArgument": [
+  {
+   "id": 0,
+   "bird": "I",
+   "js": "a => a",
+   "size": 2,
+   "score": 6039
+  },
+  {
+   "id": 1,
+   "bird": "Ki",
+   "js": "a => b => b",
+   "size": 3,
+   "score": 5951
+  },
+  {
+   "id": 10,
+   "bird": "[λabcd.d]",
+   "js": "a => b => c => d => d",
+   "size": 5,
+   "score": 5951
+  },
+  {
+   "id": 4,
+   "bird": "[λabc.c]",
+   "js": "a => b => c => c",
+   "size": 4,
+   "score": 5948
+  },
+  {
+   "id": 23,
+   "bird": "[λabcde.e]",
+   "js": "a => b => c => d => e => e",
+   "size": 6,
+   "score": 5942
+  },
+  {
+   "id": 24,
+   "bird": "[λabcde.d]",
+   "js": "a => b => c => d => e => d",
+   "size": 6,
+   "score": 5942
+  },
+  {
+   "id": 16,
+   "bird": "[λabc.cc]",
+   "js": "a => b => c => c(c)",
+   "size": 6,
+   "score": 5937
+  },
+  {
+   "id": 43,
+   "bird": "[λabcd.dd]",
+   "js": "a => b => c => d => d(d)",
+   "size": 7,
+   "score": 5934
+  },
+  {
+   "id": 56,
+   "bird": "[λabcdef.f]",
+   "js": "a => b => c => d => e => f => f",
+   "size": 7,
+   "score": 5934
+  },
+  {
+   "id": 57,
+   "bird": "[λabcdef.e]",
+   "js": "a => b => c => d => e => f => e",
+   "size": 7,
+   "score": 5934
+  },
+  {
+   "id": 58,
+   "bird": "[λabcdef.d]",
+   "js": "a => b => c => d => e => f => d",
+   "size": 7,
+   "score": 5934
+  },
+  {
+   "id": 11,
+   "bird": "[λabcd.c]",
+   "js": "a => b => c => d => c",
+   "size": 5,
+   "score": 5929
+  },
+  {
+   "id": 25,
+   "bird": "[λabcde.c]",
+   "js": "a => b => c => d => e => c",
+   "size": 6,
+   "score": 5920
+  },
+  {
+   "id": 47,
+   "bird": "[λabcd.cc]",
+   "js": "a => b => c => d => c(c)",
+   "size": 7,
+   "score": 5911
+  },
+  {
+   "id": 117,
+   "bird": "[λabcde.ee]",
+   "js": "a => b => c => d => e => e(e)",
+   "size": 8,
+   "score": 5878
+  },
+  {
+   "id": 122,
+   "bird": "[λabcde.dd]",
+   "js": "a => b => c => d => e => d(d)",
+   "size": 8,
+   "score": 5878
+  },
+  {
+   "id": 138,
+   "bird": "[λabcdefg.g]",
+   "js": "a => b => c => d => e => f => g => g",
+   "size": 8,
+   "score": 5878
+  },
+  {
+   "id": 139,
+   "bird": "[λabcdefg.f]",
+   "js": "a => b => c => d => e => f => g => f",
+   "size": 8,
+   "score": 5878
+  },
+  {
+   "id": 140,
+   "bird": "[λabcdefg.e]",
+   "js": "a => b => c => d => e => f => g => e",
+   "size": 8,
+   "score": 5878
+  },
+  {
+   "id": 59,
+   "bird": "[λabcdef.c]",
+   "js": "a => b => c => d => e => f => c",
+   "size": 7,
+   "score": 5871
+  },
+  {
+   "id": 141,
+   "bird": "[λabcdefg.d]",
+   "js": "a => b => c => d => e => f => g => d",
+   "size": 8,
+   "score": 5851
+  },
+  {
+   "id": 118,
+   "bird": "[λabcde.ed]",
+   "js": "a => b => c => d => e => e(d)",
+   "size": 8,
+   "score": 5838
+  },
+  {
+   "id": 90,
+   "bird": "[λabc.c(cc)]",
+   "js": "a => b => c => c(c(c))",
+   "size": 8,
+   "score": 5837
+  },
+  {
+   "id": 127,
+   "bird": "[λabcde.cc]",
+   "js": "a => b => c => d => e => c(c)",
+   "size": 8,
+   "score": 5830
+  },
+  {
+   "id": 5,
+   "bird": "[λabc.b]",
+   "js": "a => b => c => b",
+   "size": 4,
+   "score": 5816
+  },
+  {
+   "id": 126,
+   "bird": "[λabcde.cd]",
+   "js": "a => b => c => d => e => c(d)",
+   "size": 8,
+   "score": 5809
+  },
+  {
+   "id": 67,
+   "bird": "[λabc.ccc]",
+   "js": "a => b => c => c(c)(c)",
+   "size": 8,
+   "score": 5796
+  },
+  {
+   "id": 223,
+   "bird": "[λabcd.ddd]",
+   "js": "a => b => c => d => d(d)(d)",
+   "size": 9,
+   "score": 5793
+  },
+  {
+   "id": 278,
+   "bird": "[λabcd.d(dd)]",
+   "js": "a => b => c => d => d(d(d))",
+   "size": 9,
+   "score": 5793
+  },
+  {
+   "id": 342,
+   "bird": "[λabcdef.ff]",
+   "js": "a => b => c => d => e => f => f(f)",
+   "size": 9,
+   "score": 5793
+  }
+ ],
+ "mostFixedPoints": [
+  {
+   "id": 0,
+   "bird": "I",
+   "js": "a => a",
+   "size": 2,
+   "score": 10308
+  },
+  {
+   "id": 5032,
+   "bird": "[λabc.a(abc)c]",
+   "js": "a => b => c => a(a(b)(c))(c)",
+   "size": 12,
+   "score": 3391
+  },
+  {
+   "id": 5275,
+   "bird": "[λabc.ab(abc)]",
+   "js": "a => b => c => a(b)(a(b)(c))",
+   "size": 12,
+   "score": 3391
+  },
+  {
+   "id": 221,
+   "bird": "[λab.a(a(ab))]",
+   "js": "a => b => a(a(a(b)))",
+   "size": 9,
+   "score": 3300
+  },
+  {
+   "id": 1511,
+   "bird": "[λab.a(a(a(ab)))]",
+   "js": "a => b => a(a(a(a(b))))",
+   "size": 11,
+   "score": 3290
+  },
+  {
+   "id": 41,
+   "bird": "[λab.a(ab)]",
+   "js": "a => b => a(a(b))",
+   "size": 7,
+   "score": 3288
+  },
+  {
+   "id": 5278,
+   "bird": "[λabc.ab(aac)]",
+   "js": "a => b => c => a(b)(a(a)(c))",
+   "size": 12,
+   "score": 3254
+  },
+  {
+   "id": 211,
+   "bird": "[λab.a(abb)]",
+   "js": "a => b => a(a(b)(b))",
+   "size": 9,
+   "score": 3253
+  },
+  {
+   "id": 212,
+   "bird": "[λab.a(aba)]",
+   "js": "a => b => a(a(b)(a))",
+   "size": 9,
+   "score": 3253
+  },
+  {
+   "id": 1473,
+   "bird": "[λab.a(ab(bb))]",
+   "js": "a => b => a(a(b)(b(b)))",
+   "size": 11,
+   "score": 3253
+  },
+  {
+   "id": 1474,
+   "bird": "[λab.a(ab(ba))]",
+   "js": "a => b => a(a(b)(b(a)))",
+   "size": 11,
+   "score": 3253
+  },
+  {
+   "id": 1475,
+   "bird": "[λab.a(ab(ab))]",
+   "js": "a => b => a(a(b)(a(b)))",
+   "size": 11,
+   "score": 3253
+  },
+  {
+   "id": 1476,
+   "bird": "[λab.a(ab(aa))]",
+   "js": "a => b => a(a(b)(a(a)))",
+   "size": 11,
+   "score": 3253
+  },
+  {
+   "id": 5272,
+   "bird": "[λabc.ab(acc)]",
+   "js": "a => b => c => a(b)(a(c)(c))",
+   "size": 12,
+   "score": 3253
+  },
+  {
+   "id": 1441,
+   "bird": "[λab.a(abbb)]",
+   "js": "a => b => a(a(b)(b)(b))",
+   "size": 11,
+   "score": 3231
+  },
+  {
+   "id": 1442,
+   "bird": "[λab.a(abba)]",
+   "js": "a => b => a(a(b)(b)(a))",
+   "size": 11,
+   "score": 3231
+  },
+  {
+   "id": 1443,
+   "bird": "[λab.a(abab)]",
+   "js": "a => b => a(a(b)(a)(b))",
+   "size": 11,
+   "score": 3231
+  },
+  {
+   "id": 1444,
+   "bird": "[λab.a(abaa)]",
+   "js": "a => b => a(a(b)(a)(a))",
+   "size": 11,
+   "score": 3231
+  },
+  {
+   "id": 5305,
+   "bird": "[λabc.ab(a(ac))]",
+   "js": "a => b => c => a(b)(a(a(c)))",
+   "size": 12,
+   "score": 3217
+  },
+  {
+   "id": 213,
+   "bird": "[λab.a(aab)]",
+   "js": "a => b => a(a(a)(b))",
+   "size": 9,
+   "score": 3214
+  },
+  {
+   "id": 610,
+   "bird": "[λabc.ab(ac)]",
+   "js": "a => b => c => a(b)(a(c))",
+   "size": 10,
+   "score": 3214
+  },
+  {
+   "id": 1447,
+   "bird": "[λab.a(aaab)]",
+   "js": "a => b => a(a(a)(a)(b))",
+   "size": 11,
+   "score": 3214
+  },
+  {
+   "id": 1471,
+   "bird": "[λab.a(a(aa)b)]",
+   "js": "a => b => a(a(a(a))(b))",
+   "size": 11,
+   "score": 3214
+  },
+  {
+   "id": 1479,
+   "bird": "[λab.a(aa(ab))]",
+   "js": "a => b => a(a(a)(a(b)))",
+   "size": 11,
+   "score": 3214
+  },
+  {
+   "id": 1503,
+   "bird": "[λab.a(a(aab))]",
+   "js": "a => b => a(a(a(a)(b)))",
+   "size": 11,
+   "score": 3214
+  },
+  {
+   "id": 5274,
+   "bird": "[λabc.ab(aca)]",
+   "js": "a => b => c => a(b)(a(c)(a))",
+   "size": 12,
+   "score": 3214
+  },
+  {
+   "id": 9,
+   "bird": "CKM",
+   "js": "a => b => a(a)",
+   "size": 5,
+   "score": 3213
+  },
+  {
+   "id": 39,
+   "bird": "L",
+   "js": "a => b => a(b(b))",
+   "size": 7,
+   "score": 3213
+  },
+  {
+   "id": 40,
+   "bird": "[λab.a(ba)]",
+   "js": "a => b => a(b(a))",
+   "size": 7,
+   "score": 3213
+  },
+  {
+   "id": 42,
+   "bird": "[λab.a(aa)]",
+   "js": "a => b => a(a(a))",
+   "size": 7,
+   "score": 3213
+  }
+ ]
+}

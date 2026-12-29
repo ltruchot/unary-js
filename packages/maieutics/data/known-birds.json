@@ -1,0 +1,408 @@
+[
+  {
+    "symbol": "I",
+    "name": "identity (idiot)",
+    "js": "a => a",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "A",
+    "name": "applicator",
+    "js": "a => b => a(b)",
+    "sources": ["loophp", "lahteenmaki", "data-aviary"]
+  },
+  {
+    "symbol": "I*",
+    "name": "identity once removed",
+    "js": "a => b => a(b)",
+    "is": "B I",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "I**",
+    "name": "identity twice removed",
+    "js": "a => b => c => a(b)(c)",
+    "is": "B I*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "K",
+    "name": "kestrel",
+    "js": "a => b => a",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "Ki",
+    "name": "kite",
+    "js": "a => b => b",
+    "is": "K I",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "M",
+    "name": "mockingbird",
+    "js": "a => a(a)",
+    "is": "S I I",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "KM",
+    "name": "konstant mocker",
+    "js": "a => b => b(b)",
+    "is": "K M",
+    "sources": ["xxiivv"]
+  },
+  {
+    "symbol": "CKM",
+    "name": "crossed konstant mocker",
+    "js": "a => b => a(a)",
+    "is": "C KM",
+    "sources": ["xxiivv"]
+  },
+  {
+    "symbol": "T",
+    "name": "thrush",
+    "js": "a => b => b(a)",
+    "is": "C I",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "W",
+    "name": "warbler",
+    "js": "a => b => a(b)(b)",
+    "is": "S T",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "W'",
+    "name": "converse warbler",
+    "js": "a => b => b(a)(a)",
+    "is": "B M R",
+    "sources": ["smullyan", "lahteenmaki", "data-aviary"]
+  },
+  {
+    "symbol": "L",
+    "name": "lark",
+    "js": "a => b => a(b(b))",
+    "is": "C B M",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "O",
+    "name": "owl",
+    "js": "a => b => b(a(b))",
+    "is": "S I",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "U",
+    "name": "turing",
+    "js": "a => b => b(a(a)(b))",
+    "is": "L O",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "M2",
+    "name": "double mockingbird",
+    "js": "a => b => a(b)(a(b))",
+    "is": "B M",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "B",
+    "name": "bluebird",
+    "js": "a => b => c => a(b(c))",
+    "is": "S (K S) K",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "C",
+    "name": "cardinal",
+    "js": "a => b => c => a(c)(b)",
+    "is": "R R R",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "S",
+    "name": "starling",
+    "js": "a => b => c => a(c)(b(c))",
+    "is": "B (B W) (B B C)",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "S'",
+    "name": "the missing bird",
+    "js": "a => b => c => a(b(c))(c)",
+    "sources": ["loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "R",
+    "name": "robin",
+    "js": "a => b => c => b(c)(a)",
+    "is": "B B T",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "F",
+    "name": "finch",
+    "js": "a => b => c => c(b)(a)",
+    "is": "E T T E T",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "V",
+    "name": "vireo",
+    "js": "a => b => c => c(a)(b)",
+    "is": "B C T",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "H",
+    "name": "hummingbird",
+    "js": "a => b => c => a(b)(c)(b)",
+    "is": "B W (B C)",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "Q",
+    "name": "queer bird",
+    "js": "a => b => c => b(a(c))",
+    "is": "C B",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "Q1",
+    "name": "quixotic bird",
+    "js": "a => b => c => a(c(b))",
+    "is": "B C B",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "Q2",
+    "name": "quizzical bird",
+    "js": "a => b => c => b(c(a))",
+    "is": "C (B C B)",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "Q3",
+    "name": "quirky bird",
+    "js": "a => b => c => c(a(b))",
+    "is": "B T",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "Q4",
+    "name": "quacky bird",
+    "js": "a => b => c => c(b(a))",
+    "is": "C (B T)",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "W*",
+    "name": "warbler once removed",
+    "js": "a => b => c => a(b)(c)(c)",
+    "is": "B W",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "jalt",
+    "name": "alternative J",
+    "js": "a => b => c => a(b)",
+    "sources": ["lahteenmaki", "data-aviary"]
+  },
+  {
+    "symbol": "B1",
+    "name": "blackbird",
+    "js": "a => b => c => d => a(b(c)(d))",
+    "is": "B B B",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "B3",
+    "name": "becard",
+    "js": "a => b => c => d => a(b(c(d)))",
+    "is": "B (B B) B",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "D",
+    "name": "dove",
+    "js": "a => b => c => d => a(b)(c(d))",
+    "is": "B B",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "G",
+    "name": "goldfinch",
+    "js": "a => b => c => d => a(d)(b(c))",
+    "is": "B B C",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "J",
+    "name": "jay",
+    "js": "a => b => c => d => a(b)(a(d)(c))",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "Φ",
+    "name": "phoenix (starling prime, nightingale)",
+    "js": "a => b => c => d => a(b(d))(c(d))",
+    "sources": ["loophp", "lahteenmaki", "data-aviary"]
+  },
+  {
+    "symbol": "Ψ",
+    "name": "psi",
+    "js": "a => b => c => d => a(b(c))(b(d))",
+    "sources": ["loophp", "lahteenmaki", "data-aviary"]
+  },
+  {
+    "symbol": "C'",
+    "name": "cardinal prime",
+    "js": "a => b => c => d => a(b(d))(c)",
+    "sources": ["lahteenmaki", "data-aviary"]
+  },
+  {
+    "symbol": "C*",
+    "name": "cardinal once removed",
+    "js": "a => b => c => d => a(b)(d)(c)",
+    "is": "B C",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "R*",
+    "name": "robin once removed",
+    "js": "a => b => c => d => a(c)(d)(b)",
+    "is": "C* C*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "F*",
+    "name": "finch once removed",
+    "js": "a => b => c => d => a(d)(c)(b)",
+    "is": "B C* R*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "V*",
+    "name": "vireo once removed",
+    "js": "a => b => c => d => a(d)(b)(c)",
+    "is": "C* F*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "W**",
+    "name": "warbler twice removed",
+    "js": "a => b => c => d => a(b)(c)(d)(d)",
+    "is": "B W*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "jalt'",
+    "name": "alternative J prime",
+    "js": "a => b => c => d => a(b)(c)",
+    "sources": ["lahteenmaki", "data-aviary"]
+  },
+  {
+    "symbol": "B2",
+    "name": "bunting",
+    "js": "a => b => c => d => e => a(b(c)(d)(e))",
+    "is": "B B1 B",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "E",
+    "name": "eagle",
+    "js": "a => b => c => d => e => a(b)(c(d)(e))",
+    "is": "B B1",
+    "sources": ["smullyan", "loophp", "lahteenmaki"]
+  },
+  {
+    "symbol": "D1",
+    "name": "dickcissel",
+    "js": "a => b => c => d => e => a(b)(c)(d(e))",
+    "is": "B D",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "D2",
+    "name": "dovekie",
+    "js": "a => b => c => d => e => a(b(c))(d(e))",
+    "is": "B B (B B)",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "Γ",
+    "name": "gamma",
+    "js": "a => b => c => d => e => b(c(d))(a(b)(d)(e))",
+    "sources": ["lahteenmaki"]
+  },
+  {
+    "symbol": "C**",
+    "name": "cardinal twice removed",
+    "js": "a => b => c => d => e => a(b)(c)(e)(d)",
+    "is": "B C*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "R**",
+    "name": "robin twice removed",
+    "js": "a => b => c => d => e => a(b)(d)(e)(c)",
+    "is": "B R*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "F**",
+    "name": "finch twice removed",
+    "js": "a => b => c => d => e => a(b)(e)(d)(c)",
+    "is": "B F*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "V**",
+    "name": "vireo twice removed",
+    "js": "a => b => c => d => e => a(b)(e)(c)(d)",
+    "is": "B V*",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "Ê",
+    "name": "bald eagle",
+    "js": "a => b => c => d => e => f => g => a(b(c)(d))(e(f)(g))",
+    "is": "E E",
+    "sources": ["smullyan", "lahteenmaki"]
+  },
+  {
+    "symbol": "Ω",
+    "name": "omega",
+    "js": "(a => a(a))(a => a(a))",
+    "is": "M M",
+    "sources": ["loophp", "wikipedia"]
+  },
+  {
+    "symbol": "Y",
+    "name": "fixed point (Curry)",
+    "js": "f => (x => f(x(x)))(x => f(x(x)))",
+    "sources": ["loophp", "wikipedia"]
+  },
+  {
+    "symbol": "Z",
+    "name": "strict fixed point",
+    "js": "f => (x => f(v => x(x)(v)))(x => f(v => x(x)(v)))",
+    "sources": ["loophp"]
+  },
+  {
+    "symbol": "Θ",
+    "name": "sage (Turing's fixed point)",
+    "js": "(a => b => b(a(a)(b)))(a => b => b(a(a)(b)))",
+    "is": "U U",
+    "sources": ["smullyan", "wikipedia"]
+  },
+  {
+    "symbol": "ι",
+    "name": "iota (one-point basis)",
+    "js": "f => f(a => b => c => a(c)(b(c)))(a => b => a)",
+    "sources": ["wikipedia"]
+  }
+]

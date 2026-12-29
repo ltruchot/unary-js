@@ -1,0 +1,791 @@
+[
+ {
+  "kind": "cell",
+  "params": 1,
+  "leaves": 1,
+  "enumerated": 1,
+  "expected": 1,
+  "etaReducible": 0,
+  "bySignature": {
+   "I": 1
+  },
+  "patterns": 1,
+  "known": [
+   "I",
+   "A",
+   "I*",
+   "I**"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 1,
+  "leaves": 2,
+  "enumerated": 1,
+  "expected": 1,
+  "etaReducible": 0,
+  "bySignature": {
+   "W": 1
+  },
+  "patterns": 1,
+  "known": [
+   "M"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 1,
+  "leaves": 3,
+  "enumerated": 2,
+  "expected": 2,
+  "etaReducible": 0,
+  "bySignature": {
+   "BW": 1,
+   "W": 1
+  },
+  "patterns": 2,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 1,
+  "leaves": 4,
+  "enumerated": 5,
+  "expected": 5,
+  "etaReducible": 0,
+  "bySignature": {
+   "BW": 4,
+   "W": 1
+  },
+  "patterns": 5,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 1,
+  "leaves": 5,
+  "enumerated": 14,
+  "expected": 14,
+  "etaReducible": 0,
+  "bySignature": {
+   "BW": 13,
+   "W": 1
+  },
+  "patterns": 14,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 1,
+  "leaves": 6,
+  "enumerated": 42,
+  "expected": 42,
+  "etaReducible": 0,
+  "bySignature": {
+   "BW": 41,
+   "W": 1
+  },
+  "patterns": 42,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 1,
+  "leaves": 7,
+  "enumerated": 132,
+  "expected": 132,
+  "etaReducible": 0,
+  "bySignature": {
+   "BW": 131,
+   "W": 1
+  },
+  "patterns": 132,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 2,
+  "leaves": 1,
+  "enumerated": 2,
+  "expected": 2,
+  "etaReducible": 0,
+  "bySignature": {
+   "K": 2
+  },
+  "patterns": 0,
+  "known": [
+   "Ki",
+   "K"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 2,
+  "leaves": 2,
+  "enumerated": 4,
+  "expected": 4,
+  "etaReducible": 1,
+  "bySignature": {
+   "KW": 2,
+   "C": 1
+  },
+  "patterns": 1,
+  "known": [
+   "KM",
+   "T",
+   "CKM"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 2,
+  "leaves": 3,
+  "enumerated": 16,
+  "expected": 16,
+  "etaReducible": 1,
+  "bySignature": {
+   "BKW": 2,
+   "BCW": 3,
+   "BW": 3,
+   "KW": 2,
+   "CW": 3,
+   "W": 2
+  },
+  "patterns": 6,
+  "known": [
+   "O",
+   "L",
+   "W'",
+   "W"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 2,
+  "leaves": 4,
+  "enumerated": 80,
+  "expected": 80,
+  "etaReducible": 2,
+  "bySignature": {
+   "BKW": 8,
+   "BCW": 28,
+   "BW": 27,
+   "KW": 2,
+   "CW": 7,
+   "W": 6
+  },
+  "patterns": 35,
+  "known": [
+   "U",
+   "M2"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 2,
+  "leaves": 5,
+  "enumerated": 448,
+  "expected": 448,
+  "etaReducible": 5,
+  "bySignature": {
+   "BKW": 26,
+   "BCW": 195,
+   "BW": 191,
+   "KW": 2,
+   "CW": 15,
+   "W": 14
+  },
+  "patterns": 210,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 2,
+  "leaves": 6,
+  "enumerated": 2688,
+  "expected": 2688,
+  "etaReducible": 14,
+  "bySignature": {
+   "BKW": 82,
+   "BCW": 1271,
+   "BW": 1258,
+   "KW": 2,
+   "CW": 31,
+   "W": 30
+  },
+  "patterns": 1302,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 2,
+  "leaves": 7,
+  "enumerated": 16896,
+  "expected": 16896,
+  "etaReducible": 42,
+  "bySignature": {
+   "BKW": 262,
+   "BCW": 8253,
+   "BW": 8212,
+   "KW": 2,
+   "CW": 63,
+   "W": 62
+  },
+  "patterns": 8316,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 3,
+  "leaves": 1,
+  "enumerated": 3,
+  "expected": 3,
+  "etaReducible": 0,
+  "bySignature": {
+   "K": 3
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 3,
+  "leaves": 2,
+  "enumerated": 9,
+  "expected": 9,
+  "etaReducible": 2,
+  "bySignature": {
+   "KW": 3,
+   "CK": 3,
+   "K": 1
+  },
+  "patterns": 0,
+  "known": [
+   "jalt"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 3,
+  "leaves": 3,
+  "enumerated": 54,
+  "expected": 54,
+  "etaReducible": 4,
+  "bySignature": {
+   "BKW": 12,
+   "BCKW": 9,
+   "BC": 5,
+   "B": 1,
+   "KW": 10,
+   "CKW": 9,
+   "C": 4
+  },
+  "patterns": 2,
+  "known": [
+   "Q4",
+   "Q3",
+   "Q2",
+   "Q",
+   "Q1",
+   "B",
+   "F",
+   "V",
+   "R",
+   "C"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 3,
+  "leaves": 4,
+  "enumerated": 405,
+  "expected": 405,
+  "etaReducible": 16,
+  "bySignature": {
+   "BKW": 94,
+   "BCKW": 84,
+   "BCW": 117,
+   "BW": 21,
+   "KW": 22,
+   "CKW": 21,
+   "CW": 27,
+   "W": 3
+  },
+  "patterns": 30,
+  "known": [
+   "S",
+   "S'",
+   "W*",
+   "H"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 3,
+  "leaves": 5,
+  "enumerated": 3402,
+  "expected": 3402,
+  "etaReducible": 80,
+  "bySignature": {
+   "BKW": 616,
+   "BCKW": 585,
+   "BCW": 1597,
+   "BW": 297,
+   "KW": 46,
+   "CKW": 45,
+   "CW": 118,
+   "W": 18
+  },
+  "patterns": 350,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 3,
+  "leaves": 6,
+  "enumerated": 30618,
+  "expected": 30618,
+  "etaReducible": 448,
+  "bySignature": {
+   "BKW": 3910,
+   "BCKW": 3813,
+   "BCW": 18255,
+   "BW": 3495,
+   "KW": 94,
+   "CKW": 93,
+   "CW": 435,
+   "W": 75
+  },
+  "patterns": 3780,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 3,
+  "leaves": 7,
+  "enumerated": 288684,
+  "expected": 288684,
+  "etaReducible": 2688,
+  "bySignature": {
+   "BKW": 25070,
+   "BCKW": 24759,
+   "BCW": 195884,
+   "BW": 38160,
+   "KW": 190,
+   "CKW": 189,
+   "CW": 1474,
+   "W": 270
+  },
+  "patterns": 39732,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 4,
+  "leaves": 1,
+  "enumerated": 4,
+  "expected": 4,
+  "etaReducible": 0,
+  "bySignature": {
+   "K": 4
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 4,
+  "leaves": 2,
+  "enumerated": 16,
+  "expected": 16,
+  "etaReducible": 3,
+  "bySignature": {
+   "KW": 4,
+   "CK": 6,
+   "K": 3
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 4,
+  "leaves": 3,
+  "enumerated": 128,
+  "expected": 128,
+  "etaReducible": 9,
+  "bySignature": {
+   "BKW": 22,
+   "BCKW": 18,
+   "BCK": 20,
+   "BK": 4,
+   "KW": 19,
+   "CKW": 18,
+   "CK": 17,
+   "K": 1
+  },
+  "patterns": 0,
+  "known": [
+   "jalt'"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 4,
+  "leaves": 4,
+  "enumerated": 1280,
+  "expected": 1280,
+  "etaReducible": 54,
+  "bySignature": {
+   "BKW": 268,
+   "BCKW": 639,
+   "BC": 87,
+   "B": 3,
+   "KW": 58,
+   "CKW": 153,
+   "C": 18
+  },
+  "patterns": 5,
+  "known": [
+   "B3",
+   "B1",
+   "G",
+   "D",
+   "C'",
+   "F*",
+   "V*",
+   "R*",
+   "C*"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 4,
+  "leaves": 5,
+  "enumerated": 14336,
+  "expected": 14336,
+  "etaReducible": 405,
+  "bySignature": {
+   "BKW": 2426,
+   "BCKW": 7586,
+   "BCW": 2870,
+   "BW": 106,
+   "KW": 170,
+   "CKW": 569,
+   "CW": 200,
+   "W": 4
+  },
+  "patterns": 140,
+  "known": [
+   "J",
+   "Φ",
+   "Ψ",
+   "W**"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 4,
+  "leaves": 6,
+  "enumerated": 172032,
+  "expected": 172032,
+  "etaReducible": 3402,
+  "bySignature": {
+   "BKW": 21926,
+   "BCKW": 80841,
+   "BCW": 59670,
+   "BW": 2340,
+   "KW": 502,
+   "CKW": 1941,
+   "CW": 1370,
+   "W": 40
+  },
+  "patterns": 2730,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 4,
+  "leaves": 7,
+  "enumerated": 2162688,
+  "expected": 2162688,
+  "etaReducible": 30618,
+  "bySignature": {
+   "BKW": 203830,
+   "BCKW": 834325,
+   "BCW": 1036100,
+   "BW": 42160,
+   "KW": 1490,
+   "CKW": 6305,
+   "CW": 7600,
+   "W": 260
+  },
+  "patterns": 46200,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 5,
+  "leaves": 1,
+  "enumerated": 5,
+  "expected": 5,
+  "etaReducible": 0,
+  "bySignature": {
+   "K": 5
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 5,
+  "leaves": 2,
+  "enumerated": 25,
+  "expected": 25,
+  "etaReducible": 4,
+  "bySignature": {
+   "KW": 5,
+   "CK": 10,
+   "K": 6
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 5,
+  "leaves": 3,
+  "enumerated": 250,
+  "expected": 250,
+  "etaReducible": 16,
+  "bySignature": {
+   "BKW": 35,
+   "BCKW": 30,
+   "BCK": 50,
+   "BK": 10,
+   "KW": 31,
+   "CKW": 30,
+   "CK": 44,
+   "K": 4
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 5,
+  "leaves": 4,
+  "enumerated": 3125,
+  "expected": 3125,
+  "etaReducible": 128,
+  "bySignature": {
+   "BKW": 518,
+   "BCKW": 1462,
+   "BCK": 440,
+   "BK": 16,
+   "KW": 113,
+   "CKW": 352,
+   "CK": 95,
+   "K": 1
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 5,
+  "leaves": 5,
+  "enumerated": 43750,
+  "expected": 43750,
+  "etaReducible": 1280,
+  "bySignature": {
+   "BKW": 5635,
+   "BCKW": 32502,
+   "BC": 1455,
+   "B": 9,
+   "KW": 385,
+   "CKW": 2388,
+   "C": 96
+  },
+  "patterns": 14,
+  "known": [
+   "B2",
+   "E",
+   "D2",
+   "D1",
+   "F**",
+   "V**",
+   "R**",
+   "C**"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 5,
+  "leaves": 6,
+  "enumerated": 656250,
+  "expected": 656250,
+  "etaReducible": 14336,
+  "bySignature": {
+   "BKW": 60618,
+   "BCKW": 496015,
+   "BCW": 70195,
+   "BW": 485,
+   "KW": 1346,
+   "CKW": 11695,
+   "CW": 1555,
+   "W": 5
+  },
+  "patterns": 630,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 5,
+  "leaves": 7,
+  "enumerated": 10312500,
+  "expected": 10312500,
+  "etaReducible": 172032,
+  "bySignature": {
+   "BKW": 684195,
+   "BCKW": 7245404,
+   "BCW": 2121165,
+   "BW": 15675,
+   "KW": 4845,
+   "CKW": 53944,
+   "CW": 15165,
+   "W": 75
+  },
+  "patterns": 18480,
+  "known": [
+   "Γ"
+  ]
+ },
+ {
+  "kind": "cell",
+  "params": 6,
+  "leaves": 1,
+  "enumerated": 6,
+  "expected": 6,
+  "etaReducible": 0,
+  "bySignature": {
+   "K": 6
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 6,
+  "leaves": 2,
+  "enumerated": 36,
+  "expected": 36,
+  "etaReducible": 5,
+  "bySignature": {
+   "KW": 6,
+   "CK": 15,
+   "K": 10
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 6,
+  "leaves": 3,
+  "enumerated": 432,
+  "expected": 432,
+  "etaReducible": 25,
+  "bySignature": {
+   "BKW": 51,
+   "BCKW": 45,
+   "BCK": 100,
+   "BK": 20,
+   "KW": 46,
+   "CKW": 45,
+   "CK": 90,
+   "K": 10
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 6,
+  "leaves": 4,
+  "enumerated": 6480,
+  "expected": 6480,
+  "etaReducible": 250,
+  "bySignature": {
+   "BKW": 889,
+   "BCKW": 2790,
+   "BCK": 1330,
+   "BK": 50,
+   "KW": 196,
+   "CKW": 675,
+   "CK": 295,
+   "K": 5
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 6,
+  "leaves": 5,
+  "enumerated": 108864,
+  "expected": 108864,
+  "etaReducible": 3125,
+  "bySignature": {
+   "BKW": 10913,
+   "BCKW": 78795,
+   "BCK": 8822,
+   "BK": 58,
+   "KW": 746,
+   "CKW": 5805,
+   "CK": 599,
+   "K": 1
+  },
+  "patterns": 0,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 6,
+  "leaves": 6,
+  "enumerated": 1959552,
+  "expected": 1959552,
+  "etaReducible": 43750,
+  "bySignature": {
+   "BKW": 130861,
+   "BCKW": 1713450,
+   "BC": 27932,
+   "B": 28,
+   "KW": 2881,
+   "CKW": 40050,
+   "C": 600
+  },
+  "patterns": 42,
+  "known": []
+ },
+ {
+  "kind": "cell",
+  "params": 6,
+  "leaves": 7,
+  "enumerated": 36951552,
+  "expected": 36951552,
+  "etaReducible": 656250,
+  "bySignature": {
+   "BKW": 1647851,
+   "BCKW": 32476220,
+   "BCW": 1904784,
+   "BW": 2136,
+   "KW": 11521,
+   "CKW": 239470,
+   "CW": 13314,
+   "W": 6
+  },
+  "patterns": 2772,
+  "known": []
+ }
+]

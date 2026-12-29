@@ -11,7 +11,7 @@
   },
   "type": "module",
   "scripts": {
-    "ready": "bash scripts/check-versions.sh && vp -C packages/lib pack && vp check && vp run -r ready",
+    "ready": "vp -C packages/lib pack && vp check && vp run -r ready",
     "prepare": "vp config"
   },
   "devDependencies": {
@@ -22,7 +22,12 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.10.1",
+      "version": "12.16.1",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "26.13.0",
       "onFail": "download"
     }
   },

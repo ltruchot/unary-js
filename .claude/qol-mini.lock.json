@@ -1,20 +1,99 @@
 {
+  "harmonize": {
+    "artifacts": {
+      "opencode.json": {
+        "created": true,
+        "hash": "35b9dc0c5d7f12d5cac2001275749291c44d767b79576b52730ff975ac7f1ecf",
+        "kind": "permission",
+        "mine": [
+          "shell|vp check|allow",
+          "shell|vp check --fix|allow",
+          "shell|vp install|allow",
+          "shell|vp run ready|allow",
+          "shell|vp run *#ready|allow",
+          "shell|vp test|allow",
+          "shell|vp test *|allow",
+          "shell|vp -C packages/lib test|allow",
+          "shell|vp -C packages/lib test *|allow",
+          "shell|vp -C packages/lib pack|allow",
+          "shell|vp -C packages/unary-hackerrank test|allow",
+          "shell|vp -C packages/unary-hackerrank test *|allow",
+          "shell|vp -C packages/maieutics test|allow",
+          "shell|vp -C packages/maieutics test *|allow",
+          "shell|git status *|allow",
+          "shell|git diff *|allow",
+          "shell|git log *|allow",
+          "shell|git show *|allow"
+        ],
+        "sources": {
+          ".claude/settings.json": "dc88218701dd75f3653266b5a898b0c127c982e2321d04f922f47910c79a8a78"
+        }
+      }
+    },
+    "from": "claude",
+    "ops": [
+      {
+        "op": "mv",
+        "path": "CLAUDE.md",
+        "to": "AGENTS.md"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/maieutics",
+        "to": ".agents/skills/maieutics"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/npm-vulnerability-check",
+        "to": ".agents/skills/npm-vulnerability-check"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/qa-pr",
+        "to": ".agents/skills/qa-pr"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/unary-functions",
+        "to": ".agents/skills/unary-functions"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/vp",
+        "to": ".agents/skills/vp"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/vp-local",
+        "to": ".agents/skills/vp-local"
+      }
+    ],
+    "references": false,
+    "rules": "pure",
+    "version": 1
+  },
   "skills": {
     "npm-vulnerability-check": {
       "answers": {},
       "files": {
-        "SKILL.md": "90ab6b2cca0ec4c71ea5cb4252ec713c7ea8ac0c17f4e31cd8fb2c6972a26607",
+        "SKILL.md": "3dea11dec173a815605c1f0193b190a4159040a7e1a32e7337483de45341a2d3",
         "references/supply-chain.md": "e42c31e0b91b3dd1629193dfe501e007188354388cf453e277e44548a468167e"
       },
       "path": ".claude/skills/npm-vulnerability-check",
-      "ref": "0.2.1",
-      "renderedHash": "79537ac0b79c7c4d7cc03a4b41012628dd022955130fbfd7ada7d6c16eb78c85",
+      "ref": "0.10.0",
+      "renderedHash": "d00855abd435c47d4cc565484f626e73c760805c38991bb34bb2fcfa2a839b26",
       "secrets": [],
-      "sha": "local:4be092530201b57d0ee217ae5c3a7a66fb8797d34e489052263e210f157e13ea",
+      "sha": "local:54e3376c0daca601d3cc7236fdd7071802ad6a9b7840b982e5a970993bb6cae8",
       "skillPath": "skills/npm-vulnerability-check",
       "source": "qol-mini",
       "sourceType": "local",
-      "templateHash": "20a64c393a98dcca737f88c24043fd4a7b1b8152cc48e919e3804bc2d89d0226"
+      "templateHash": "e8ff7bf8671afe65c4add55b727b11a18e1b2042caf1b0e14695c58b824ec562"
     },
     "qa-pr": {
       "answers": {
@@ -23,18 +102,18 @@
         "PROD_URL": "https://www.npmjs.com/package/unary-js"
       },
       "files": {
-        "SKILL.md": "bc2d6d353e79ec9acbd3e867bb3dfd9a46bc11bc5a50d815b2acf85a4d646c44",
+        "SKILL.md": "748d2de91308fd3492668cca8d89dc4f4eeb2965e90ba15f445fca8f061af84d",
         "references/checklist.md": "dec6137d1b5f6035949a0ed995ff0ca107d0e61fd72bb3c3ebcac61d15977991"
       },
       "path": ".claude/skills/qa-pr",
-      "ref": "0.2.1",
-      "renderedHash": "820a92a91558a235ace1bbd73ac3c4191bd64d18cafb1e0e8dc1b042222afeaf",
+      "ref": "0.10.0",
+      "renderedHash": "9fb28adcec83791c4d68ddeb22fa219f58424520bbf3faa2dbbb915667c2bf0d",
       "secrets": [],
-      "sha": "local:4be092530201b57d0ee217ae5c3a7a66fb8797d34e489052263e210f157e13ea",
+      "sha": "local:54e3376c0daca601d3cc7236fdd7071802ad6a9b7840b982e5a970993bb6cae8",
       "skillPath": "skills/qa-pr",
       "source": "qol-mini",
       "sourceType": "local",
-      "templateHash": "203f844b96aff8d53980d9fc83ece653f75ba41006b5e0876bdd1da1b2397d4e"
+      "templateHash": "0133fc0eabe1a3dc73389e09920e924c9188d002ca372d324bdb932150145b87"
     },
     "vp": {
       "answers": {
@@ -42,18 +121,19 @@
         "DEV_PORT": "5173"
       },
       "files": {
-        "SKILL.md": "8d865b86c8d83e47c651f40c5119f46cc7bc9dc9824fa7b1aec55ed7d5642297",
-        "references/traps.md": "d5e915235a24a4a4f53f44544e428e8a3905f83b4cd315a9b953b32fed76c944"
+        "SKILL.md": "1c3dd5405a15dcba1d085e2c709ce13d953fbe674b25c63e03e861b6492014a9",
+        "references/editor.md": "f36d2bab6581749b7fdf1699bfa7a0837c479ef9685f92ea593e1ef2482c882a",
+        "references/traps.md": "4645a61a03e6a65ff6dd70a65841005d923cb18a31b22fe79d61c13d3668036b"
       },
       "path": ".claude/skills/vp",
-      "ref": "0.2.1",
-      "renderedHash": "f2a5d0d092b5ff97de1eae5805274a9fa2d822ff95f844e492f35f58b2893948",
+      "ref": "0.10.0",
+      "renderedHash": "b0b68d2c068b48dc6f2077a4f7ee8a9c4d019eef89d89e9ecbf8199f731ae6dd",
       "secrets": [],
-      "sha": "local:4be092530201b57d0ee217ae5c3a7a66fb8797d34e489052263e210f157e13ea",
+      "sha": "local:54e3376c0daca601d3cc7236fdd7071802ad6a9b7840b982e5a970993bb6cae8",
       "skillPath": "skills/vp",
       "source": "qol-mini",
       "sourceType": "local",
-      "templateHash": "6d325df94b70769d372abea49166d557fd0923ca309b1dccfd7926fce278994d"
+      "templateHash": "a44e343ea2ca42bb10eb3fdeab73cadb525aff298ac141465d1e5e22c6f62e43"
     }
   },
   "version": 1

@@ -1,0 +1,16 @@
+{
+  "order": [
+    "part-one-birds.js",
+    "partial-is-identity.js",
+    "birds.md",
+    "share-is-the-starling.js",
+    "atoms.md",
+    "trios.md",
+    "warble-later.js",
+    "curiosities.js",
+    "if-else-fake.js",
+    "tern.js",
+    "tern-is-lazy.js",
+    "tern-pure.js"
+  ]
+}

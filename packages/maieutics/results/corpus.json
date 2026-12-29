@@ -1,0 +1,1047 @@
+{
+ "directories": [
+  "../lib/src",
+  "../unary-hackerrank/src"
+ ],
+ "files": 22,
+ "functions": 168,
+ "skipped": 15,
+ "birds": 68,
+ "named": 18,
+ "functionsOnNamed": 108,
+ "rows": [
+  {
+   "bird": "I",
+   "js": "a => a",
+   "named": true,
+   "reordered": [],
+   "count": 27,
+   "size": 2,
+   "params": 1,
+   "leaves": 1,
+   "effects": "I",
+   "examples": [
+    "any.ts identity: <T>(a: T): T => a",
+    "any.ts choose: (cond: boolean) => <F>(yes: F) => (no: F): F => cond ? yes : no",
+    "any.ts ifElse: <A>(cond: (a: A) => boolean) => <B>(f: (a: A) => B) => <C>(g: (a: A) => C): ((a: A) => B | C) => tern<boolean, (a: A) => B | C, A, B | C>(choose)(cond)(f)(g)"
+   ]
+  },
+  {
+   "bird": "K",
+   "js": "a => b => a",
+   "named": true,
+   "reordered": [],
+   "count": 19,
+   "size": 3,
+   "params": 2,
+   "leaves": 1,
+   "effects": "K",
+   "examples": [
+    "boolean.ts t: () => true",
+    "boolean.ts f: () => false",
+    "boolean.ts (inner): () => b1"
+   ]
+  },
+  {
+   "bird": "C",
+   "js": "a => b => c => a(c)(b)",
+   "named": true,
+   "reordered": [],
+   "count": 17,
+   "size": 8,
+   "params": 3,
+   "leaves": 3,
+   "effects": "C",
+   "examples": [
+    "any.ts equals: <T>(a: T) => (b: T): boolean => b === a",
+    "any.ts unless: <A>(cond: (a: A) => boolean) => <B>(f: (a: A) => B): ((a: A) => A | B) => ifElse(cond)(identity<A>)(f)",
+    "boolean.ts and: (b1) => (b2) => b2 && b1"
+   ]
+  },
+  {
+   "bird": "B",
+   "js": "a => b => c => a(b(c))",
+   "named": true,
+   "reordered": [],
+   "count": 7,
+   "size": 8,
+   "params": 3,
+   "leaves": 3,
+   "effects": "B",
+   "examples": [
+    "effect_misc.ts forEach: <T>(f: (a: T) => unknown): ((xs: readonly T[]) => T[]) => safeY1<readonly T[], T[]>((self) => uncons<Step<T[]>>(() => [])<T>((x) => (rest) => applyTo(f(x))(() => self(rest))), )",
+    "function.ts compose2: <B, C>(f: (b: B) => C) => <A>(g: (a: A) => B) => (a: A): C => f(g(a))",
+    "safe.ts (inner): (a) => trampoline(self(a))"
+   ]
+  },
+  {
+   "bird": "B1",
+   "js": "a => b => c => d => a(b(c)(d))",
+   "named": true,
+   "reordered": [],
+   "count": 7,
+   "size": 11,
+   "params": 4,
+   "leaves": 4,
+   "effects": "B",
+   "examples": [
+    "boolean.ts nand: (b1) => (b2) => not(and(b1)(b2))",
+    "boolean.ts nor: (b1) => (b2) => not(or(b1)(b2))",
+    "safe.ts (inner): (a) => (b) => trampoline(self(a)(b))"
+   ]
+  },
+  {
+   "bird": "D",
+   "js": "a => b => c => d => a(b)(c(d))",
+   "named": true,
+   "reordered": [],
+   "count": 6,
+   "size": 11,
+   "params": 4,
+   "leaves": 4,
+   "effects": "B",
+   "examples": [
+    "effect_misc.ts (inner): (self) => uncons<Step<T[]>>(() => [])<T>((x) => (rest) => applyTo(f(x))(() => self(rest)))",
+    "number_misc.ts isMultipleOf: (n) => compose2(eq0)(mod(n))",
+    "string_misc.ts join: (separator: string): ((xs: readonly string[]) => string) => uncons(() => \"\")<string>((x) => reduce(x)<string>((acc) => (cur) => strConcat(cur)(strConcat(separator)(acc))), )"
+   ]
+  },
+  {
+   "bird": "jalt",
+   "js": "a => b => c => a(b)",
+   "named": true,
+   "reordered": [],
+   "count": 5,
+   "size": 6,
+   "params": 3,
+   "leaves": 2,
+   "effects": "K",
+   "examples": [
+    "effect_misc.ts (inner): () => self(rest)",
+    "format_misc.ts (inner): () => gt0(precision)",
+    "xs_misc.ts (inner): () => f(cur)"
+   ]
+  },
+  {
+   "bird": "C'",
+   "js": "a => b => c => d => a(b(d))(c)",
+   "named": true,
+   "reordered": [],
+   "count": 5,
+   "size": 11,
+   "params": 4,
+   "leaves": 4,
+   "effects": "BC",
+   "examples": [
+    "format_misc.ts cutIndex: (precision: number): ((digits: readonly string[]) => number) => compose2(sub(precision))(length)",
+    "number.ts parseIntWithRadix: (radix) => (n) => Number.parseInt(String(n), radix)",
+    "string_misc.ts strLength: (s: string): number => safeY1<number, number>( (self) => (n) => ifElse<string>(isEmptyStr)((): Step<number> => n)(() => self(inc(n)))(charAt(n)(s)), )(0)"
+   ]
+  },
+  {
+   "bird": "Φ",
+   "js": "a => b => c => d => a(b(d))(c(d))",
+   "named": true,
+   "reordered": [],
+   "count": 4,
+   "size": 13,
+   "params": 4,
+   "leaves": 5,
+   "effects": "BCW",
+   "examples": [
+    "pair_misc.ts isBalancedPair: <T>(a: Readonly<Pair<T>>): boolean => equals(left(a))(right(a))",
+    "pair_misc.ts isLeftGreater: (a: Readonly<Pair<number>>): boolean => gt(right(a))(left(a))",
+    "xs_misc.ts (inner): (acc) => matchNested<T, T[]>((x) => [...acc, x])((ys) => [...acc, ...flatten(ys)])"
+   ]
+  },
+  {
+   "bird": "[λabcd.ac(bd)]",
+   "js": "a => b => c => d => a(c)(b(d))",
+   "named": false,
+   "reordered": [
+    "G",
+    "D"
+   ],
+   "count": 3,
+   "size": 11,
+   "params": 4,
+   "leaves": 4,
+   "effects": "BC",
+   "examples": [
+    "boolean.ts without: (b1) => (b2) => and(b1)(not(b2))",
+    "xs_misc.ts (inner): (acc) => (cur) => [...acc, f(cur)]",
+    "3-diagonal_difference.ts (inner): (acc) => (cur) => [...acc, toNumber(cur)]"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(be)cd]",
+   "js": "a => b => c => d => e => a(b(e))(c)(d)",
+   "named": false,
+   "reordered": [
+    "C'",
+    "B",
+    "Q1",
+    "Q",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "count": 3,
+   "size": 14,
+   "params": 5,
+   "leaves": 5,
+   "effects": "BC",
+   "examples": [
+    "boolean.ts xor3: (b1) => (b2) => ifElse<boolean>(() => b1)(not)(identity)(b2)",
+    "string_misc.ts split: (s: string): string[] => safeY2<readonly string[], number, string[]>( (self) => (chars) => (n) => ifElse<string>(isEmptyStr)((): Step<string[]> => [...chars])((c) => self([...chars, c])(inc(n)), )(charAt(n)(s)), )([])(0)",
+    "xs_misc.ts reduceIndexedAndKeep: (i: number) => <A>(acc: A) => <T>(f: (acc: A) => (cur: T) => (i: number) => A): ((xs: readonly T[]) => A) => safeY3<number, A, readonly T[], A>( (self) => (index) => (current) => uncons<Step<A>>(() => current)<T>((x) => self(inc(index))(f(current)(x)(index))), )(i)(acc)"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(bf)(ce)d]",
+   "js": "a => b => c => d => e => f => a(b(f))(c(e))(d)",
+   "named": false,
+   "reordered": [
+    "D2"
+   ],
+   "count": 3,
+   "size": 17,
+   "params": 6,
+   "leaves": 6,
+   "effects": "BC",
+   "examples": [
+    "xs_misc.ts (inner): (acc) => (cur) => (i) => unless<T[]>(() => or(lt(i1)(i))(gte(i2)(i)))((kept) => [...kept, cur])(acc)",
+    "3-diagonal_difference.ts (inner): (acc) => (cur) => (i) => unless<number[]>(() => or(lt(i1)(i))(gte(i2)(i)))((xs) => [...xs, cur])(acc)",
+    "3-diagonal_difference.ts (inner): (acc) => (cur) => (i) => where<number>(() => isMultipleOf(skip)(i))(add(cur))(acc)"
+   ]
+  },
+  {
+   "bird": "jalt'",
+   "js": "a => b => c => d => a(b)(c)",
+   "named": true,
+   "reordered": [],
+   "count": 2,
+   "size": 9,
+   "params": 4,
+   "leaves": 3,
+   "effects": "K",
+   "examples": [
+    "safe.ts (inner): () => rf(self)(a)",
+    "3-diagonal_difference.ts (inner): () => isMultipleOf(skip)(i)"
+   ]
+  },
+  {
+   "bird": "[λabcd.a(bdc)]",
+   "js": "a => b => c => d => a(b(d)(c))",
+   "named": false,
+   "reordered": [
+    "B1"
+   ],
+   "count": 2,
+   "size": 11,
+   "params": 4,
+   "leaves": 4,
+   "effects": "BC",
+   "examples": [
+    "misc.ts (inner): (char): Parts => [ done, strConcat(char)(current), ]",
+    "string_misc.ts (inner): (s) => self(strConcat(s)(c))"
+   ]
+  },
+  {
+   "bird": "E",
+   "js": "a => b => c => d => e => a(b)(c(d)(e))",
+   "named": true,
+   "reordered": [],
+   "count": 2,
+   "size": 14,
+   "params": 5,
+   "leaves": 5,
+   "effects": "B",
+   "examples": [
+    "xs_misc.ts slice: (i1: number) => (i2: number) => <T>(xs: readonly T[]): T[] => reduceIndexed<T[]>([])<T>( (acc) => (cur) => (i) => unless<T[]>(() => or(lt(i1)(i))(gte(i2)(i)))((kept) => [...kept, cur])(acc), )(xs)",
+    "3-diagonal_difference.ts safeSlice: (i1: number) => (i2: number) => safeReduceIndexed<number[]>([])<number>( (acc) => (cur) => (i) => unless<number[]>(() => or(lt(i1)(i))(gte(i2)(i)))((xs) => [...xs, cur])(acc), )"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(be)(ce)d]",
+   "js": "a => b => c => d => e => a(b(e))(c(e))(d)",
+   "named": false,
+   "reordered": [
+    "Φ"
+   ],
+   "count": 2,
+   "size": 16,
+   "params": 5,
+   "leaves": 6,
+   "effects": "BCW",
+   "examples": [
+    "format_misc.ts toFixed: (precision: number) => (n: number): string => ifElse(isFixable(precision))((fixable: number) => strConcat(withFraction(precision)(scaledDigits(precision)(fixable)))(sign(fixable)), )(toString)(n)",
+    "xs_misc.ts (inner): (acc) => (cur) => where<T[]>(() => f(cur))((kept) => [...kept, cur])(acc)"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(bcd)(ef)]",
+   "js": "a => b => c => d => e => f => a(b(c)(d))(e(f))",
+   "named": false,
+   "reordered": [],
+   "count": 2,
+   "size": 17,
+   "params": 6,
+   "leaves": 6,
+   "effects": "B",
+   "examples": [
+    "string_misc.ts (inner): (self) => unless<string>(isPadded(c)(n))((s) => self(strConcat(c)(s)))",
+    "string_misc.ts (inner): (self) => unless<string>(isPadded(c)(n))((s) => self(strConcat(s)(c)))"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.a(bcd)(efd)]",
+   "js": "a => b => c => d => e => f => g => a(b(c)(d))(e(f)(d))",
+   "named": false,
+   "reordered": [],
+   "count": 2,
+   "size": 20,
+   "params": 7,
+   "leaves": 7,
+   "effects": "BKW",
+   "examples": [
+    "xs_misc.ts (inner): () => or(lt(i1)(i))(gte(i2)(i))",
+    "3-diagonal_difference.ts (inner): () => or(lt(i1)(i))(gte(i2)(i))"
+   ]
+  },
+  {
+   "bird": "T",
+   "js": "a => b => b(a)",
+   "named": true,
+   "reordered": [],
+   "count": 1,
+   "size": 5,
+   "params": 2,
+   "leaves": 2,
+   "effects": "C",
+   "examples": [
+    "function.ts applyTo: <A>(a: A) => <B>(f: (a: A) => B): B => f(a)"
+   ]
+  },
+  {
+   "bird": "[λabcd.a(bc)]",
+   "js": "a => b => c => d => a(b(c))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 9,
+   "params": 4,
+   "leaves": 3,
+   "effects": "BK",
+   "examples": [
+    "string_misc.ts (inner): () => self(inc(n))"
+   ]
+  },
+  {
+   "bird": "S'",
+   "js": "a => b => c => a(b(c))(c)",
+   "named": true,
+   "reordered": [],
+   "count": 1,
+   "size": 10,
+   "params": 3,
+   "leaves": 4,
+   "effects": "BW",
+   "examples": [
+    "misc.ts dropLast: <T>(xs: readonly T[]): T[] => take(lastIndex(xs))(xs)"
+   ]
+  },
+  {
+   "bird": "S",
+   "js": "a => b => c => a(c)(b(c))",
+   "named": true,
+   "reordered": [],
+   "count": 1,
+   "size": 10,
+   "params": 3,
+   "leaves": 4,
+   "effects": "BCW",
+   "examples": [
+    "xs.ts last: <T>(xs: readonly T[]): T | undefined => xs[length(xs) - 1]"
+   ]
+  },
+  {
+   "bird": "B3",
+   "js": "a => b => c => d => a(b(c(d)))",
+   "named": true,
+   "reordered": [],
+   "count": 1,
+   "size": 11,
+   "params": 4,
+   "leaves": 4,
+   "effects": "B",
+   "examples": [
+    "function.ts compose3: <C, D>(f: (c: C) => D) => <B>(g: (b: B) => C) => <A>(h: (a: A) => B) => (a: A): D => f(g(h(a)))"
+   ]
+  },
+  {
+   "bird": "R*",
+   "js": "a => b => c => d => a(c)(d)(b)",
+   "named": true,
+   "reordered": [],
+   "count": 1,
+   "size": 11,
+   "params": 4,
+   "leaves": 4,
+   "effects": "C",
+   "examples": [
+    "any.ts where: <A>(cond: (a: A) => boolean) => <B>(f: (a: A) => B): ((a: A) => A | B) => ifElse(cond)(f)(identity<A>)"
+   ]
+  },
+  {
+   "bird": "[λabcde.ab(cd)]",
+   "js": "a => b => c => d => e => a(b)(c(d))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 12,
+   "params": 5,
+   "leaves": 4,
+   "effects": "BK",
+   "examples": [
+    "xs_misc.ts (inner): () => gte(n)(length(kept))"
+   ]
+  },
+  {
+   "bird": "[λabcde.abcd]",
+   "js": "a => b => c => d => e => a(b)(c)(d)",
+   "named": false,
+   "reordered": [
+    "jalt'",
+    "jalt",
+    "K",
+    "Ki"
+   ],
+   "count": 1,
+   "size": 12,
+   "params": 5,
+   "leaves": 4,
+   "effects": "K",
+   "examples": [
+    "safe.ts (inner): () => rf(self)(a)(b)"
+   ]
+  },
+  {
+   "bird": "[λabcd.a(bcd)b]",
+   "js": "a => b => c => d => a(b(c)(d))(b)",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 13,
+   "params": 4,
+   "leaves": 5,
+   "effects": "BW",
+   "examples": [
+    "3-diagonal_difference.ts (inner): (x) => self(g(current)(x))(g)"
+   ]
+  },
+  {
+   "bird": "[λabcd.a(bcd)d]",
+   "js": "a => b => c => d => a(b(c)(d))(d)",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 13,
+   "params": 4,
+   "leaves": 5,
+   "effects": "BW",
+   "examples": [
+    "number_misc.ts dropDecimal: (n) => sub(mod(1)(n))(n)"
+   ]
+  },
+  {
+   "bird": "Ψ",
+   "js": "a => b => c => d => a(b(c))(b(d))",
+   "named": true,
+   "reordered": [],
+   "count": 1,
+   "size": 13,
+   "params": 4,
+   "leaves": 5,
+   "effects": "BW",
+   "examples": [
+    "4-plus_minus.ts (inner): (xs: readonly number[]) => div(length(arr))(length(xs))"
+   ]
+  },
+  {
+   "bird": "[λabcd.ad(abc)]",
+   "js": "a => b => c => d => a(d)(a(b)(c))",
+   "named": false,
+   "reordered": [
+    "J"
+   ],
+   "count": 1,
+   "size": 13,
+   "params": 4,
+   "leaves": 5,
+   "effects": "BCW",
+   "examples": [
+    "string_misc.ts (inner): (acc) => (cur) => strConcat(cur)(strConcat(separator)(acc))"
+   ]
+  },
+  {
+   "bird": "B2",
+   "js": "a => b => c => d => e => a(b(c)(d)(e))",
+   "named": true,
+   "reordered": [],
+   "count": 1,
+   "size": 14,
+   "params": 5,
+   "leaves": 5,
+   "effects": "B",
+   "examples": [
+    "safe.ts (inner): (a) => (b) => (c) => trampoline(self(a)(b)(c))"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(bd)(ce)]",
+   "js": "a => b => c => d => e => a(b(d))(c(e))",
+   "named": false,
+   "reordered": [
+    "D2"
+   ],
+   "count": 1,
+   "size": 14,
+   "params": 5,
+   "leaves": 5,
+   "effects": "BC",
+   "examples": [
+    "effect_misc.ts (inner): (x) => (rest) => applyTo(f(x))(() => self(rest))"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(bd)ec]",
+   "js": "a => b => c => d => e => a(b(d))(e)(c)",
+   "named": false,
+   "reordered": [
+    "B",
+    "C'",
+    "Q1",
+    "Q",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "count": 1,
+   "size": 14,
+   "params": 5,
+   "leaves": 5,
+   "effects": "BC",
+   "examples": [
+    "xs_misc.ts (inner): (x) => (xsRest) => self([...zipped, [y, x]])(xsRest)(ysRest)"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(be)(cd)]",
+   "js": "a => b => c => d => e => a(b(e))(c(d))",
+   "named": false,
+   "reordered": [
+    "D2"
+   ],
+   "count": 1,
+   "size": 14,
+   "params": 5,
+   "leaves": 5,
+   "effects": "BC",
+   "examples": [
+    "string_misc.ts (inner): (c) => self([...chars, c])(inc(n))"
+   ]
+  },
+  {
+   "bird": "[λabcde.ab(ce)d]",
+   "js": "a => b => c => d => e => a(b)(c(e))(d)",
+   "named": false,
+   "reordered": [
+    "D",
+    "G"
+   ],
+   "count": 1,
+   "size": 14,
+   "params": 5,
+   "leaves": 5,
+   "effects": "BC",
+   "examples": [
+    "misc.ts indexOf: (xs: readonly unknown[]) => (el: unknown): number => reduceIndexed(-1)<unknown>( (found) => (cur) => (i) => where<number>(() => and(equals(-1)(found))(equals(el)(cur)))(() => i)(found), )(xs)"
+   ]
+  },
+  {
+   "bird": "[λabcdef.abcde]",
+   "js": "a => b => c => d => e => f => a(b)(c)(d)(e)",
+   "named": false,
+   "reordered": [
+    "jalt'",
+    "jalt",
+    "K",
+    "Ki"
+   ],
+   "count": 1,
+   "size": 15,
+   "params": 6,
+   "leaves": 5,
+   "effects": "K",
+   "examples": [
+    "safe.ts (inner): () => rf(self)(a)(b)(c)"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(be)(cde)]",
+   "js": "a => b => c => d => e => a(b(e))(c(d)(e))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 16,
+   "params": 5,
+   "leaves": 6,
+   "effects": "BCW",
+   "examples": [
+    "xs_misc.ts (inner): (self) => (current) => uncons<Step<A>>(() => current)<T>((x) => self(f(current)(x)))"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(be)cde]",
+   "js": "a => b => c => d => e => a(b(e))(c)(d)(e)",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 16,
+   "params": 5,
+   "leaves": 6,
+   "effects": "BCW",
+   "examples": [
+    "any.ts tern: <T, F, A, R>(pick: (t: T) => (f: F) => (g: F) => (a: A) => R) => (test: (a: A) => T) => (f: F) => (g: F) => (a: A): R => pick(test(a))(f)(g)(a)"
+   ]
+  },
+  {
+   "bird": "[λabcd.a(bcd)(bdc)]",
+   "js": "a => b => c => d => a(b(c)(d))(b(d)(c))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 17,
+   "params": 4,
+   "leaves": 7,
+   "effects": "BW",
+   "examples": [
+    "boolean.ts xor: (b1) => (b2) => or(without(b1)(b2))(without(b2)(b1))"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(b(cfd))e]",
+   "js": "a => b => c => d => e => f => a(b(c(f)(d)))(e)",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 17,
+   "params": 6,
+   "leaves": 6,
+   "effects": "BC",
+   "examples": [
+    "format_misc.ts scale: (precision: number): ((n: number) => number) => compose2(mul(pow(precision)(10)))(abs)"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(bcdef)]",
+   "js": "a => b => c => d => e => f => a(b(c)(d)(e)(f))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 17,
+   "params": 6,
+   "leaves": 6,
+   "effects": "B",
+   "examples": [
+    "safe.ts (inner): (a) => (b) => (c) => (d) => trampoline(self(a)(b)(c)(d))"
+   ]
+  },
+  {
+   "bird": "[λabcdef.ab(cef)d]",
+   "js": "a => b => c => d => e => f => a(b)(c(e)(f))(d)",
+   "named": false,
+   "reordered": [
+    "E"
+   ],
+   "count": 1,
+   "size": 17,
+   "params": 6,
+   "leaves": 6,
+   "effects": "BC",
+   "examples": [
+    "xs_misc.ts (inner): (y) => (ysRest) => uncons<Step<[U, T][]>>(() => zipped)<T>( (x) => (xsRest) => self([...zipped, [y, x]])(xsRest)(ysRest), )(xsLeft)"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(bde)(cde)]",
+   "js": "a => b => c => d => e => a(b(d)(e))(c(d)(e))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 18,
+   "params": 5,
+   "leaves": 7,
+   "effects": "BCW",
+   "examples": [
+    "boolean.ts xor2: (b1) => (b2) => and(or(b1)(b2))(nand(b1)(b2))"
+   ]
+  },
+  {
+   "bird": "[λabcde.a(be)(de)(ce)]",
+   "js": "a => b => c => d => e => a(b(e))(d(e))(c(e))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 18,
+   "params": 5,
+   "leaves": 7,
+   "effects": "BCW",
+   "examples": [
+    "xs.ts matchNested: <T, B>(onItem: (a: T) => B) => (onList: (xs: Nested<T>) => B) => (a: T | Nested<T>): B => isNested(a) ? onList(a) : onItem(a)"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.abcdef]",
+   "js": "a => b => c => d => e => f => g => a(b)(c)(d)(e)(f)",
+   "named": false,
+   "reordered": [
+    "jalt'",
+    "jalt",
+    "K",
+    "Ki"
+   ],
+   "count": 1,
+   "size": 18,
+   "params": 7,
+   "leaves": 6,
+   "effects": "K",
+   "examples": [
+    "safe.ts (inner): () => rf(self)(a)(b)(c)(d)"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(bc)(defc)]",
+   "js": "a => b => c => d => e => f => a(b(c))(d(e)(f)(c))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 19,
+   "params": 6,
+   "leaves": 7,
+   "effects": "BW",
+   "examples": [
+    "xs_misc.ts (inner): (x) => self(inc(index))(f(current)(x)(index))"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(bde)(cf)d]",
+   "js": "a => b => c => d => e => f => a(b(d)(e))(c(f))(d)",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 19,
+   "params": 6,
+   "leaves": 7,
+   "effects": "BCW",
+   "examples": [
+    "misc.ts (inner): (found) => (cur) => (i) => where<number>(() => and(equals(-1)(found))(equals(el)(cur)))(() => i)(found)"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(be)(cdfe)]",
+   "js": "a => b => c => d => e => f => a(b(e))(c(d)(f)(e))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 19,
+   "params": 6,
+   "leaves": 7,
+   "effects": "BCW",
+   "examples": [
+    "3-diagonal_difference.ts (inner): (self) => (current) => (g) => uncons<Step<A>>(() => current)<T>((x) => self(g(current)(x))(g))"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(be)(cedf)]",
+   "js": "a => b => c => d => e => f => a(b(e))(c(e)(d)(f))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 19,
+   "params": 6,
+   "leaves": 7,
+   "effects": "BCW",
+   "examples": [
+    "xs_misc.ts (inner): (self) => (zipped) => (xsLeft) => uncons<Step<[U, T][]>>(() => zipped)<U>( (y) => (ysRest) => uncons<Step<[U, T][]>>(() => zipped)<T>( (x) => (xsRest) => self([...zipped, [y, x]])(xsRest)(ysRest), )(xsLeft), )"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(bf)(cdef)]",
+   "js": "a => b => c => d => e => f => a(b(f))(c(d)(e)(f))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 19,
+   "params": 6,
+   "leaves": 7,
+   "effects": "BCW",
+   "examples": [
+    "xs_misc.ts (inner): (self) => (index) => (current) => uncons<Step<A>>(() => current)<T>((x) => self(inc(index))(f(current)(x)(index)))"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.a(bcd)(bef)]",
+   "js": "a => b => c => d => e => f => g => a(b(c)(d))(b(e)(f))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 20,
+   "params": 7,
+   "leaves": 7,
+   "effects": "BKW",
+   "examples": [
+    "misc.ts (inner): () => and(equals(-1)(found))(equals(el)(cur))"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.a(be)(cf(dg))]",
+   "js": "a => b => c => d => e => f => g => a(b(e))(c(f)(d(g)))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 20,
+   "params": 7,
+   "leaves": 7,
+   "effects": "BC",
+   "examples": [
+    "string_misc.ts isPadded: (c: string) => (n: number) => (s: string): boolean => or(isEmptyStr(c))(gte(n)(strLength(s)))"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.ab(cd(eg))f]",
+   "js": "a => b => c => d => e => f => g => a(b)(c(d)(e(g)))(f)",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 20,
+   "params": 7,
+   "leaves": 7,
+   "effects": "BC",
+   "examples": [
+    "misc.ts splitAtChar: (c: string): ((s: string) => string[]) => compose3(closeParts)( reduce<Parts>([[], \"\"])<string>(([done, current]) => ifElse<string>(equals(c))((): Parts => [[...done, current], \"\"])((char): Parts => [ done, strConcat(char)(current), ]), ), )(split)"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(bc(dcf))(ef)]",
+   "js": "a => b => c => d => e => f => a(b(c)(d(c)(f)))(e(f))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 21,
+   "params": 6,
+   "leaves": 8,
+   "effects": "BCW",
+   "examples": [
+    "format_misc.ts (inner): (fixable: number) => strConcat(withFraction(precision)(scaledDigits(precision)(fixable)))(sign(fixable))"
+   ]
+  },
+  {
+   "bird": "[λabcdef.a(bc)(defc)d]",
+   "js": "a => b => c => d => e => f => a(b(c))(d(e)(f)(c))(d)",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 21,
+   "params": 6,
+   "leaves": 8,
+   "effects": "BW",
+   "examples": [
+    "3-diagonal_difference.ts (inner): (x) => self(inc(i))(g(current)(x)(i))(g)"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.a(bf)(cdegf)]",
+   "js": "a => b => c => d => e => f => g => a(b(f))(c(d)(e)(g)(f))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 22,
+   "params": 7,
+   "leaves": 8,
+   "effects": "BCW",
+   "examples": [
+    "3-diagonal_difference.ts (inner): (self) => (i) => (current) => (g) => uncons<Step<A>>(() => current)<T>((x) => self(inc(i))(g(current)(x)(i))(g))"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.a(bg)(cd(efg))]",
+   "js": "a => b => c => d => e => f => g => a(b(g))(c(d)(e(f)(g)))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 22,
+   "params": 7,
+   "leaves": 8,
+   "effects": "BCW",
+   "examples": [
+    "format_misc.ts isFixable: (precision: number) => (n: number): boolean => and(isFinite(n))(lt(1e21)(scale(precision)(n)))"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.ab(cd(efg)g)]",
+   "js": "a => b => c => d => e => f => g => a(b)(c(d)(e(f)(g))(g))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 22,
+   "params": 7,
+   "leaves": 8,
+   "effects": "BW",
+   "examples": [
+    "format_misc.ts integerPart: (precision: number) => (digits: readonly string[]): string => join(\"\")(slice(0)(cutIndex(precision)(digits))(digits))"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.ab(c(dfg)(eg)g)]",
+   "js": "a => b => c => d => e => f => g => a(b)(c(d(f)(g))(e(g))(g))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 24,
+   "params": 7,
+   "leaves": 9,
+   "effects": "BCW",
+   "examples": [
+    "format_misc.ts fractionPart: (precision: number) => (digits: readonly string[]): string => join(\"\")(slice(cutIndex(precision)(digits))(length(digits))(digits))"
+   ]
+  },
+  {
+   "bird": "[λabcdefgh.a(bh)(c(dh)ef)g]",
+   "js": "a => b => c => d => e => f => g => h => a(b(h))(c(d(h))(e)(f))(g)",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 25,
+   "params": 8,
+   "leaves": 9,
+   "effects": "BCW",
+   "examples": [
+    "1-compare_the_triplets.ts splitPoints: (acc: Scores) => (cur: Scores): Scores => // on a tie, nothing changes unless<Scores>(() => isBalancedPair(cur))( // lmapInc gives the point to Alice, rmapInc to Bob ifElse<Scores>(() => isLeftGreater(cur))(lmapInc)(rmapInc), )(acc)"
+   ]
+  },
+  {
+   "bird": "[λabcdefg.a(bfc)(d(e(bfc)g))]",
+   "js": "a => b => c => d => e => f => g => a(b(f)(c))(d(e(b(f)(c))(g)))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 26,
+   "params": 7,
+   "leaves": 10,
+   "effects": "BCW",
+   "examples": [
+    "number_misc.ts roundFloat: (precision) => (n) => div(pow(precision)(10))(round(mul(pow(precision)(10))(n)))"
+   ]
+  },
+  {
+   "bird": "[λabcdefgh.a(bh)(g(ch)(dh))(fe)]",
+   "js": "a => b => c => d => e => f => g => h => a(b(h))(g(c(h))(d(h)))(f(e))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 27,
+   "params": 8,
+   "leaves": 10,
+   "effects": "BCW",
+   "examples": [
+    "xs.ts uncons: <B>(empty: () => B) => <T>(f: (x: T) => (rest: readonly T[]) => B) => (xs: readonly T[]): B => isNonEmpty(xs) ? f(xs[0])(tail(xs)) : empty()"
+   ]
+  },
+  {
+   "bird": "[λabcdefgh.ab(ch)(dgh)(ehf)]",
+   "js": "a => b => c => d => e => f => g => h => a(b)(c(h))(d(g)(h))(e(h)(f))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 27,
+   "params": 8,
+   "leaves": 10,
+   "effects": "BCW",
+   "examples": [
+    "string_misc.ts (inner): (self) => (n) => ifElse<string>(isEmptyStr)((): Step<number> => n)(() => self(inc(n)))(charAt(n)(s))"
+   ]
+  },
+  {
+   "bird": "[λabcdefgh.a(bh)(ch)(d(eh)(fgh))]",
+   "js": "a => b => c => d => e => f => g => h => a(b(h))(c(h))(d(e(h))(f(g)(h)))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 29,
+   "params": 8,
+   "leaves": 11,
+   "effects": "BCW",
+   "examples": [
+    "xs_misc.ts (inner): (self) => (kept) => ifElse<readonly T[]>(() => gte(n)(length(kept)))((): Step<T[]> => [...kept])( uncons<Step<T[]>>(() => [...kept])<T>((x) => self([...kept, x])), )"
+   ]
+  },
+  {
+   "bird": "[λabcdefghi.ab(cd(ei))(afg(hi))]",
+   "js": "a => b => c => d => e => f => g => h => i => a(b)(c(d)(e(i)))(a(f)(g)(h(i)))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 30,
+   "params": 9,
+   "leaves": 11,
+   "effects": "BCW",
+   "examples": [
+    "format_misc.ts scaledDigits: (precision: number): ((n: number) => string[]) => compose3(split)(padStart(\"0\")(inc(precision)))(compose3(toString)(round)(scale(precision)))"
+   ]
+  },
+  {
+   "bird": "[λabcdefghi.ab(ch)(dghi)(eif)]",
+   "js": "a => b => c => d => e => f => g => h => i => a(b)(c(h))(d(g)(h)(i))(e(i)(f))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 30,
+   "params": 9,
+   "leaves": 11,
+   "effects": "BCW",
+   "examples": [
+    "string_misc.ts (inner): (self) => (chars) => (n) => ifElse<string>(isEmptyStr)((): Step<string[]> => [...chars])((c) => self([...chars, c])(inc(n)), )(charAt(n)(s))"
+   ]
+  },
+  {
+   "bird": "[λabcdefghi.a(bh)(c(d(ehi))(df))(ghi)]",
+   "js": "a => b => c => d => e => f => g => h => i => a(b(h))(c(d(e(h)(i)))(d(f)))(g(h)(i))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 34,
+   "params": 9,
+   "leaves": 13,
+   "effects": "BCW",
+   "examples": [
+    "format_misc.ts withFraction: (precision: number) => (digits: readonly string[]): string => where<string>(() => gt0(precision))( compose2(strConcat(fractionPart(precision)(digits)))(strConcat(\".\")), )(integerPart(precision)(digits))"
+   ]
+  },
+  {
+   "bird": "[λabcdefghi.a(b(c(dh)(e(dh)(b(dh)(fi))i))(c(gh)i))]",
+   "js": "a => b => c => d => e => f => g => h => i => a(b(c(d(h))(e(d(h))(b(d(h))(f(i)))(i)))(c(g(h))(i)))",
+   "named": false,
+   "reordered": [],
+   "count": 1,
+   "size": 44,
+   "params": 9,
+   "leaves": 18,
+   "effects": "BCW",
+   "examples": [
+    "3-diagonal_difference.ts diagDiff: (side: number) => (xs: readonly number[]): number => abs( sub(safeKeepMultipleOf(dec(side))(safeSlice(dec(side))(sub(dec(side))(length(xs)))(xs)))( safeKeepMultipleOf(inc(side))(xs), ), )"
+   ]
+  }
+ ]
+}

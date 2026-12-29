@@ -1,0 +1,156 @@
+[
+ {
+  "size": 2,
+  "terms": 1,
+  "loop": 0,
+  "undecided": 0,
+  "properNormals": 1,
+  "otherNormals": 0,
+  "loops": [],
+  "undecideds": [],
+  "known": []
+ },
+ {
+  "size": 3,
+  "terms": 2,
+  "loop": 0,
+  "undecided": 0,
+  "properNormals": 3,
+  "otherNormals": 0,
+  "loops": [],
+  "undecideds": [],
+  "known": []
+ },
+ {
+  "size": 4,
+  "terms": 4,
+  "loop": 0,
+  "undecided": 0,
+  "properNormals": 7,
+  "otherNormals": 0,
+  "loops": [],
+  "undecideds": [],
+  "known": []
+ },
+ {
+  "size": 5,
+  "terms": 13,
+  "loop": 0,
+  "undecided": 0,
+  "properNormals": 14,
+  "otherNormals": 2,
+  "loops": [],
+  "undecideds": [],
+  "known": []
+ },
+ {
+  "size": 6,
+  "terms": 42,
+  "loop": 0,
+  "undecided": 0,
+  "properNormals": 28,
+  "otherNormals": 11,
+  "loops": [],
+  "undecideds": [],
+  "known": []
+ },
+ {
+  "size": 7,
+  "terms": 139,
+  "loop": 0,
+  "undecided": 0,
+  "properNormals": 62,
+  "otherNormals": 44,
+  "loops": [],
+  "undecideds": [],
+  "known": []
+ },
+ {
+  "size": 8,
+  "terms": 506,
+  "loop": 0,
+  "undecided": 0,
+  "properNormals": 145,
+  "otherNormals": 168,
+  "loops": [],
+  "undecideds": [],
+  "known": []
+ },
+ {
+  "size": 9,
+  "terms": 1915,
+  "loop": 1,
+  "undecided": 0,
+  "properNormals": 381,
+  "otherNormals": 613,
+  "loops": [
+   "(a => a(a))(a => a(a))"
+  ],
+  "undecideds": [],
+  "known": [
+   "Ω"
+  ]
+ },
+ {
+  "size": 10,
+  "terms": 7558,
+  "loop": 2,
+  "undecided": 1,
+  "properNormals": 1070,
+  "otherNormals": 2310,
+  "loops": [
+   "(a => b => a(a))(a => a(a))",
+   "a => (b => b(b))(b => b(b))"
+  ],
+  "undecideds": [
+   "(a => a(a))(a => b => a(a))"
+  ],
+  "known": []
+ },
+ {
+  "size": 11,
+  "terms": 31092,
+  "loop": 5,
+  "undecided": 5,
+  "properNormals": 3217,
+  "otherNormals": 8845,
+  "loops": [
+   "a => (b => c => b(b))(b => b(b))",
+   "a => b => (c => c(c))(c => c(c))",
+   "(a => a(a)(a))(a => a(a))",
+   "(a => b => c => a(a))(a => a(a))",
+   "(a => a(a(a)))(a => a(a))"
+  ],
+  "undecideds": [
+   "(a => a(a))(a => a(a(a)))",
+   "(a => a(a))(a => a(a)(a))",
+   "a => (b => b(b))(b => c => b(b))",
+   "(a => b => a(a))(a => b => a(a))",
+   "(a => a(a))(a => b => c => a(a))"
+  ],
+  "known": []
+ },
+ {
+  "size": 12,
+  "terms": 132170,
+  "loop": 49,
+  "undecided": 22,
+  "properNormals": 10333,
+  "otherNormals": 34808,
+  "loops": [
+   "(a => a(a))(a => a(a))(a => a)",
+   "(a => a)((a => a(a))(a => a(a)))",
+   "(a => a(a))(a => (b => b)(a(a)))",
+   "(a => b => c => d => a(a))(a => a(a))",
+   "(a => b => b(a(a)))(a => a(a))"
+  ],
+  "undecideds": [
+   "(a => a(a))(a => a(a(b => a)))",
+   "(a => a(a))(a => a((b => b)(a)))",
+   "(a => a(a))(a => a((b => a)(a)))",
+   "a => (b => b(b))(b => b(b(b)))",
+   "(a => a(a(a)))(a => b => a(a))"
+  ],
+  "known": []
+ }
+]

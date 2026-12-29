@@ -127,7 +127,7 @@ building everything from unary functions, from the bottom up.
 ## Development
 
 The repository is a [Vite+](https://viteplus.dev) workspace: every command goes through `vp`.
-[mise](https://mise.jdx.dev) provides pnpm: run `mise install` once in a clean clone.
+Vite+ provides Node and pnpm, at the versions pinned in `package.json`.
 
 | Command                   | Does                                                           |
 | ------------------------- | -------------------------------------------------------------- |
@@ -137,7 +137,7 @@ The repository is a [Vite+](https://viteplus.dev) workspace: every command goes 
 | `vp -C packages/lib test` | The tests of the library                                       |
 | `vp -C packages/lib pack` | Builds the library into `packages/lib/dist`                    |
 
-Working on the code with Claude Code: see [`CLAUDE.md`](CLAUDE.md) and `.claude/skills/`.
+Working on the code with Claude Code: see [`AGENTS.md`](AGENTS.md) and `.agents/skills/`.
 
 ## License
 

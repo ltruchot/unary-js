@@ -1,0 +1,2117 @@
+[
+ {
+  "maker": {
+   "id": 2,
+   "bird": "K",
+   "js": "a => b => a",
+   "size": 3
+  },
+  "members": [
+   "λab.b",
+   "λabc.c",
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f"
+  ]
+ },
+ {
+  "maker": {
+   "id": 6,
+   "bird": "[λabc.a]",
+   "js": "a => b => c => a",
+   "size": 4
+  },
+  "members": [
+   "λabc.c",
+   "λabcde.e",
+   "λabcdefg.g",
+   "λabcdefghi.i",
+   "λabcdefghijk.k"
+  ]
+ },
+ {
+  "maker": {
+   "id": 13,
+   "bird": "[λabcd.a]",
+   "js": "a => b => c => d => a",
+   "size": 5
+  },
+  "members": [
+   "λabcd.d",
+   "λabcdefg.g",
+   "λabcdefghij.j",
+   "λabcdefghijklm.m",
+   "λabcdefghijklmnop.p"
+  ]
+ },
+ {
+  "maker": {
+   "id": 21,
+   "bird": "jalt",
+   "js": "a => b => c => a(b)",
+   "size": 6
+  },
+  "members": [
+   "λab.a",
+   "λabc.a",
+   "λabcd.a",
+   "λabcde.a",
+   "λabcdef.a"
+  ]
+ },
+ {
+  "maker": {
+   "id": 22,
+   "bird": "[λabc.aa]",
+   "js": "a => b => c => a(a)",
+   "size": 6
+  },
+  "members": [
+   "λabc.c",
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f",
+   "λabcdefg.g"
+  ]
+ },
+ {
+  "maker": {
+   "id": 27,
+   "bird": "[λabcde.a]",
+   "js": "a => b => c => d => e => a",
+   "size": 6
+  },
+  "members": [
+   "λabcde.e",
+   "λabcdefghi.i",
+   "λabcdefghijklm.m",
+   "λabcdefghijklmnopq.q",
+   "λabcdefghijklmnopqrstu.u"
+  ]
+ },
+ {
+  "maker": {
+   "id": 32,
+   "bird": "W",
+   "js": "a => b => a(b)(b)",
+   "size": 7
+  },
+  "members": [
+   "λa.aa",
+   "λa.aaa",
+   "λa.aaaa",
+   "λa.aaaaa",
+   "λa.aaaaaa"
+  ]
+ },
+ {
+  "maker": {
+   "id": 37,
+   "bird": "O",
+   "js": "a => b => b(a(b))",
+   "size": 7
+  },
+  "members": [
+   "λa.aa",
+   "λa.a(aa)",
+   "λa.a(a(aa))",
+   "λa.a(a(a(aa)))",
+   "λa.a(a(a(a(aa))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 53,
+   "bird": "[λabcd.ac]",
+   "js": "a => b => c => d => a(c)",
+   "size": 7
+  },
+  "members": [
+   "λabc.b",
+   "λabcde.d",
+   "λabcdefg.f",
+   "λabcdefghi.h",
+   "λabcdefghijk.j"
+  ]
+ },
+ {
+  "maker": {
+   "id": 54,
+   "bird": "[λabcd.ab]",
+   "js": "a => b => c => d => a(b)",
+   "size": 7
+  },
+  "members": [
+   "λabc.a",
+   "λabcde.a",
+   "λabcdefg.a",
+   "λabcdefghi.a",
+   "λabcdefghijk.a"
+  ]
+ },
+ {
+  "maker": {
+   "id": 55,
+   "bird": "[λabcd.aa]",
+   "js": "a => b => c => d => a(a)",
+   "size": 7
+  },
+  "members": [
+   "λabcd.d",
+   "λabcdef.f",
+   "λabcdefgh.h",
+   "λabcdefghij.j",
+   "λabcdefghijkl.l"
+  ]
+ },
+ {
+  "maker": {
+   "id": 61,
+   "bird": "[λabcdef.a]",
+   "js": "a => b => c => d => e => f => a",
+   "size": 7
+  },
+  "members": [
+   "λabcdef.f",
+   "λabcdefghijk.k",
+   "λabcdefghijklmnop.p",
+   "λabcdefghijklmnopqrstu.u",
+   "λabcdefghijklmnopqrstuvwxyz.z"
+  ]
+ },
+ {
+  "maker": {
+   "id": 108,
+   "bird": "[λabc.a(cc)]",
+   "js": "a => b => c => a(c(c))",
+   "size": 8
+  },
+  "members": [
+   "λab.bb",
+   "λabc.cc",
+   "λabcd.dd",
+   "λabcde.ee",
+   "λabcdef.ff"
+  ]
+ },
+ {
+  "maker": {
+   "id": 109,
+   "bird": "Q1",
+   "js": "a => b => c => a(c(b))",
+   "size": 8
+  },
+  "members": [
+   "λab.ba",
+   "λabc.c(ba)",
+   "λabcd.d(c(ba))",
+   "λabcde.e(d(c(ba)))",
+   "λabcdef.f(e(d(c(ba))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 114,
+   "bird": "[λabc.a(ac)]",
+   "js": "a => b => c => a(a(c))",
+   "size": 8
+  },
+  "members": [
+   "λab.b",
+   "λabc.c",
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f"
+  ]
+ },
+ {
+  "maker": {
+   "id": 115,
+   "bird": "[λabc.a(ab)]",
+   "js": "a => b => c => a(a(b))",
+   "size": 8
+  },
+  "members": [
+   "λab.a",
+   "λabcd.a",
+   "λabcdefgh.a",
+   "λabcdefghijklmnop.a",
+   "λabcdefghijklmnopqrstuvwxyzv26v27v28v29v30v31.a"
+  ]
+ },
+ {
+  "maker": {
+   "id": 116,
+   "bird": "[λabc.a(aa)]",
+   "js": "a => b => c => a(a(a))",
+   "size": 8
+  },
+  "members": [
+   "λabc.c",
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f",
+   "λabcdefg.g"
+  ]
+ },
+ {
+  "maker": {
+   "id": 134,
+   "bird": "[λabcde.ad]",
+   "js": "a => b => c => d => e => a(d)",
+   "size": 8
+  },
+  "members": [
+   "λabcd.c",
+   "λabcdefg.f",
+   "λabcdefghij.i",
+   "λabcdefghijklm.l",
+   "λabcdefghijklmnop.o"
+  ]
+ },
+ {
+  "maker": {
+   "id": 135,
+   "bird": "[λabcde.ac]",
+   "js": "a => b => c => d => e => a(c)",
+   "size": 8
+  },
+  "members": [
+   "λabcd.b",
+   "λabcdefg.e",
+   "λabcdefghij.h",
+   "λabcdefghijklm.k",
+   "λabcdefghijklmnop.n"
+  ]
+ },
+ {
+  "maker": {
+   "id": 136,
+   "bird": "[λabcde.ab]",
+   "js": "a => b => c => d => e => a(b)",
+   "size": 8
+  },
+  "members": [
+   "λabcd.a",
+   "λabcdefg.a",
+   "λabcdefghij.a",
+   "λabcdefghijklm.a",
+   "λabcdefghijklmnop.a"
+  ]
+ },
+ {
+  "maker": {
+   "id": 137,
+   "bird": "[λabcde.aa]",
+   "js": "a => b => c => d => e => a(a)",
+   "size": 8
+  },
+  "members": [
+   "λabcde.e",
+   "λabcdefgh.h",
+   "λabcdefghijk.k",
+   "λabcdefghijklmn.n",
+   "λabcdefghijklmnopq.q"
+  ]
+ },
+ {
+  "maker": {
+   "id": 144,
+   "bird": "[λabcdefg.a]",
+   "js": "a => b => c => d => e => f => g => a",
+   "size": 8
+  },
+  "members": [
+   "λabcdefg.g",
+   "λabcdefghijklm.m",
+   "λabcdefghijklmnopqrs.s",
+   "λabcdefghijklmnopqrstuvwxy.y",
+   "λabcdefghijklmnopqrstuvwxyzv26v27v28v29v30.v30"
+  ]
+ },
+ {
+  "maker": {
+   "id": 153,
+   "bird": "[λab.abbb]",
+   "js": "a => b => a(b)(b)(b)",
+   "size": 9
+  },
+  "members": [
+   "λa.aaa",
+   "λa.aaaaa",
+   "λa.aaaaaaa",
+   "λa.aaaaaaaaa",
+   "λa.aaaaaaaaaaa"
+  ]
+ },
+ {
+  "maker": {
+   "id": 164,
+   "bird": "[λab.b(ab)b]",
+   "js": "a => b => b(a(b))(b)",
+   "size": 9
+  },
+  "members": [
+   "λa.aaa",
+   "λa.a(aaa)a",
+   "λa.a(a(aaa)a)a",
+   "λa.a(a(a(aaa)a)a)a",
+   "λa.a(a(a(a(aaa)a)a)a)a"
+  ]
+ },
+ {
+  "maker": {
+   "id": 170,
+   "bird": "[λab.bb(ab)]",
+   "js": "a => b => b(b)(a(b))",
+   "size": 9
+  },
+  "members": [
+   "λa.aaa",
+   "λa.aa(aaa)",
+   "λa.aa(aa(aaa))",
+   "λa.aa(aa(aa(aaa)))",
+   "λa.aa(aa(aa(aa(aaa))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 183,
+   "bird": "[λab.ab(bb)]",
+   "js": "a => b => a(b)(b(b))",
+   "size": 9
+  },
+  "members": [
+   "λa.a(aa)",
+   "λa.a(aa)(aa)",
+   "λa.a(aa)(aa)(aa)",
+   "λa.a(aa)(aa)(aa)(aa)",
+   "λa.a(aa)(aa)(aa)(aa)(aa)"
+  ]
+ },
+ {
+  "maker": {
+   "id": 195,
+   "bird": "[λab.b(abb)]",
+   "js": "a => b => b(a(b)(b))",
+   "size": 9
+  },
+  "members": [
+   "λa.a(aa)",
+   "λa.a(a(aa)a)",
+   "λa.a(a(a(aa)a)a)",
+   "λa.a(a(a(a(aa)a)a)a)",
+   "λa.a(a(a(a(a(aa)a)a)a)a)"
+  ]
+ },
+ {
+  "maker": {
+   "id": 201,
+   "bird": "[λab.b(b(ab))]",
+   "js": "a => b => b(b(a(b)))",
+   "size": 9
+  },
+  "members": [
+   "λa.a(aa)",
+   "λa.a(a(a(aa)))",
+   "λa.a(a(a(a(a(aa)))))",
+   "λa.a(a(a(a(a(a(a(aa)))))))",
+   "λa.a(a(a(a(a(a(a(a(a(aa)))))))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 265,
+   "bird": "[λabcd.add]",
+   "js": "a => b => c => d => a(d)(d)",
+   "size": 9
+  },
+  "members": [
+   "λabc.cc",
+   "λabcd.dd",
+   "λabcde.ee",
+   "λabcdef.ff",
+   "λabcdefg.gg"
+  ]
+ },
+ {
+  "maker": {
+   "id": 266,
+   "bird": "[λabcd.adc]",
+   "js": "a => b => c => d => a(d)(c)",
+   "size": 9
+  },
+  "members": [
+   "λabc.cb",
+   "λabcd.db",
+   "λabcde.eb",
+   "λabcdef.fb",
+   "λabcdefg.gb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 267,
+   "bird": "[λabcd.adb]",
+   "js": "a => b => c => d => a(d)(b)",
+   "size": 9
+  },
+  "members": [
+   "λabc.ca",
+   "λabcd.dc",
+   "λabcde.ed",
+   "λabcdef.fe",
+   "λabcdefg.gf"
+  ]
+ },
+ {
+  "maker": {
+   "id": 269,
+   "bird": "[λabcd.acc]",
+   "js": "a => b => c => d => a(c)(c)",
+   "size": 9
+  },
+  "members": [
+   "λabc.bb",
+   "λabcd.bb",
+   "λabcde.bb",
+   "λabcdef.bb",
+   "λabcdefg.bb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 270,
+   "bird": "[λabcd.acb]",
+   "js": "a => b => c => d => a(c)(b)",
+   "size": 9
+  },
+  "members": [
+   "λabc.ba",
+   "λabcd.ab",
+   "λabcde.ba",
+   "λabcdef.ab",
+   "λabcdefg.ba"
+  ]
+ },
+ {
+  "maker": {
+   "id": 272,
+   "bird": "jalt'",
+   "js": "a => b => c => d => a(b)(c)",
+   "size": 9
+  },
+  "members": [
+   "λabc.ab",
+   "λabcd.ab",
+   "λabcde.ab",
+   "λabcdef.ab",
+   "λabcdefg.ab"
+  ]
+ },
+ {
+  "maker": {
+   "id": 273,
+   "bird": "[λabcd.abb]",
+   "js": "a => b => c => d => a(b)(b)",
+   "size": 9
+  },
+  "members": [
+   "λabc.aa",
+   "λabcd.aa",
+   "λabcde.aa",
+   "λabcdef.aa",
+   "λabcdefg.aa"
+  ]
+ },
+ {
+  "maker": {
+   "id": 275,
+   "bird": "[λabcd.aac]",
+   "js": "a => b => c => d => a(a)(c)",
+   "size": 9
+  },
+  "members": [
+   "λabc.b",
+   "λabcd.b",
+   "λabcde.b",
+   "λabcdef.b",
+   "λabcdefg.b"
+  ]
+ },
+ {
+  "maker": {
+   "id": 276,
+   "bird": "[λabcd.aab]",
+   "js": "a => b => c => d => a(a)(b)",
+   "size": 9
+  },
+  "members": [
+   "λabc.a",
+   "λabcdefg.e",
+   "λabcdefgh.f",
+   "λabcdefghi.g",
+   "λabcdefghij.h"
+  ]
+ },
+ {
+  "maker": {
+   "id": 277,
+   "bird": "[λabcd.aaa]",
+   "js": "a => b => c => d => a(a)(a)",
+   "size": 9
+  },
+  "members": [
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f",
+   "λabcdefg.g",
+   "λabcdefgh.h"
+  ]
+ },
+ {
+  "maker": {
+   "id": 326,
+   "bird": "[λabcd.a(dd)]",
+   "js": "a => b => c => d => a(d(d))",
+   "size": 9
+  },
+  "members": [
+   "λabc.cc",
+   "λabcde.ee",
+   "λabcdefg.gg",
+   "λabcdefghi.ii",
+   "λabcdefghijk.kk"
+  ]
+ },
+ {
+  "maker": {
+   "id": 327,
+   "bird": "[λabcd.a(dc)]",
+   "js": "a => b => c => d => a(d(c))",
+   "size": 9
+  },
+  "members": [
+   "λabc.cb",
+   "λabcde.ed",
+   "λabcdefg.gf",
+   "λabcdefghi.ih",
+   "λabcdefghijk.kj"
+  ]
+ },
+ {
+  "maker": {
+   "id": 328,
+   "bird": "[λabcd.a(db)]",
+   "js": "a => b => c => d => a(d(b))",
+   "size": 9
+  },
+  "members": [
+   "λabc.ca",
+   "λabcde.e(ca)",
+   "λabcdefg.g(e(ca))",
+   "λabcdefghi.i(g(e(ca)))",
+   "λabcdefghijk.k(i(g(e(ca))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 330,
+   "bird": "[λabcd.a(cd)]",
+   "js": "a => b => c => d => a(c(d))",
+   "size": 9
+  },
+  "members": [
+   "λab.b",
+   "λabcd.d",
+   "λabcdef.f",
+   "λabcdefgh.h",
+   "λabcdefghij.j"
+  ]
+ },
+ {
+  "maker": {
+   "id": 331,
+   "bird": "[λabcd.a(cc)]",
+   "js": "a => b => c => d => a(c(c))",
+   "size": 9
+  },
+  "members": [
+   "λabc.bb",
+   "λabcde.dd",
+   "λabcdefg.ff",
+   "λabcdefghi.hh",
+   "λabcdefghijk.jj"
+  ]
+ },
+ {
+  "maker": {
+   "id": 332,
+   "bird": "[λabcd.a(cb)]",
+   "js": "a => b => c => d => a(c(b))",
+   "size": 9
+  },
+  "members": [
+   "λabc.ba",
+   "λabcde.d(ba)",
+   "λabcdefg.f(d(ba))",
+   "λabcdefghi.h(f(d(ba)))",
+   "λabcdefghijk.j(h(f(d(ba))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 334,
+   "bird": "[λabcd.a(bd)]",
+   "js": "a => b => c => d => a(b(d))",
+   "size": 9
+  },
+  "members": [
+   "λab.a",
+   "λabcd.ac",
+   "λabcdef.ace",
+   "λabcdefgh.aceg",
+   "λabcdefghij.acegi"
+  ]
+ },
+ {
+  "maker": {
+   "id": 335,
+   "bird": "[λabcd.a(bc)]",
+   "js": "a => b => c => d => a(b(c))",
+   "size": 9
+  },
+  "members": [
+   "λabc.ab",
+   "λabcde.abd",
+   "λabcdefg.abdf",
+   "λabcdefghi.abdfh",
+   "λabcdefghijk.abdfhj"
+  ]
+ },
+ {
+  "maker": {
+   "id": 338,
+   "bird": "[λabcd.a(ad)]",
+   "js": "a => b => c => d => a(a(d))",
+   "size": 9
+  },
+  "members": [
+   "λabc.c",
+   "λabcde.e",
+   "λabcdefg.g",
+   "λabcdefghi.i",
+   "λabcdefghijk.k"
+  ]
+ },
+ {
+  "maker": {
+   "id": 339,
+   "bird": "[λabcd.a(ac)]",
+   "js": "a => b => c => d => a(a(c))",
+   "size": 9
+  },
+  "members": [
+   "λabc.b",
+   "λabcde.d",
+   "λabcdefg.f",
+   "λabcdefghi.h",
+   "λabcdefghijk.j"
+  ]
+ },
+ {
+  "maker": {
+   "id": 341,
+   "bird": "[λabcd.a(aa)]",
+   "js": "a => b => c => d => a(a(a))",
+   "size": 9
+  },
+  "members": [
+   "λabcd.d",
+   "λabcdef.f",
+   "λabcdefgh.h",
+   "λabcdefghij.j",
+   "λabcdefghijkl.l"
+  ]
+ },
+ {
+  "maker": {
+   "id": 368,
+   "bird": "[λabcdef.ae]",
+   "js": "a => b => c => d => e => f => a(e)",
+   "size": 9
+  },
+  "members": [
+   "λabcde.d",
+   "λabcdefghi.h",
+   "λabcdefghijklm.l",
+   "λabcdefghijklmnopq.p",
+   "λabcdefghijklmnopqrstu.t"
+  ]
+ },
+ {
+  "maker": {
+   "id": 369,
+   "bird": "[λabcdef.ad]",
+   "js": "a => b => c => d => e => f => a(d)",
+   "size": 9
+  },
+  "members": [
+   "λabcde.c",
+   "λabcdefghi.g",
+   "λabcdefghijklm.k",
+   "λabcdefghijklmnopq.o",
+   "λabcdefghijklmnopqrstu.s"
+  ]
+ },
+ {
+  "maker": {
+   "id": 370,
+   "bird": "[λabcdef.ac]",
+   "js": "a => b => c => d => e => f => a(c)",
+   "size": 9
+  },
+  "members": [
+   "λabcde.b",
+   "λabcdefghi.f",
+   "λabcdefghijklm.j",
+   "λabcdefghijklmnopq.n",
+   "λabcdefghijklmnopqrstu.r"
+  ]
+ },
+ {
+  "maker": {
+   "id": 371,
+   "bird": "[λabcdef.ab]",
+   "js": "a => b => c => d => e => f => a(b)",
+   "size": 9
+  },
+  "members": [
+   "λabcde.a",
+   "λabcdefghi.a",
+   "λabcdefghijklm.a",
+   "λabcdefghijklmnopq.a",
+   "λabcdefghijklmnopqrstu.a"
+  ]
+ },
+ {
+  "maker": {
+   "id": 372,
+   "bird": "[λabcdef.aa]",
+   "js": "a => b => c => d => e => f => a(a)",
+   "size": 9
+  },
+  "members": [
+   "λabcdef.f",
+   "λabcdefghij.j",
+   "λabcdefghijklmn.n",
+   "λabcdefghijklmnopqr.r",
+   "λabcdefghijklmnopqrstuv.v"
+  ]
+ },
+ {
+  "maker": {
+   "id": 380,
+   "bird": "[λabcdefgh.a]",
+   "js": "a => b => c => d => e => f => g => h => a",
+   "size": 9
+  },
+  "members": [
+   "λabcdefgh.h",
+   "λabcdefghijklmno.o",
+   "λabcdefghijklmnopqrstuv.v",
+   "λabcdefghijklmnopqrstuvwxyzv26v27v28.v28",
+   "λabcdefghijklmnopqrstuvwxyzv26v27v28v29v30v31v32v33v34v35.v35"
+  ]
+ },
+ {
+  "maker": {
+   "id": 445,
+   "bird": "[λabc.accc]",
+   "js": "a => b => c => a(c)(c)(c)",
+   "size": 10
+  },
+  "members": [
+   "λab.bbb",
+   "λab.bbbb",
+   "λab.bbbbb",
+   "λab.bbbbbb",
+   "λab.bbbbbbb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 446,
+   "bird": "[λabc.accb]",
+   "js": "a => b => c => a(c)(c)(b)",
+   "size": 10
+  },
+  "members": [
+   "λab.bba",
+   "λab.bbba",
+   "λab.bbbba",
+   "λab.bbbbba",
+   "λab.bbbbbba"
+  ]
+ },
+ {
+  "maker": {
+   "id": 448,
+   "bird": "[λabc.acbc]",
+   "js": "a => b => c => a(c)(b)(c)",
+   "size": 10
+  },
+  "members": [
+   "λab.bab",
+   "λab.abab",
+   "λab.babab",
+   "λab.ababab",
+   "λab.bababab"
+  ]
+ },
+ {
+  "maker": {
+   "id": 449,
+   "bird": "[λabc.acbb]",
+   "js": "a => b => c => a(c)(b)(b)",
+   "size": 10
+  },
+  "members": [
+   "λab.baa",
+   "λab.abba",
+   "λab.baaba",
+   "λab.abbaba",
+   "λab.baababa"
+  ]
+ },
+ {
+  "maker": {
+   "id": 454,
+   "bird": "W*",
+   "js": "a => b => c => a(b)(c)(c)",
+   "size": 10
+  },
+  "members": [
+   "λab.abb",
+   "λab.abbb",
+   "λab.abbbb",
+   "λab.abbbbb",
+   "λab.abbbbbb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 455,
+   "bird": "H",
+   "js": "a => b => c => a(b)(c)(b)",
+   "size": 10
+  },
+  "members": [
+   "λab.aba",
+   "λab.abaa",
+   "λab.abaaa",
+   "λab.abaaaa",
+   "λab.abaaaaa"
+  ]
+ },
+ {
+  "maker": {
+   "id": 457,
+   "bird": "[λabc.abbb]",
+   "js": "a => b => c => a(b)(b)(b)",
+   "size": 10
+  },
+  "members": [
+   "λab.aaa",
+   "λab.aaaa",
+   "λab.aaaaa",
+   "λab.aaaaaa",
+   "λab.aaaaaaa"
+  ]
+ },
+ {
+  "maker": {
+   "id": 461,
+   "bird": "[λabc.aacc]",
+   "js": "a => b => c => a(a)(c)(c)",
+   "size": 10
+  },
+  "members": [
+   "λab.bb",
+   "λab.bbb",
+   "λab.bbbb",
+   "λab.bbbbb",
+   "λab.bbbbbb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 573,
+   "bird": "[λabc.a(cc)b]",
+   "js": "a => b => c => a(c(c))(b)",
+   "size": 10
+  },
+  "members": [
+   "λab.bba",
+   "λab.aa(bb)",
+   "λab.bb(bb)(aa)",
+   "λab.aa(aa)(bb(bb))",
+   "λab.bb(bb)(bb(bb))(aa(aa))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 575,
+   "bird": "[λabc.a(cb)c]",
+   "js": "a => b => c => a(c(b))(c)",
+   "size": 10
+  },
+  "members": [
+   "λab.bab",
+   "λab.b(ba)b",
+   "λab.b(b(ba))b",
+   "λab.b(b(b(ba)))b",
+   "λab.b(b(b(b(ba))))b"
+  ]
+ },
+ {
+  "maker": {
+   "id": 576,
+   "bird": "[λabc.a(cb)b]",
+   "js": "a => b => c => a(c(b))(b)",
+   "size": 10
+  },
+  "members": [
+   "λab.baa",
+   "λab.a(ba)(ba)",
+   "λab.ba(a(ba))(a(ba))",
+   "λab.a(ba)(ba(a(ba)))(ba(a(ba)))",
+   "λab.ba(a(ba))(a(ba)(ba(a(ba))))(a(ba)(ba(a(ba))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 581,
+   "bird": "S'",
+   "js": "a => b => c => a(b(c))(c)",
+   "size": 10
+  },
+  "members": [
+   "λab.abb",
+   "λab.abbb",
+   "λab.abbbb",
+   "λab.abbbbb",
+   "λab.abbbbbb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 582,
+   "bird": "[λabc.a(bc)b]",
+   "js": "a => b => c => a(b(c))(b)",
+   "size": 10
+  },
+  "members": [
+   "λab.aba",
+   "λab.aba(ab)",
+   "λab.aba(ab)(aba)",
+   "λab.aba(ab)(aba)(aba(ab))",
+   "λab.aba(ab)(aba)(aba(ab))(aba(ab)(aba))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 596,
+   "bird": "[λabc.ac(cb)]",
+   "js": "a => b => c => a(c)(c(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(ba)",
+   "λab.ba(bab)",
+   "λab.bab(bab(ba))",
+   "λab.bab(ba)(bab(ba)(bab))",
+   "λab.bab(ba)(bab)(bab(ba)(bab)(bab(ba)))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 598,
+   "bird": "S",
+   "js": "a => b => c => a(c)(b(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(ab)",
+   "λab.ab(b(ab))",
+   "λab.b(ab)(ab(b(ab)))",
+   "λab.ab(b(ab))(b(ab)(ab(b(ab))))",
+   "λab.b(ab)(ab(b(ab)))(ab(b(ab))(b(ab)(ab(b(ab)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 599,
+   "bird": "[λabc.ac(bb)]",
+   "js": "a => b => c => a(c)(b(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(aa)",
+   "λab.aa(bb)",
+   "λab.bb(aa(aa))",
+   "λab.aa(aa)(bb(bb))",
+   "λab.bb(bb)(aa(aa)(aa(aa)))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 605,
+   "bird": "[λabc.ab(cb)]",
+   "js": "a => b => c => a(b)(c(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.a(ba)",
+   "λab.a(baa)",
+   "λab.a(baaa)",
+   "λab.a(baaaa)",
+   "λab.a(baaaaa)"
+  ]
+ },
+ {
+  "maker": {
+   "id": 607,
+   "bird": "[λabc.ab(bc)]",
+   "js": "a => b => c => a(b)(b(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.a(ab)",
+   "λab.a(a(ab))",
+   "λab.a(a(a(ab)))",
+   "λab.a(a(a(a(ab))))",
+   "λab.a(a(a(a(a(ab)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 640,
+   "bird": "[λabc.c(acc)]",
+   "js": "a => b => c => c(a(c)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(bb)",
+   "λab.b(b(bb))",
+   "λab.b(b(b(bb)))",
+   "λab.b(b(b(b(bb))))",
+   "λab.b(b(b(b(b(bb)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 641,
+   "bird": "[λabc.c(acb)]",
+   "js": "a => b => c => c(a(c)(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(ba)",
+   "λab.b(a(ab))",
+   "λab.b(a(b(ba)))",
+   "λab.b(a(b(a(ab))))",
+   "λab.b(a(b(a(b(ba)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 643,
+   "bird": "[λabc.c(abc)]",
+   "js": "a => b => c => c(a(b)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(ab)",
+   "λab.b(b(ab))",
+   "λab.b(b(b(ab)))",
+   "λab.b(b(b(b(ab))))",
+   "λab.b(b(b(b(b(ab)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 644,
+   "bird": "[λabc.c(abb)]",
+   "js": "a => b => c => c(a(b)(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(aa)",
+   "λab.b(a(aa))",
+   "λab.b(a(a(aa)))",
+   "λab.b(a(a(a(aa))))",
+   "λab.b(a(a(a(a(aa)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 646,
+   "bird": "[λabc.c(aac)]",
+   "js": "a => b => c => c(a(a)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.bb",
+   "λab.b(bb)",
+   "λab.b(b(bb))",
+   "λab.b(b(b(bb)))",
+   "λab.b(b(b(b(bb))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 694,
+   "bird": "[λabc.b(acc)]",
+   "js": "a => b => c => b(a(c)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.a(bb)",
+   "λab.a(b(bb))",
+   "λab.a(b(b(bb)))",
+   "λab.a(b(b(b(bb))))",
+   "λab.a(b(b(b(b(bb)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 695,
+   "bird": "[λabc.b(acb)]",
+   "js": "a => b => c => b(a(c)(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.a(ba)",
+   "λab.a(b(ab))",
+   "λab.a(b(a(ba)))",
+   "λab.a(b(a(b(ab))))",
+   "λab.a(b(a(b(a(ba)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 697,
+   "bird": "[λabc.b(abc)]",
+   "js": "a => b => c => b(a(b)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.a(ab)",
+   "λab.a(a(ab))",
+   "λab.a(a(a(ab)))",
+   "λab.a(a(a(a(ab))))",
+   "λab.a(a(a(a(a(ab)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 698,
+   "bird": "[λabc.b(abb)]",
+   "js": "a => b => c => b(a(b)(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.a(aa)",
+   "λab.a(a(aa))",
+   "λab.a(a(a(aa)))",
+   "λab.a(a(a(a(aa))))",
+   "λab.a(a(a(a(a(aa)))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 730,
+   "bird": "[λabc.a(ccc)]",
+   "js": "a => b => c => a(c(c)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.bbb",
+   "λabc.ccc",
+   "λabcd.ddd",
+   "λabcde.eee",
+   "λabcdef.fff"
+  ]
+ },
+ {
+  "maker": {
+   "id": 731,
+   "bird": "[λabc.a(ccb)]",
+   "js": "a => b => c => a(c(c)(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.bba",
+   "λabc.cc(bba)",
+   "λabcd.dd(cc(bba))",
+   "λabcde.ee(dd(cc(bba)))",
+   "λabcdef.ff(ee(dd(cc(bba))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 733,
+   "bird": "[λabc.a(cbc)]",
+   "js": "a => b => c => a(c(b)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.bab",
+   "λabc.c(bab)c",
+   "λabcd.d(c(bab)c)d",
+   "λabcde.e(d(c(bab)c)d)e",
+   "λabcdef.f(e(d(c(bab)c)d)e)f"
+  ]
+ },
+ {
+  "maker": {
+   "id": 739,
+   "bird": "[λabc.a(bcc)]",
+   "js": "a => b => c => a(b(c)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.abb",
+   "λabc.abbcc",
+   "λabcd.abbccdd",
+   "λabcde.abbccddee",
+   "λabcdef.abbccddeeff"
+  ]
+ },
+ {
+  "maker": {
+   "id": 748,
+   "bird": "[λabc.a(acc)]",
+   "js": "a => b => c => a(a(c)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.bb",
+   "λabc.cc",
+   "λabcd.dd",
+   "λabcde.ee",
+   "λabcdef.ff"
+  ]
+ },
+ {
+  "maker": {
+   "id": 754,
+   "bird": "[λabc.a(aac)]",
+   "js": "a => b => c => a(a(a)(c))",
+   "size": 10
+  },
+  "members": [
+   "λab.b",
+   "λabc.c",
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f"
+  ]
+ },
+ {
+  "maker": {
+   "id": 755,
+   "bird": "[λabc.a(aab)]",
+   "js": "a => b => c => a(a(a)(b))",
+   "size": 10
+  },
+  "members": [
+   "λab.a",
+   "λabcde.d",
+   "λabcdef.e",
+   "λabcdefg.f",
+   "λabcdefgh.g"
+  ]
+ },
+ {
+  "maker": {
+   "id": 756,
+   "bird": "[λabc.a(aaa)]",
+   "js": "a => b => c => a(a(a)(a))",
+   "size": 10
+  },
+  "members": [
+   "λabc.c",
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f",
+   "λabcdefg.g"
+  ]
+ },
+ {
+  "maker": {
+   "id": 757,
+   "bird": "[λabc.a(c(cc))]",
+   "js": "a => b => c => a(c(c(c)))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(bb)",
+   "λabc.c(cc)",
+   "λabcd.d(dd)",
+   "λabcde.e(ee)",
+   "λabcdef.f(ff)"
+  ]
+ },
+ {
+  "maker": {
+   "id": 758,
+   "bird": "[λabc.a(c(cb))]",
+   "js": "a => b => c => a(c(c(b)))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(ba)",
+   "λabc.c(c(b(ba)))",
+   "λabcd.d(d(c(c(b(ba)))))",
+   "λabcde.e(e(d(d(c(c(b(ba)))))))",
+   "λabcdef.f(f(e(e(d(d(c(c(b(ba)))))))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 760,
+   "bird": "[λabc.a(c(bc))]",
+   "js": "a => b => c => a(c(b(c)))",
+   "size": 10
+  },
+  "members": [
+   "λab.b(ab)",
+   "λabc.c(b(ab)c)",
+   "λabcd.d(c(b(ab)c)d)",
+   "λabcde.e(d(c(b(ab)c)d)e)",
+   "λabcdef.f(e(d(c(b(ab)c)d)e)f)"
+  ]
+ },
+ {
+  "maker": {
+   "id": 763,
+   "bird": "[λabc.a(c(ac))]",
+   "js": "a => b => c => a(c(a(c)))",
+   "size": 10
+  },
+  "members": [
+   "λab.bb",
+   "λabc.cc",
+   "λabcd.dd",
+   "λabcde.ee",
+   "λabcdef.ff"
+  ]
+ },
+ {
+  "maker": {
+   "id": 766,
+   "bird": "[λabc.a(b(cc))]",
+   "js": "a => b => c => a(b(c(c)))",
+   "size": 10
+  },
+  "members": [
+   "λab.a(bb)",
+   "λabc.a(bb)(cc)",
+   "λabcd.a(bb)(cc)(dd)",
+   "λabcde.a(bb)(cc)(dd)(ee)",
+   "λabcdef.a(bb)(cc)(dd)(ee)(ff)"
+  ]
+ },
+ {
+  "maker": {
+   "id": 775,
+   "bird": "[λabc.a(a(cc))]",
+   "js": "a => b => c => a(a(c(c)))",
+   "size": 10
+  },
+  "members": [
+   "λab.bb",
+   "λabc.cc",
+   "λabcd.dd",
+   "λabcde.ee",
+   "λabcdef.ff"
+  ]
+ },
+ {
+  "maker": {
+   "id": 781,
+   "bird": "[λabc.a(a(ac))]",
+   "js": "a => b => c => a(a(a(c)))",
+   "size": 10
+  },
+  "members": [
+   "λab.b",
+   "λabc.c",
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f"
+  ]
+ },
+ {
+  "maker": {
+   "id": 783,
+   "bird": "[λabc.a(a(aa))]",
+   "js": "a => b => c => a(a(a(a)))",
+   "size": 10
+  },
+  "members": [
+   "λabc.c",
+   "λabcd.d",
+   "λabcde.e",
+   "λabcdef.f",
+   "λabcdefg.g"
+  ]
+ },
+ {
+  "maker": {
+   "id": 872,
+   "bird": "[λabcde.aee]",
+   "js": "a => b => c => d => e => a(e)(e)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.dd",
+   "λabcdef.ff",
+   "λabcdefgh.hh",
+   "λabcdefghij.jj",
+   "λabcdefghijkl.ll"
+  ]
+ },
+ {
+  "maker": {
+   "id": 873,
+   "bird": "[λabcde.aed]",
+   "js": "a => b => c => d => e => a(e)(d)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.dc",
+   "λabcdef.fe",
+   "λabcdefgh.hg",
+   "λabcdefghij.ji",
+   "λabcdefghijkl.lk"
+  ]
+ },
+ {
+  "maker": {
+   "id": 874,
+   "bird": "[λabcde.aec]",
+   "js": "a => b => c => d => e => a(e)(c)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.db",
+   "λabcdef.fb",
+   "λabcdefgh.hb",
+   "λabcdefghij.jb",
+   "λabcdefghijkl.lb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 875,
+   "bird": "[λabcde.aeb]",
+   "js": "a => b => c => d => e => a(e)(b)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.da",
+   "λabcdef.fd",
+   "λabcdefgh.hf",
+   "λabcdefghij.jh",
+   "λabcdefghijkl.lj"
+  ]
+ },
+ {
+  "maker": {
+   "id": 877,
+   "bird": "[λabcde.add]",
+   "js": "a => b => c => d => e => a(d)(d)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.cc",
+   "λabcdef.ee",
+   "λabcdefgh.gg",
+   "λabcdefghij.ii",
+   "λabcdefghijkl.kk"
+  ]
+ },
+ {
+  "maker": {
+   "id": 878,
+   "bird": "[λabcde.adc]",
+   "js": "a => b => c => d => e => a(d)(c)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.cb",
+   "λabcdef.eb",
+   "λabcdefgh.gb",
+   "λabcdefghij.ib",
+   "λabcdefghijkl.kb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 879,
+   "bird": "[λabcde.adb]",
+   "js": "a => b => c => d => e => a(d)(b)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.ca",
+   "λabcdef.ec",
+   "λabcdefgh.ge",
+   "λabcdefghij.ig",
+   "λabcdefghijkl.ki"
+  ]
+ },
+ {
+  "maker": {
+   "id": 881,
+   "bird": "[λabcde.acd]",
+   "js": "a => b => c => d => e => a(c)(d)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.bc",
+   "λabcdef.ce",
+   "λabcdefgh.eg",
+   "λabcdefghij.gi",
+   "λabcdefghijkl.ik"
+  ]
+ },
+ {
+  "maker": {
+   "id": 882,
+   "bird": "[λabcde.acc]",
+   "js": "a => b => c => d => e => a(c)(c)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.bb",
+   "λabcdef.bb",
+   "λabcdefgh.bb",
+   "λabcdefghij.bb",
+   "λabcdefghijkl.bb"
+  ]
+ },
+ {
+  "maker": {
+   "id": 883,
+   "bird": "[λabcde.acb]",
+   "js": "a => b => c => d => e => a(c)(b)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.ba",
+   "λabcdef.ab",
+   "λabcdefgh.ba",
+   "λabcdefghij.ab",
+   "λabcdefghijkl.ba"
+  ]
+ },
+ {
+  "maker": {
+   "id": 885,
+   "bird": "[λabcde.abd]",
+   "js": "a => b => c => d => e => a(b)(d)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.ac",
+   "λabcdef.ae",
+   "λabcdefgh.ag",
+   "λabcdefghij.ai",
+   "λabcdefghijkl.ak"
+  ]
+ },
+ {
+  "maker": {
+   "id": 886,
+   "bird": "[λabcde.abc]",
+   "js": "a => b => c => d => e => a(b)(c)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.ab",
+   "λabcdef.ab",
+   "λabcdefgh.ab",
+   "λabcdefghij.ab",
+   "λabcdefghijkl.ab"
+  ]
+ },
+ {
+  "maker": {
+   "id": 887,
+   "bird": "[λabcde.abb]",
+   "js": "a => b => c => d => e => a(b)(b)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.aa",
+   "λabcdef.aa",
+   "λabcdefgh.aa",
+   "λabcdefghij.aa",
+   "λabcdefghijkl.aa"
+  ]
+ },
+ {
+  "maker": {
+   "id": 889,
+   "bird": "[λabcde.aad]",
+   "js": "a => b => c => d => e => a(a)(d)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.c",
+   "λabcdef.e",
+   "λabcdefgh.g",
+   "λabcdefghij.i",
+   "λabcdefghijkl.k"
+  ]
+ },
+ {
+  "maker": {
+   "id": 890,
+   "bird": "[λabcde.aac]",
+   "js": "a => b => c => d => e => a(a)(c)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.b",
+   "λabcdef.b",
+   "λabcdefgh.b",
+   "λabcdefghij.b",
+   "λabcdefghijkl.b"
+  ]
+ },
+ {
+  "maker": {
+   "id": 891,
+   "bird": "[λabcde.aab]",
+   "js": "a => b => c => d => e => a(a)(b)",
+   "size": 10
+  },
+  "members": [
+   "λabcd.a",
+   "λabcdefghij.g",
+   "λabcdefghijkl.i",
+   "λabcdefghijklmn.k",
+   "λabcdefghijklmnop.m"
+  ]
+ },
+ {
+  "maker": {
+   "id": 892,
+   "bird": "[λabcde.aaa]",
+   "js": "a => b => c => d => e => a(a)(a)",
+   "size": 10
+  },
+  "members": [
+   "λabcde.e",
+   "λabcdefg.g",
+   "λabcdefghi.i",
+   "λabcdefghijk.k",
+   "λabcdefghijklm.m"
+  ]
+ },
+ {
+  "maker": {
+   "id": 993,
+   "bird": "[λabcde.a(ee)]",
+   "js": "a => b => c => d => e => a(e(e))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.dd",
+   "λabcdefg.gg",
+   "λabcdefghij.jj",
+   "λabcdefghijklm.mm",
+   "λabcdefghijklmnop.pp"
+  ]
+ },
+ {
+  "maker": {
+   "id": 994,
+   "bird": "[λabcde.a(ed)]",
+   "js": "a => b => c => d => e => a(e(d))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.dc",
+   "λabcdefg.gf",
+   "λabcdefghij.ji",
+   "λabcdefghijklm.ml",
+   "λabcdefghijklmnop.po"
+  ]
+ },
+ {
+  "maker": {
+   "id": 995,
+   "bird": "[λabcde.a(ec)]",
+   "js": "a => b => c => d => e => a(e(c))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.db",
+   "λabcdefg.ge",
+   "λabcdefghij.jh",
+   "λabcdefghijklm.mk",
+   "λabcdefghijklmnop.pn"
+  ]
+ },
+ {
+  "maker": {
+   "id": 996,
+   "bird": "[λabcde.a(eb)]",
+   "js": "a => b => c => d => e => a(e(b))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.da",
+   "λabcdefg.g(da)",
+   "λabcdefghij.j(g(da))",
+   "λabcdefghijklm.m(j(g(da)))",
+   "λabcdefghijklmnop.p(m(j(g(da))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 998,
+   "bird": "[λabcde.a(de)]",
+   "js": "a => b => c => d => e => a(d(e))",
+   "size": 10
+  },
+  "members": [
+   "λabc.c",
+   "λabcdef.f",
+   "λabcdefghi.i",
+   "λabcdefghijkl.l",
+   "λabcdefghijklmno.o"
+  ]
+ },
+ {
+  "maker": {
+   "id": 999,
+   "bird": "[λabcde.a(dd)]",
+   "js": "a => b => c => d => e => a(d(d))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.cc",
+   "λabcdefg.ff",
+   "λabcdefghij.ii",
+   "λabcdefghijklm.ll",
+   "λabcdefghijklmnop.oo"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1000,
+   "bird": "[λabcde.a(dc)]",
+   "js": "a => b => c => d => e => a(d(c))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.cb",
+   "λabcdefg.fe",
+   "λabcdefghij.ih",
+   "λabcdefghijklm.lk",
+   "λabcdefghijklmnop.on"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1001,
+   "bird": "[λabcde.a(db)]",
+   "js": "a => b => c => d => e => a(d(b))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.ca",
+   "λabcdefg.f(ca)",
+   "λabcdefghij.i(f(ca))",
+   "λabcdefghijklm.l(i(f(ca)))",
+   "λabcdefghijklmnop.o(l(i(f(ca))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1003,
+   "bird": "[λabcde.a(ce)]",
+   "js": "a => b => c => d => e => a(c(e))",
+   "size": 10
+  },
+  "members": [
+   "λabc.b",
+   "λabcdef.e",
+   "λabcdefghi.h",
+   "λabcdefghijkl.k",
+   "λabcdefghijklmno.n"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1004,
+   "bird": "[λabcde.a(cd)]",
+   "js": "a => b => c => d => e => a(c(d))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.bc",
+   "λabcdefg.ef",
+   "λabcdefghij.hi",
+   "λabcdefghijklm.kl",
+   "λabcdefghijklmnop.no"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1005,
+   "bird": "[λabcde.a(cc)]",
+   "js": "a => b => c => d => e => a(c(c))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.bb",
+   "λabcdefg.ee",
+   "λabcdefghij.hh",
+   "λabcdefghijklm.kk",
+   "λabcdefghijklmnop.nn"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1006,
+   "bird": "[λabcde.a(cb)]",
+   "js": "a => b => c => d => e => a(c(b))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.ba",
+   "λabcdefg.e(ba)",
+   "λabcdefghij.h(e(ba))",
+   "λabcdefghijklm.k(h(e(ba)))",
+   "λabcdefghijklmnop.n(k(h(e(ba))))"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1008,
+   "bird": "[λabcde.a(be)]",
+   "js": "a => b => c => d => e => a(b(e))",
+   "size": 10
+  },
+  "members": [
+   "λabc.a",
+   "λabcdef.ad",
+   "λabcdefghi.adg",
+   "λabcdefghijkl.adgj",
+   "λabcdefghijklmno.adgjm"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1009,
+   "bird": "[λabcde.a(bd)]",
+   "js": "a => b => c => d => e => a(b(d))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.ac",
+   "λabcdefg.acf",
+   "λabcdefghij.acfi",
+   "λabcdefghijklm.acfil",
+   "λabcdefghijklmnop.acfilo"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1010,
+   "bird": "[λabcde.a(bc)]",
+   "js": "a => b => c => d => e => a(b(c))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.ab",
+   "λabcdefg.abe",
+   "λabcdefghij.abeh",
+   "λabcdefghijklm.abehk",
+   "λabcdefghijklmnop.abehkn"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1013,
+   "bird": "[λabcde.a(ae)]",
+   "js": "a => b => c => d => e => a(a(e))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.d",
+   "λabcdefg.g",
+   "λabcdefghij.j",
+   "λabcdefghijklm.m",
+   "λabcdefghijklmnop.p"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1014,
+   "bird": "[λabcde.a(ad)]",
+   "js": "a => b => c => d => e => a(a(d))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.c",
+   "λabcdefg.f",
+   "λabcdefghij.i",
+   "λabcdefghijklm.l",
+   "λabcdefghijklmnop.o"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1015,
+   "bird": "[λabcde.a(ac)]",
+   "js": "a => b => c => d => e => a(a(c))",
+   "size": 10
+  },
+  "members": [
+   "λabcd.b",
+   "λabcdefg.e",
+   "λabcdefghij.h",
+   "λabcdefghijklm.k",
+   "λabcdefghijklmnop.n"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1017,
+   "bird": "[λabcde.a(aa)]",
+   "js": "a => b => c => d => e => a(a(a))",
+   "size": 10
+  },
+  "members": [
+   "λabcde.e",
+   "λabcdefgh.h",
+   "λabcdefghijk.k",
+   "λabcdefghijklmn.n",
+   "λabcdefghijklmnopq.q"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1055,
+   "bird": "[λabcdefg.af]",
+   "js": "a => b => c => d => e => f => g => a(f)",
+   "size": 10
+  },
+  "members": [
+   "λabcdef.e",
+   "λabcdefghijk.j",
+   "λabcdefghijklmnop.o",
+   "λabcdefghijklmnopqrstu.t",
+   "λabcdefghijklmnopqrstuvwxyz.y"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1056,
+   "bird": "[λabcdefg.ae]",
+   "js": "a => b => c => d => e => f => g => a(e)",
+   "size": 10
+  },
+  "members": [
+   "λabcdef.d",
+   "λabcdefghijk.i",
+   "λabcdefghijklmnop.n",
+   "λabcdefghijklmnopqrstu.s",
+   "λabcdefghijklmnopqrstuvwxyz.x"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1057,
+   "bird": "[λabcdefg.ad]",
+   "js": "a => b => c => d => e => f => g => a(d)",
+   "size": 10
+  },
+  "members": [
+   "λabcdef.c",
+   "λabcdefghijk.h",
+   "λabcdefghijklmnop.m",
+   "λabcdefghijklmnopqrstu.r",
+   "λabcdefghijklmnopqrstuvwxyz.w"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1058,
+   "bird": "[λabcdefg.ac]",
+   "js": "a => b => c => d => e => f => g => a(c)",
+   "size": 10
+  },
+  "members": [
+   "λabcdef.b",
+   "λabcdefghijk.g",
+   "λabcdefghijklmnop.l",
+   "λabcdefghijklmnopqrstu.q",
+   "λabcdefghijklmnopqrstuvwxyz.v"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1059,
+   "bird": "[λabcdefg.ab]",
+   "js": "a => b => c => d => e => f => g => a(b)",
+   "size": 10
+  },
+  "members": [
+   "λabcdef.a",
+   "λabcdefghijk.a",
+   "λabcdefghijklmnop.a",
+   "λabcdefghijklmnopqrstu.a",
+   "λabcdefghijklmnopqrstuvwxyz.a"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1060,
+   "bird": "[λabcdefg.aa]",
+   "js": "a => b => c => d => e => f => g => a(a)",
+   "size": 10
+  },
+  "members": [
+   "λabcdefg.g",
+   "λabcdefghijkl.l",
+   "λabcdefghijklmnopq.q",
+   "λabcdefghijklmnopqrstuv.v",
+   "λabcdefghijklmnopqrstuvwxyzv26.v26"
+  ]
+ },
+ {
+  "maker": {
+   "id": 1069,
+   "bird": "[λabcdefghi.a]",
+   "js": "a => b => c => d => e => f => g => h => i => a",
+   "size": 10
+  },
+  "members": [
+   "λabcdefghi.i",
+   "λabcdefghijklmnopq.q",
+   "λabcdefghijklmnopqrstuvwxy.y",
+   "λabcdefghijklmnopqrstuvwxyzv26v27v28v29v30v31v32.v32",
+   "λabcdefghijklmnopqrstuvwxyzv26v27v28v29v30v31v32v33v34v35v36v37v38v39v40.v40"
+  ]
+ }
+]
